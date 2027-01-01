@@ -1,5 +1,449 @@
 [
   {
+    "id": "516729",
+    "tipo": "movie",
+    "titulo": "Paddington: Aventura en la selva",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mlqvgdzoFkUULsQtXFkO7xHLFqF.jpg",
+    "posterError": "",
+    "sinopsis": "Paddington y la familia Brown visitan a la tía Lucy en Perú, pero un misterio los envía a la selva amazónica y a las montañas peruanas",
+    "generos": [
+      "adventure",
+      "comedy",
+      "family"
+    ],
+    "director": "Dougal Wilson",
+    "reparto": [
+      "Ben Whishaw",
+      "Hugh Bonneville",
+      "Emily Mortimer",
+      "Samuel Joslin",
+      "Madeleine Harris",
+      "Antonio Banderas",
+      "Carla Tous",
+      "Olivia Colman"
+    ],
+    "duracion": "1h 46m",
+    "trailer": "W0p9jThOHEU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/516729",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/516729"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1159206",
+    "tipo": "movie",
+    "titulo": "Padre, madre, hermana, hermano",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/iLwZuafLq8WmM9xJjS2T9YXZvc.jpg",
+    "posterError": "",
+    "sinopsis": "Tres historias separadas sobre relaciones distantes entre hijos adultos y sus padres. Cada una de las tres partes tiene lugar en la actualidad, y en un país diferente. \"El Padre\" está ambientado en el noreste de Estados Unidos, \"La Madre\" en Dublín, Irlanda y \"La Hermana Hermano\" en París (Francia). La película es una serie de estudios de personajes, tranquilos, observacionales y sin prejuicios. Una comedia, pero entretejida con hilos de melancolía.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Jim Jarmusch",
+    "reparto": [
+      "Tom Waits",
+      "Adam Driver",
+      "Mayim Bialik",
+      "Charlotte Rampling",
+      "Cate Blanchett",
+      "Vicky Krieps",
+      "Sarah Greene",
+      "Lillah Indya Moore",
+      "Luka Sabbat"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "qWHvDZ_xxgI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1159206",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1159206"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "840705",
+    "tipo": "movie",
+    "titulo": "Parpadea dos veces",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/rtvvyUXTLVDWWYlHBaBlA4CeTLg.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando el magnate de la tecnología Slater King (Channing Tatum) conoce a la camarera Frida (Naomi Ackie) en su gala de recaudación de fondos, saltan chispas. Él la invita a acompañarle a él y a sus amigos a unas vacaciones de ensueño en su isla privada. Un auténtico paraíso. Las noches salvajes se mezclan con mañanas bañadas por el sol y todo el mundo se lo pasa en grande. Nadie quiere que el viaje termine, pero cuando empiezan a suceder cosas extrañas, Frida intuye que algo anda mal en ese lugar. Tendrá que descubrir la verdad si quiere salir viva de la fiesta.",
+    "generos": [
+      "mystery",
+      "thriller"
+    ],
+    "director": "Zoë Kravitz",
+    "reparto": [
+      "Naomi Ackie",
+      "Channing Tatum",
+      "Alia Shawkat",
+      "Christian Slater",
+      "Simon Rex",
+      "Adria Arjona",
+      "Haley Joel Osment",
+      "Liz Caribel Sierra",
+      "Levon Hawke"
+    ],
+    "duracion": "1h 42m",
+    "trailer": "sK3E8Cp9sCQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/840705",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/840705"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1291608",
+    "tipo": "movie",
+    "titulo": "Patriotismo",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kOLkpkS2T4HAdA6J7uq4eipNTup.jpg",
+    "posterError": "",
+    "sinopsis": "A principios de los 2000, un operativo encubierto se infiltra en el submundo de Karachi para desmantelar una violenta red criminal.",
+    "generos": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "director": "Aditya Dhar",
+    "reparto": [
+      "Ranveer Singh",
+      "Akshaye Khanna",
+      "R. Madhavan",
+      "Arjun Rampal",
+      "Sanjay Dutt",
+      "Sara Arjun",
+      "Rakesh Bedi",
+      "Danish Pandor",
+      "Gaurav Gera"
+    ],
+    "duracion": "3h 34m",
+    "trailer": "o--C7AH5SuI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1291608",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1291608"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1252309",
+    "tipo": "movie",
+    "titulo": "Pídeme lo que quieras",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5rtaLwyKAjbceww4J1ro8aA8BNB.jpg",
+    "posterError": "",
+    "sinopsis": "Judith Flores es una chica normal. Tiene un trabajo que le apasiona, muy buenos amigos y un padre encantador. Pero su vida cambia radicalmente cuando conoce a Eric Zimmerman, dueño de la empresa donde ella trabaja. Su relación con Eric está a punto de dinamitar su vida por completo.",
+    "generos": [
+      "romance",
+      "drama"
+    ],
+    "director": "Lucía Alemany",
+    "reparto": [
+      "Gabriela Andrada",
+      "Mario Ermito",
+      "Celia Freijeiro",
+      "David Solans",
+      "Alba Ribas",
+      "Joel Bosqued",
+      "Alicia Bercan",
+      "Anna Karinvinge",
+      "Fernando Oyagüez"
+    ],
+    "duracion": "1h 54m",
+    "trailer": "vG89ig5P4g0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1252309",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1252309"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1215628",
+    "tipo": "movie",
+    "titulo": "Pilgrim",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gVcgT7wJY5Vxbyk2Xhw4s1T8vdk.jpg",
+    "posterError": "",
+    "sinopsis": "The prejudiced Christian, Chrissander, has traveled far on a pilgrimage, but what will he do when he finds out that the people he is resting with are two gay men?",
+    "generos": [
+      "drama",
+      "horror",
+      "thriller"
+    ],
+    "director": "Caleb Harman",
+    "reparto": [
+      "Robin Godemann-Tandberg",
+      "Kjell Vilhelmsen",
+      "Ole Viktor Opstad"
+    ],
+    "duracion": "",
+    "trailer": "",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1215628",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1215628"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1287141",
+    "tipo": "movie",
+    "titulo": "Pillion",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/Aq74ZdHg3kGvjEUyZP68rOTUzep.jpg",
+    "posterError": "",
+    "sinopsis": "Colin, un hombre introvertido, se queda prendado de Ray, el carismático y atractivo líder de una banda de moteros que le toma como sumiso, dinamitando su rutina y cambiándole la vida.",
+    "generos": [
+      "romance",
+      "drama",
+      "comedy"
+    ],
+    "director": "Harry Lighton",
+    "reparto": [
+      "Harry Melling",
+      "Alexander Skarsgård",
+      "Lesley Sharp",
+      "Douglas Hodge",
+      "Jake Shears",
+      "Mat Hill",
+      "Nick Figgis",
+      "Zoe Engerer",
+      "Jake Sharp"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "KPx0vkkCamE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1287141",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1287141"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "936108",
+    "tipo": "movie",
+    "titulo": "Pitufos",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/zBdQclxQnEDOhDOjkKgKPW6jEHh.jpg",
+    "posterError": "",
+    "sinopsis": "Película musical de animación centrada en las icónicas creaciones de Peyo. Cuando Papá Pitufo es secuestrado de forma misteriosa por los malvados brujos Razamel y Gargamel, Pitufina lleva a los Pitufos a una misión al mundo real para salvarle. Con la ayuda de nuevos amigos, los Pitufos deberán descubrir qué define su destino para salvar el universo.",
+    "generos": [
+      "animation",
+      "family",
+      "fantasy"
+    ],
+    "director": "Chris Miller",
+    "reparto": [
+      "Rihanna",
+      "James Corden",
+      "Nick Offerman",
+      "JP Karliak",
+      "Dan Levy",
+      "Amy Sedaris",
+      "Natasha Lyonne",
+      "Sandra Oh",
+      "Jimmy Kimmel"
+    ],
+    "duracion": "1h 29m",
+    "trailer": "M0Psng9qu1U",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/936108",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/936108"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1029575",
+    "tipo": "movie",
+    "titulo": "Plan en familia",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/7mEX07jWRYrjarW84sBeFghGMfa.jpg",
+    "posterError": "",
+    "sinopsis": "Dan Morgan es muchas cosas: un marido devoto, un padre cariñoso, un reputado vendedor de coches. También es un exasesino. Y, cuando su pasado alcanza su presente, se ve obligado a embarcar a su ingenua familia en un viaje por carretera sin igual.",
+    "generos": [
+      "action",
+      "comedy",
+      "adventure"
+    ],
+    "director": "Simon Cellan Jones",
+    "reparto": [
+      "Mark Wahlberg",
+      "Michelle Monaghan",
+      "Maggie Q",
+      "Zoe Colletti",
+      "Van Crosby",
+      "Ciarán Hinds",
+      "Kellen Boyle",
+      "Saïd Taghmaoui",
+      "Felicia Pearson"
+    ],
+    "duracion": "1h 58m",
+    "trailer": "ns8weNznn1Y",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1029575",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1029575"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1363123",
+    "tipo": "movie",
+    "titulo": "Plan en familia 2",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/sxoN17pPyL6SiqD8F6DXmTPILwJ.jpg",
+    "posterError": "",
+    "sinopsis": "Dan ha dejado atrás su pasado como asesino y lo único que quiere esta Navidad es pasar tiempo de calidad con sus hijos. Pero, al ver que su hija tiene otros planes, organiza un viaje familiar a Londres... y los pone a todos en la mira de un enemigo inesperado.",
+    "generos": [
+      "action",
+      "comedy"
+    ],
+    "director": "Simon Cellan Jones",
+    "reparto": [
+      "Mark Wahlberg",
+      "Michelle Monaghan",
+      "Kit Harington",
+      "Zoe Colletti",
+      "Van Crosby",
+      "Theodore Lindsey",
+      "Peter Lindsey",
+      "Reda Elazouar"
+    ],
+    "duracion": "1h 46m",
+    "trailer": "dqolYtJGuf4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1363123",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1363123"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "792307",
+    "tipo": "movie",
+    "titulo": "Pobres criaturas",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ht3TJvzIrL2vsNrLUnvGDTjRxQQ.jpg",
+    "posterError": "",
+    "sinopsis": "Bella Baxter es una joven revivida por el brillante y poco ortodoxo científico Dr. Godwin Baxter. Bajo la protección de Baxter, Bella está ansiosa por aprender. Hambrienta de la mundanidad que le falta, Bella se escapa con Duncan Wedderburn, un sofisticado y perverso abogado, en una aventura vertiginosa a través de los continentes. Libre de los prejuicios de su época, Bella se vuelve firme en su propósito de defender la igualdad y la liberación.",
+    "generos": [
+      "science fiction",
+      "romance",
+      "comedy"
+    ],
+    "director": "Yorgos Lánthimos",
+    "reparto": [
+      "Emma Stone",
+      "Mark Ruffalo",
+      "Willem Dafoe",
+      "Ramy Youssef",
+      "Christopher Abbott",
+      "Suzy Bemba",
+      "Jerrod Carmichael",
+      "Kathryn Hunter"
+    ],
+    "duracion": "2h 21m",
+    "trailer": "SsEojV8hZ9I",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/792307",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/792307"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "774370",
+    "tipo": "movie",
+    "titulo": "Policán",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fYrX4Xn8hIaIBx5p1HRFJ3uG7uH.jpg",
+    "posterError": "",
+    "sinopsis": "Un perro y un agente de policía resultan heridos juntos en el trabajo. Una operación quirúrgica que les salva la vida cambia el curso de la historia cuando nace Policán. Mitad perro, mitad hombre, Policán ha jurado proteger y servir -siempre que no le distraigan las ardillas- mientras persigue tenazmente a su archienemigo: el supervillano felino Petey el Gato. Pero la rivalidad entre Policán y Petey se ve alterada por la llegada de un adorable gatito clon de Petey, Lil Petey, que cambia las reglas del juego para ambos.",
+    "generos": [
+      "family",
+      "comedy",
+      "adventure",
+      "animation",
+      "action"
+    ],
+    "director": "Peter Hastings",
+    "reparto": [
+      "Peter Hastings",
+      "Pete Davidson",
+      "Lil Rel Howery",
+      "Isla Fisher",
+      "Lucas Hopkins Calderon",
+      "Ricky Gervais",
+      "Poppy Liu",
+      "Stephen Root",
+      "Billy Boyd"
+    ],
+    "duracion": "1h 29m",
+    "trailer": "86o3-BJ8YqU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/774370",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/774370"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1125257",
     "tipo": "movie",
     "titulo": "Ponte en mi lugar de nuevo",
@@ -136,6 +580,46 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1242898"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1094448",
+    "tipo": "movie",
+    "titulo": "Pretty Cure All Stars F",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lIw2vkZJllnKvp9xuqZI1BaSVqK.jpg",
+    "posterError": "",
+    "sinopsis": "Pretty Cure All Stars F is a Japanese magical girl anime film and a part of the Pretty Cure franchise, celebrating its 20th anniversary.",
+    "generos": [
+      "animation",
+      "action",
+      "adventure",
+      "comedy",
+      "family",
+      "fantasy"
+    ],
+    "director": "Yuta Tanaka",
+    "reparto": [
+      "Akira Sekine",
+      "Ai Kakuma",
+      "Maaya Sakamoto",
+      "Atsumi Tanezaki",
+      "Ayumu Murase",
+      "Ayaka Nanase",
+      "Hana Hishikawa",
+      "Ai Kayano"
+    ],
+    "duracion": "1h 13m",
+    "trailer": "P8pkbHX9FdY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1094448",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1094448"
       }
     ],
     "reproductor": "playlatin"
@@ -964,6 +1448,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "990140",
+    "tipo": "movie",
+    "titulo": "Sakra",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pEqixl0Po2nK2vGJdQdUME3zjfJ.jpg",
+    "posterError": "",
+    "sinopsis": "Basada en la clásica novela wuxia \"Demi-Gods and Semi-Devils\" de Louis Cha (conocido mundialmente por su seudónimo Jin Yong), SAKRA está protagonizada por Donnie Yen como Qiao Feng, el respetado líder de una banda ambulante de artistas marciales. Tras ser acusado injustamente de asesinato y posteriormente exiliado, Qiao Feng emprende una huida en busca de respuestas sobre su misterioso origen y los enemigos desconocidos que buscan destruirlo desde las sombras. A lo largo de su búsqueda, descubrirá detalles reveladores que podrían cambiar su vida para siempre.",
+    "generos": [
+      "action",
+      "adventure"
+    ],
+    "director": "Donnie Yen",
+    "reparto": [
+      "Donnie Yen",
+      "Chen Yuqi",
+      "Liu Yase",
+      "Kara Wai Ying-Hung",
+      "Wu Yue",
+      "Cheung Siu-fai",
+      "Grace Wong",
+      "Du Yuming",
+      "Ray Lui"
+    ],
+    "duracion": "2h 10m",
+    "trailer": "es5NAYPdcdI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/990140",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/990140"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "930564",
     "tipo": "movie",
     "titulo": "Saltburn",
@@ -1183,6 +1704,41 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1083433"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "839369",
+    "tipo": "movie",
+    "titulo": "Secretos de un escándalo",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/seiKfp4tRISTLs06rAryTVBWnH0.jpg",
+    "posterError": "",
+    "sinopsis": "Veinte años después de que el mediático romance entre Gracie Atherton-Yu (Julianne Moore) y su joven marido Joe escandalizara al país, con sus hijos a punto de graduarse en el instituto, se va a rodar una película sobre su historia. La actriz Elizabeth Berry (Natalie Portman) pasará un tiempo con la familia para intentar entender mejor a Gracie, a la que va a interpretar en la película, provocando que la dinámica familiar se deshaga bajo la presión de la mirada exterior.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Todd Haynes",
+    "reparto": [
+      "Natalie Portman",
+      "Julianne Moore",
+      "Charles Melton",
+      "Cory Michael Smith",
+      "Elizabeth Yu",
+      "Gabriel Barbosa",
+      "Piper Curda",
+      "D.W. Moffett"
+    ],
+    "duracion": "1h 57m",
+    "trailer": "qPehIc6J3ZQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/839369",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/839369"
       }
     ],
     "reproductor": "playlatin"
@@ -1504,6 +2060,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/939243"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "678512",
+    "tipo": "movie",
+    "titulo": "Sonido de libertad",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/aKfNw4vqbI62HAMI04imwAPjC05.jpg",
+    "posterError": "",
+    "sinopsis": "Tim Ballard, un exagente del gobierno de Estados Unidos, que decide renunciar a su trabajo para dedicar su vida a la lucha contra la explotación infantil.",
+    "generos": [
+      "action",
+      "drama"
+    ],
+    "director": "Alejandro Monteverde",
+    "reparto": [
+      "Jim Caviezel",
+      "Mira Sorvino",
+      "Bill Camp",
+      "Gerardo Taracena",
+      "Kurt Fuller",
+      "José Zúñiga",
+      "Eduardo Verástegui",
+      "Scott Haze",
+      "Yessica Borroto Perryman"
+    ],
+    "duracion": "2h 11m",
+    "trailer": "TKIyex_v7_s",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/678512",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/678512"
       }
     ],
     "reproductor": "playlatin"
@@ -1979,6 +2572,41 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "532408",
+    "tipo": "movie",
+    "titulo": "The Boogeyman",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/zzaEJ68gtZZ6cPqffUkAl56x223.jpg",
+    "posterError": "",
+    "sinopsis": "Todavía conmocionadas por la trágica muerte de su madre, una adolescente y su hermana menor se ven atormentadas por una presencia sádica en su casa y luchan para que su afligido padre les preste atención antes de que sea demasiado tarde.",
+    "generos": [
+      "horror"
+    ],
+    "director": "Rob Savage",
+    "reparto": [
+      "Sophie Thatcher",
+      "Vivien Lyra Blair",
+      "Chris Messina",
+      "David Dastmalchian",
+      "Marin Ireland",
+      "Madison Hu",
+      "Maddie Nichols",
+      "Mabel Tyler"
+    ],
+    "duracion": "1h 39m",
+    "trailer": "x0LRxm-Hobg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/532408",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/532408"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "549509",
     "tipo": "movie",
     "titulo": "The Brutalist",
@@ -2010,6 +2638,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/549509"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "763165",
+    "tipo": "movie",
+    "titulo": "The Burial",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2C4vzdgbG5k81VhwpdX9dvrOIZx.jpg",
+    "posterError": "",
+    "sinopsis": "Un abogado ayuda al propietario de una funeraria a salvar su negocio familiar de un gigante corporativo. En una estrategia para darle resonancia al caso, el abogado desentierra una compleja red de poder y opresión que obliga a todos a examinar sus prejuicios.",
+    "generos": [
+      "drama",
+      "history"
+    ],
+    "director": "Maggie Betts",
+    "reparto": [
+      "Tommy Lee Jones",
+      "Jamie Foxx",
+      "Jurnee Smollett",
+      "Alan Ruck",
+      "Mamoudou Athie",
+      "Pamela Reed",
+      "Bill Camp",
+      "Amanda Warren",
+      "Dorian Missick"
+    ],
+    "duracion": "2h 6m",
+    "trailer": "9UqYEk_7QPg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/763165",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/763165"
       }
     ],
     "reproductor": "playlatin"
@@ -2084,6 +2749,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/926393"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "990365",
+    "tipo": "movie",
+    "titulo": "The Legend & Butterfly",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pVkRjq1FBSlNI6olwVUNUm2m7R2.jpg",
+    "posterError": "",
+    "sinopsis": "Oda Nobunaga se casa con la dama No, que lo quiere muerto. Pero cuando el padre de No muere, Oda le da una razón para vivir de nuevo; y No escucha las dudas de Oda. Juntos ganan la batalla de Okehazama y nace su sueño de unificar Japón.",
+    "generos": [
+      "history",
+      "drama",
+      "romance"
+    ],
+    "director": "Keishi Otomo",
+    "reparto": [
+      "Takuya Kimura",
+      "Haruka Ayase",
+      "Hideaki Ito",
+      "Miki Nakatani",
+      "Takumi Saito",
+      "Hio Miyazawa",
+      "Ichikawa Somegoro VIII",
+      "Kin'ya Kitaōji"
+    ],
+    "duracion": "2h 48m",
+    "trailer": "n2bm0GZu8sQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/990365",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/990365"
       }
     ],
     "reproductor": "playlatin"
@@ -2343,6 +3045,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/324544"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "720557",
+    "tipo": "movie",
+    "titulo": "Tiger 3",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lQ2qAzQNbJX4NLYosrYO0PCxpVk.jpg",
+    "posterError": "",
+    "sinopsis": "Los espías Tiger (Salman Khan) y Zoya (Katrina Kaif) vuelven para salvar al país y a su familia. Esto sí, esta vez es personal. El objetivo es buscar venganza. Deberán hacer frente a las circunstancias de la única forma que saben. Cuando les pongan entre la espada y la pared idearán un plan para escapar del peligro por salvar la vida y limpiar su reputación.",
+    "generos": [
+      "action",
+      "adventure",
+      "thriller"
+    ],
+    "director": "Maneesh Sharma",
+    "reparto": [
+      "Salman Khan",
+      "Katrina Kaif",
+      "Emraan Hashmi",
+      "Simran",
+      "Revathi",
+      "Sartaaj Kakkar",
+      "Kumud Mishra",
+      "Anant Vidhaat Sharma",
+      "Chandrachoor Rai"
+    ],
+    "duracion": "2h 34m",
+    "trailer": "vEjTUDjjU6A",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/720557",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/720557"
       }
     ],
     "reproductor": "playlatin"
