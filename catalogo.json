@@ -37,6 +37,193 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1300926",
+    "tipo": "movie",
+    "titulo": "Angry Birds 3: La Pelicula",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
+    "posterError": "",
+    "sinopsis": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
+    "generos": [
+      "animation",
+      "adventure",
+      "comedy",
+      "family",
+      "science fiction"
+    ],
+    "director": "John Rice",
+    "reparto": [
+      "Jason Sudeikis",
+      "Josh Gad",
+      "Rachel Bloom",
+      "Emma Myers",
+      "Walker Scobell",
+      "Danny McBride",
+      "Marcello Hernández",
+      "Tim Robinson",
+      "Anna Cathcart"
+    ],
+    "duracion": "1h 36m",
+    "trailer": "-EFxXA0mPII",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1300926",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1300926"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1083381",
+    "tipo": "movie",
+    "titulo": "Backrooms",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
+    "posterError": "",
+    "sinopsis": "Una extraña puerta aparece en el sótano de una tienda de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para intentar rescatarlo.",
+    "generos": [
+      "horror",
+      "mystery",
+      "science fiction"
+    ],
+    "director": "Kane Parsons",
+    "reparto": [
+      "Chiwetel Ejiofor",
+      "Renate Reinsve",
+      "Finn Bennett",
+      "Lukita Maxwell",
+      "Mark Duplass",
+      "Avan Jogia",
+      "Robert Bobroczkyi",
+      "Ember Ambrose",
+      "Krista Kosonen"
+    ],
+    "duracion": "1h 51m",
+    "trailer": "y_WLmKKMhpQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1083381",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1083381"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1301248",
+    "tipo": "movie",
+    "titulo": "Between 2 Families",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+    "posterError": "",
+    "sinopsis": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+    "generos": [
+      "comedy"
+    ],
+    "director": "Ozan Açıktan",
+    "reparto": [
+      "Engin Günaydın",
+      "Demet Evgar",
+      "Erdal Özyağcılar",
+      "Devrim Yakut",
+      "Fatih Artman",
+      "Su Kutlu",
+      "Ayta Sözeri",
+      "Derya Karadaş",
+      "Gülse Birsel"
+    ],
+    "duracion": "2h 17m",
+    "trailer": "BB6yWKimoYA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1301248",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1301248"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1400940",
+    "tipo": "movie",
+    "titulo": "Clayface",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+    "posterError": "",
+    "sinopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+    "generos": [
+      "horror",
+      "thriller",
+      "science fiction"
+    ],
+    "director": "James Watkins",
+    "reparto": [
+      "Tom Rhys Harries",
+      "Naomi Ackie",
+      "Eddie Marsan",
+      "Max Minghella",
+      "David Dencik",
+      "Tim Faraday",
+      "Naomi Joy Todd",
+      "Melanie-Joyce Bermudez"
+    ],
+    "duracion": "1h 49m",
+    "trailer": "WGOv9Pzh9cE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1400940",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1400940"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1585239",
+    "tipo": "movie",
+    "titulo": "Club Kid",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
+    "posterError": "",
+    "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
+    "generos": [
+      "drama",
+      "comedy"
+    ],
+    "director": "Jordan Firstman",
+    "reparto": [
+      "Jordan Firstman",
+      "Reggie Absolom",
+      "Cara Delevingne",
+      "Diego Calva",
+      "Kirby Howell-Baptiste",
+      "Colleen Camp",
+      "Vicki Pepperdine",
+      "Nigil Whyte"
+    ],
+    "duracion": "2h 2m",
+    "trailer": "guKEdb_iRXw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1585239",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1585239"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1248832",
     "tipo": "movie",
     "titulo": "Digger",
@@ -111,6 +298,112 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1275779",
+    "tipo": "movie",
+    "titulo": "El día de la revelación",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/dPTa7jSIeaDhie2d9JSZr7qI0Tf.jpg",
+    "posterError": "",
+    "sinopsis": "Entre conspiraciones gubernamentales y avances tecnológicos, toda la humanidad está a punto de conocer la verdad sobre la existencia extraterrestre y su devenir.",
+    "generos": [
+      "science fiction",
+      "thriller"
+    ],
+    "director": "Steven Spielberg",
+    "reparto": [
+      "Emily Blunt",
+      "Josh O'Connor",
+      "Colin Firth",
+      "Eve Hewson",
+      "Colman Domingo",
+      "Wyatt Russell",
+      "Henry Lloyd-Hughes",
+      "Elizabeth Marvel"
+    ],
+    "duracion": "2h 26m",
+    "trailer": "-XXZgYygh40",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1275779",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1275779"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1101383",
+    "tipo": "movie",
+    "titulo": "El final de Oak Street",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
+    "posterError": "",
+    "sinopsis": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
+    "generos": [
+      "science fiction",
+      "mystery",
+      "thriller"
+    ],
+    "director": "David Robert Mitchell",
+    "reparto": [
+      "Anne Hathaway",
+      "Ewan McGregor",
+      "Maisy Stella",
+      "Christian Convery",
+      "Jordan Alexa Davis",
+      "P.J. Byrne",
+      "Hudson Meek",
+      "Anne Gee Byrd"
+    ],
+    "duracion": "1h 40m",
+    "trailer": "pKtm-_iOivI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1101383",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1101383"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1263337",
+    "tipo": "movie",
+    "titulo": "En el corazón de la bestia",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tYZ0SvlKOEj6BMHD8gfufRRd1sm.jpg",
+    "posterError": "",
+    "sinopsis": "Tras sobrevivir a un brutal accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate Odín intentarán regresar a la civilización desde un remoto lugar en medio de los parajes salvajes de Alaska.",
+    "generos": [
+      "adventure",
+      "thriller"
+    ],
+    "director": "David Ayer",
+    "reparto": [
+      "Brad Pitt",
+      "J.K. Simmons",
+      "Anna Lambe",
+      "Justin Melnick",
+      "Shaun DeZern"
+    ],
+    "duracion": "1h 41m",
+    "trailer": "Rh24D89hFMg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1263337",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1263337"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1623160",
     "tipo": "movie",
     "titulo": "En nombre de otro",
@@ -143,6 +436,81 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1623160"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1058424",
+    "tipo": "movie",
+    "titulo": "Hope",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lkWqvj24NG3vEgu19ZQ9erG3Vj7.jpg",
+    "posterError": "",
+    "sinopsis": "Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender un pueblo de ancianos, mientras que en las montañas, Sung-ki y los lugareños que se han lanzado a la búsqueda de la bestia se ven, por el contrario, acosados por ella. Lo que comienza como ignorancia siembra la semilla del desastre, que se intensifica a través del conflicto humano hasta convertirse en una tragedia de proporciones cósmicas.",
+    "generos": [
+      "science fiction",
+      "mystery",
+      "action"
+    ],
+    "director": "Na Hong-jin",
+    "reparto": [
+      "Hwang Jung-min",
+      "Zo In-sung",
+      "Hoyeon",
+      "Alicia Vikander",
+      "Michael Fassbender",
+      "Taylor Russell",
+      "Cameron Britton",
+      "Lee Sang-hee",
+      "Um Mun-suk"
+    ],
+    "duracion": "2h 37m",
+    "trailer": "ODnHr2Emnf0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1058424",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1058424"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1480276",
+    "tipo": "movie",
+    "titulo": "Inherit",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg",
+    "posterError": "",
+    "sinopsis": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+    "generos": [
+      "horror",
+      "thriller",
+      "mystery"
+    ],
+    "director": "Banjong Pisanthanakun",
+    "reparto": [
+      "Davika Hoorne",
+      "Thitiya Jirapornsilp",
+      "Sinjai Plengpanich",
+      "Warattaya Nilkuha",
+      "Trin Settachoke",
+      "Pongsatorn Jongwilas",
+      "Pakin Kuna-anuwit",
+      "Chayanon Phakthin"
+    ],
+    "duracion": "2h 8m",
+    "trailer": "Iho_Pe9VqkM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1480276",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1480276"
       }
     ],
     "reproductor": "playlatin"
@@ -256,6 +624,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1145110"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1422041",
+    "tipo": "movie",
+    "titulo": "La bola negra",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
+    "posterError": "",
+    "sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
+    "generos": [
+      "drama",
+      "war"
+    ],
+    "director": "Javier Ambrossi",
+    "reparto": [
+      "Guitarricadelafuente",
+      "Miguel Bernardeau",
+      "Carlos González",
+      "Milo Quifes",
+      "Lola Dueñas",
+      "Penélope Cruz",
+      "Glenn Close",
+      "Julio Torres",
+      "Yenesi"
+    ],
+    "duracion": "2h 39m",
+    "trailer": "9NNU-vSeOB0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1422041",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1422041"
       }
     ],
     "reproductor": "playlatin"
@@ -446,6 +851,80 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "936075",
+    "tipo": "movie",
+    "titulo": "Michael",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg",
+    "posterError": "",
+    "sinopsis": "El viaje de Michael Jackson más allá de la música, desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en una visionaria estrella cuya ambición creativa despertó un incansable afán por consagrarse como el mayor icono de la industria del entretenimiento.",
+    "generos": [
+      "music",
+      "drama"
+    ],
+    "director": "Antoine Fuqua",
+    "reparto": [
+      "Jaafar Jackson",
+      "Colman Domingo",
+      "Nia Long",
+      "Juliano Valdi",
+      "KeiLyn Durrel Jones",
+      "Miles Teller",
+      "Larenz Tate",
+      "Laura Harrier",
+      "Mike Myers"
+    ],
+    "duracion": "2h 8m",
+    "trailer": "j-JXqygdRnE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/936075",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/936075"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1579433",
+    "tipo": "movie",
+    "titulo": "Misiones cruzadas 2",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5c414htW0Cwhib9ORqZn7x9brHB.jpg",
+    "posterError": "",
+    "sinopsis": "Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon.",
+    "generos": [
+      "action",
+      "comedy"
+    ],
+    "director": "Lee Myung-hoon",
+    "reparto": [
+      "Hwang Jung-min",
+      "Yum Jung-ah",
+      "Jeong Man-sik",
+      "Yoon Kyung-ho",
+      "Im Sung-jae",
+      "Cha In-pyo",
+      "Kim Guk-hee",
+      "Cha Rae-hyung",
+      "Lee Ho-cheol"
+    ],
+    "duracion": "1h 53m",
+    "trailer": "aDrr_NnPoAY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1579433",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1579433"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1339713",
     "tipo": "movie",
     "titulo": "Obsession",
@@ -478,6 +957,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1339713"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1375441",
+    "tipo": "movie",
+    "titulo": "Primetime",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
+    "posterError": "",
+    "sinopsis": "En 2006, Chris Hansen, presentador de To Catch a Predator, se propone hacer historia en la televisión.",
+    "generos": [
+      "thriller",
+      "drama",
+      "crime"
+    ],
+    "director": "Lance Oppenheim",
+    "reparto": [
+      "Robert Pattinson",
+      "Merritt Wever",
+      "Skyler Gisondo",
+      "Matthew Maher",
+      "Phoebe Bridgers",
+      "Victor Brunette",
+      "Bokeem Woodbine",
+      "Michael Chachere"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "5fHXyqQOKL8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1375441",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1375441"
       }
     ],
     "reproductor": "playlatin"
@@ -521,6 +1037,79 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1765072",
+    "tipo": "movie",
+    "titulo": "Puedes verlo todo",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
+    "posterError": "",
+    "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
+    "generos": [
+      "documentary"
+    ],
+    "director": "Nathan Fielder",
+    "reparto": [
+      "Elizabeth Holmes",
+      "Nathan Fielder",
+      "Billy Evans",
+      "Amanda Seyfried",
+      "Christopher Abbott",
+      "Lance Oppenheim",
+      "Christian Rasmus Holmes IV",
+      "Noel Anne Holmes"
+    ],
+    "duracion": "2h 55m",
+    "trailer": "-B-gh1BlS4w",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1765072",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1765072"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "656908",
+    "tipo": "movie",
+    "titulo": "Ramayana: El Nacimiento de una Leyenda",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
+    "posterError": "",
+    "sinopsis": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
+    "generos": [
+      "action",
+      "adventure",
+      "fantasy"
+    ],
+    "director": "Nitesh Tiwari",
+    "reparto": [
+      "Ranbir Kapoor",
+      "Yash",
+      "Sai Pallavi",
+      "Ravi Dubey",
+      "Arun Govil",
+      "Shobana",
+      "Lara Dutta",
+      "Rakul Preet Singh",
+      "Vivek Oberoi"
+    ],
+    "duracion": "3h 21m",
+    "trailer": "tPf0_b026Ck",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/656908",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/656908"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "940009",
     "tipo": "movie",
     "titulo": "Ray Gunn",
@@ -555,6 +1144,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/940009"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1423191",
+    "tipo": "movie",
+    "titulo": "Resident Evil",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
+    "posterError": "",
+    "sinopsis": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor.",
+    "generos": [
+      "horror",
+      "science fiction",
+      "adventure"
+    ],
+    "director": "Zach Cregger",
+    "reparto": [
+      "Austin Abrams",
+      "Zach Cherry",
+      "Kali Reis",
+      "Paul Walter Hauser",
+      "Will Merrick",
+      "Andrea Miltner",
+      "Karel Dobrý",
+      "Zoé Bellas",
+      "Chris Lew Kum Hoi"
+    ],
+    "duracion": "1h 34m",
+    "trailer": "d6oszs7f5aI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1423191",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1423191"
       }
     ],
     "reproductor": "playlatin"
@@ -671,6 +1298,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1084244",
+    "tipo": "movie",
+    "titulo": "Toy Story 5",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
+    "posterError": "",
+    "sinopsis": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
+    "generos": [
+      "animation",
+      "family",
+      "comedy",
+      "adventure"
+    ],
+    "director": "Andrew Stanton",
+    "reparto": [
+      "Joan Cusack",
+      "Tom Hanks",
+      "Tim Allen",
+      "Conan O'Brien",
+      "Scarlett Spears",
+      "Greta Lee",
+      "Shelby Rabara",
+      "Mykal-Michelle Harris"
+    ],
+    "duracion": "1h 42m",
+    "trailer": "c51ND9Hdbw0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1084244",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1084244"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1322273",
     "tipo": "movie",
     "titulo": "Una estrella en el cielo",
@@ -740,6 +1405,80 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1003596"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "791523",
+    "tipo": "movie",
+    "titulo": "Wildwood: El Bosque Salvaje",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/hWiV0p5XEksIJxsnnXKyRc05y37.jpg",
+    "posterError": "",
+    "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
+    "generos": [
+      "animation",
+      "fantasy",
+      "adventure"
+    ],
+    "director": "Travis Knight",
+    "reparto": [
+      "Peyton Elizabeth Lee",
+      "Jacob Tremblay",
+      "Carey Mulligan",
+      "Mahershala Ali",
+      "Richard E. Grant",
+      "Angela Bassett",
+      "Awkwafina",
+      "Amandla Stenberg"
+    ],
+    "duracion": "2h 12m",
+    "trailer": "qWX1ba0f-Qg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/791523",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/791523"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1286656",
+    "tipo": "movie",
+    "titulo": "Yo soy Rocky",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
+    "posterError": "",
+    "sinopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir Rocky, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
+    "generos": [
+      "drama",
+      "history"
+    ],
+    "director": "Peter Farrelly",
+    "reparto": [
+      "Anthony Ippolito",
+      "AnnaSophia Robb",
+      "P.J. Byrne",
+      "Toby Kebbell",
+      "Jay Duplass",
+      "Tracy Letts",
+      "Matt Dillon",
+      "Stephan James",
+      "Kiki Seto"
+    ],
+    "duracion": "2h 8m",
+    "trailer": "JtkPJREm_9o",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1286656",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1286656"
       }
     ],
     "reproductor": "playlatin"
