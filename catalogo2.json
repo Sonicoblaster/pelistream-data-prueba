@@ -1,5 +1,528 @@
 [
   {
+    "id": "940551",
+    "tipo": "movie",
+    "titulo": "Migración. Un viaje patas arriba",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/diEeiB2DmZZadHISkg24RO2n0rT.jpg",
+    "posterError": "",
+    "sinopsis": "La familia Mallard se ha quedado 'estancada'. Mientras papá Mack se siente realizado cuidando de su familia en su estanque de Nueva Inglaterra, mamá Pam se muere de ganas de vivir la vida y hacer descubrir a sus hijos –el adolescente Dax y la patita Gwen– el mundo en toda su amplitud. Después de que una familia de patos migratorios llegue a su estanque con maravillosas historias de lugares lejanos, Pam consigue convencer a Mack de que deben viajar a la tropical Jamaica pasando por Nueva York. Los Mallard emprenden el viaje hacia el sur para pasar el invierno, pero nada sale como estaba previsto. La experiencia les ayudará a descubrir horizontes desconocidos, a hacer nuevos amigos, a vivir experiencias que jamás imaginaron, y de paso, a conocerse mejor.",
+    "generos": [
+      "family",
+      "comedy",
+      "adventure",
+      "animation"
+    ],
+    "director": "Benjamin Renner",
+    "reparto": [
+      "Kumail Nanjiani",
+      "Elizabeth Banks",
+      "Caspar Jennings",
+      "Tresi Gazal",
+      "Awkwafina",
+      "Carol Kane",
+      "Keegan-Michael Key",
+      "Danny DeVito",
+      "David Mitchell"
+    ],
+    "duracion": "1h 23m",
+    "trailer": "biHVmIlRy9g",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/940551",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/940551"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "969492",
+    "tipo": "movie",
+    "titulo": "Misión hostil",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/cawaXqf12YFiThhngc1wbt5MfBs.jpg",
+    "posterError": "",
+    "sinopsis": "Kinney, un controlador de apoyo aéreo con poca experiencia, se incorpora a un equipo Delta Force en una misión en Filipinas. Cuando el equipo queda atrapado sin armas, las oportunidades de sobrevivir dependen de la habilidad de Reaper, un piloto de drones de las Fuerzas Aéreas.",
+    "generos": [
+      "action",
+      "war",
+      "thriller"
+    ],
+    "director": "William Eubank",
+    "reparto": [
+      "Liam Hemsworth",
+      "Russell Crowe",
+      "Luke Hemsworth",
+      "Ricky Whittle",
+      "Milo Ventimiglia",
+      "Chika Ikogwe",
+      "Daniel MacPherson",
+      "Robert Rabiah",
+      "Jack Finsterer"
+    ],
+    "duracion": "1h 53m",
+    "trailer": "7vHG3DqEo7Y",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/969492",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/969492"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "575265",
+    "tipo": "movie",
+    "titulo": "Misión: Imposible - Sentencia final",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mKK7cVNg4mQmKl0Qry9fvr5AqP7.jpg",
+    "posterError": "",
+    "sinopsis": "El agente Ethan Hunt continúa su misión de impedir que Gabriel controle el tecnológicamente omnipotente programa de IA conocido como La Entidad.",
+    "generos": [
+      "action",
+      "thriller",
+      "adventure"
+    ],
+    "director": "Christopher McQuarrie",
+    "reparto": [
+      "Tom Cruise",
+      "Hayley Atwell",
+      "Ving Rhames",
+      "Simon Pegg",
+      "Esai Morales",
+      "Pom Klementieff",
+      "Henry Czerny",
+      "Holt McCallany",
+      "Janet McTeer"
+    ],
+    "duracion": "2h 49m",
+    "trailer": "Zk8gDi2ef9Y",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/575265",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/575265"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "575264",
+    "tipo": "movie",
+    "titulo": "Misión: Imposible - Sentencia mortal parte uno",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/83sGKvCv2T2CulYbd40Aeduc7n2.jpg",
+    "posterError": "",
+    "sinopsis": "Ethan Hunt y la IMF emprenden la misión más peligrosa a la que nunca se han enfrentado: rastrear una nueva y aterradora arma que amenaza a toda la humanidad antes de que caiga en las manos de un enemigo todopoderoso y misterioso.",
+    "generos": [
+      "action",
+      "adventure",
+      "thriller"
+    ],
+    "director": "Christopher McQuarrie",
+    "reparto": [
+      "Tom Cruise",
+      "Hayley Atwell",
+      "Ving Rhames",
+      "Simon Pegg",
+      "Rebecca Ferguson",
+      "Vanessa Kirby",
+      "Esai Morales",
+      "Pom Klementieff",
+      "Henry Czerny"
+    ],
+    "duracion": "2h 43m",
+    "trailer": "kYOw02V976s",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/575264",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/575264"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1002088",
+    "tipo": "movie",
+    "titulo": "Misiones cruzadas",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/eM0dIjnUmv4UFdy6vxTantBbXTW.jpg",
+    "posterError": "",
+    "sinopsis": "En esta prueba de fuego matrimonial, un agente que ahora es amo de casa acaba envuelto en una arriesgada misión con su esposa inspectora... que ignora el pasado del marido.",
+    "generos": [
+      "action",
+      "comedy"
+    ],
+    "director": "Lee Myung-hoon",
+    "reparto": [
+      "Hwang Jung-min",
+      "Yum Jung-ah",
+      "Jeon Hye-jin",
+      "Jeong Man-sik",
+      "Kim Chan-hyung",
+      "Kim Ju-hun",
+      "Cha Rae-hyung",
+      "Lee Ho-cheol",
+      "Kim Jun-han"
+    ],
+    "duracion": "1h 40m",
+    "trailer": "ukOQwgbZk9U",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1002088",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1002088"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1579433",
+    "tipo": "movie",
+    "titulo": "Misiones cruzadas 2",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5c414htW0Cwhib9ORqZn7x9brHB.jpg",
+    "posterError": "",
+    "sinopsis": "Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon.",
+    "generos": [
+      "action",
+      "comedy"
+    ],
+    "director": "Lee Myung-hoon",
+    "reparto": [
+      "Hwang Jung-min",
+      "Yum Jung-ah",
+      "Jeong Man-sik",
+      "Yoon Kyung-ho",
+      "Im Sung-jae",
+      "Cha In-pyo",
+      "Kim Guk-hee",
+      "Cha Rae-hyung",
+      "Lee Ho-cheol"
+    ],
+    "duracion": "1h 53m",
+    "trailer": "aDrr_NnPoAY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1579433",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1579433"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "768362",
+    "tipo": "movie",
+    "titulo": "Missing",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5Q59hQEwqRURySkT9Fc7wznjQ2L.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando su madre desaparece estando de vacaciones en Colombia con su nuevo novio, la búsqueda de respuestas por parte de June se ve entorpecida por la burocracia internacional. Atascada en Los Ángeles, a miles de kilómetros de distancia, June utiliza toda la tecnología a su disposición para intentar encontrarla antes de que sea demasiado tarde. Pero cuanto más profundiza en su búsqueda, su investigación digital levanta más preguntas que respuestas… y cuando June revela secretos sobre su madre, se da cuenta de que nunca la conoció realmente. Secuela de 'Searching' (2018).",
+    "generos": [
+      "drama",
+      "mystery",
+      "thriller"
+    ],
+    "director": "Will Merrick",
+    "reparto": [
+      "Storm Reid",
+      "Joaquim de Almeida",
+      "Ken Leung",
+      "Amy Landecker",
+      "Daniel Henney",
+      "Nia Long",
+      "Megan Suri",
+      "Tim Griffin",
+      "Rick Chambers"
+    ],
+    "duracion": "1h 51m",
+    "trailer": "-iHlvyFPbfQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/768362",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/768362"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "945729",
+    "tipo": "movie",
+    "titulo": "Misterio en Venecia",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kWz6Aa2chxcNUgAQNooYS4yyLkC.jpg",
+    "posterError": "",
+    "sinopsis": "En la Venecia posterior a la Segunda Guerra Mundial, Poirot, ahora retirado y viviendo en su propio exilio, asiste a regañadientes a una sesión de espiritismo, cuando uno de los invitados es asesinado, por lo que depende del ex detective descubrir una vez más al asesino.",
+    "generos": [
+      "mystery",
+      "thriller",
+      "crime"
+    ],
+    "director": "Kenneth Branagh",
+    "reparto": [
+      "Kenneth Branagh",
+      "Kyle Allen",
+      "Camille Cottin",
+      "Jamie Dornan",
+      "Tina Fey",
+      "Jude Hill",
+      "Ali Khan",
+      "Emma Laird",
+      "Kelly Reilly"
+    ],
+    "duracion": "1h 44m",
+    "trailer": "kDGpcy91RQs",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/945729",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/945729"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "816904",
+    "tipo": "movie",
+    "titulo": "Momias",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/nqt0jrqBG2zEScNkTuuRAd11Unc.jpg",
+    "posterError": "",
+    "sinopsis": "En las entrañas de la tierra, ¡existe una ciudad de momias! Por mandato imperial, la Princesa Nefer debe casarse con Thut, un ex auriga de carros. Ninguno desea el matrimonio; Nefer porque ansía la libertad, y Thut porque es alérgico al matrimonio. Pero los designios de los dioses son irrevocables: Thut deberá desposar a Nefer y custodiar el anillo real que el Faraón le ha otorgado; si algo le ocurriera a este, Thut perdería los ojos y la lengua. Mientras tanto, en nuestro mundo, Lord Carnaby lleva a cabo una excavación arqueológica y encuentra algo único: ¡un anillo de boda real egipcia! Thut debe ir al mundo de los humanos para recuperarlo. Le acompaña Sekhem, su hermano de 12 años, con su mascota cocodrilo, y Nefer. Juntos vivirán una gran aventura en la moderna Londres y descubrirán algo que no entraba en sus planes: enamorarse.",
+    "generos": [
+      "animation",
+      "adventure",
+      "fantasy",
+      "family",
+      "comedy"
+    ],
+    "director": "Juan Jesús García Galocha",
+    "reparto": [
+      "Joe Thomas",
+      "Eleanor Tomlinson",
+      "Santiago Winder",
+      "Hugh Bonneville",
+      "Sean Bean",
+      "Shakka",
+      "Dan Starkey",
+      "Celia Imrie",
+      "Morwenna Banks"
+    ],
+    "duracion": "1h 28m",
+    "trailer": "1f43dJ8pvBg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/816904",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/816904"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1050035",
+    "tipo": "movie",
+    "titulo": "Monstruo",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8frC5TllwK0jnQCqgZDE8xzsT5b.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando su joven hijo Minato empieza a comportarse de forma extraña, su madre siente que algo va mal. Al descubrir que el responsable de todo ello es un profesor, irrumpe en la escuela exigiendo saber qué está pasando. Pero a medida que la historia se desarrolla a través de los ojos de la madre, el profesor y el niño, la verdad va saliendo a la luz, poco a poco...",
+    "generos": [
+      "mystery",
+      "thriller",
+      "drama"
+    ],
+    "director": "Hirokazu Koreeda",
+    "reparto": [
+      "Sakura Ando",
+      "Soya Kurokawa",
+      "Hinata Hiiragi",
+      "Eita Nagayama",
+      "Yuko Tanaka",
+      "Mitsuki Takahata",
+      "Akihiro Kakuta",
+      "Shidou Nakamura"
+    ],
+    "duracion": "2h 5m",
+    "trailer": "lA9ADgHQ3yk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1050035",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1050035"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "762509",
+    "tipo": "movie",
+    "titulo": "Mufasa: El rey león",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/dmw74cWIEKaEgl5Dv3kUTcCob6D.jpg",
+    "posterError": "",
+    "sinopsis": "Rafiki debe transmitir la leyenda de Mufasa a la joven cachorro de león Kiara, hija de Simba y Nala, y con Timón y Pumba prestando su estilo característico. Mufasa, un cachorro huérfano, perdido y solo, conoce a un simpático león llamado Taka, heredero de un linaje real. Este encuentro casual pone en marcha un viaje de un extraordinario grupo de inadaptados que buscan su destino.",
+    "generos": [
+      "adventure",
+      "family",
+      "animation"
+    ],
+    "director": "Barry Jenkins",
+    "reparto": [
+      "Aaron Pierre",
+      "Kelvin Harrison Jr.",
+      "Tiffany Boone",
+      "Kagiso Lediga",
+      "Preston Nyman",
+      "Blue Ivy Carter",
+      "John Kani",
+      "Mads Mikkelsen"
+    ],
+    "duracion": "1h 58m",
+    "trailer": "GWTeGrr7yF0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/762509",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/762509"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "897160",
+    "tipo": "movie",
+    "titulo": "Mujer Valiente",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/hdqbujWmlmsdVm62Ob8sGuC2kDk.jpg",
+    "posterError": "",
+    "sinopsis": "Es una película de acción de héroes orientada a la vida que cuenta la historia de una mujer que alguna vez fue prospecto del boxeo, pero que se convirtió en maestra a plazo fijo y enfrenta la injusticia que tiene que soportar para convertirse en una profesora a tiempo completo. Basado en el webtoon original de Naver del mismo nombre.",
+    "generos": [
+      "action",
+      "drama",
+      "comedy"
+    ],
+    "director": "Park Jin-pyo",
+    "reparto": [
+      "Shin Hae-sun",
+      "Lee Jun-young",
+      "Park Jung-woo",
+      "Park Hyuk-kwon",
+      "Cha Chung-hwa",
+      "Son Sook",
+      "Lee Joong-ok",
+      "Lee Chan-hyeong",
+      "Bae Hyeon-jun"
+    ],
+    "duracion": "1h 52m",
+    "trailer": "nLx7YXszBYI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/897160",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/897160"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1297107",
+    "tipo": "movie",
+    "titulo": "My Girlfriend Is Crazy About Black Guy",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jhzKqwkcx5cFOAkUMHfMR08n9rH.jpg",
+    "posterError": "",
+    "sinopsis": "An erotic film about the relationship of a Korean woman with a black friend who stays at her boyfriend's house.",
+    "generos": [
+      "romance"
+    ],
+    "director": "Lee Sang-soo",
+    "reparto": [
+      "Lee Soo",
+      "Joey",
+      "Shin Yeon-woo"
+    ],
+    "duracion": "1h 16m",
+    "trailer": "",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1297107",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1297107"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1304434",
+    "tipo": "movie",
+    "titulo": "Nadie",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mCa8Pb4L0X56gxV1sIQkLJ2RKz0.jpg",
+    "posterError": "",
+    "sinopsis": "El pequeño demonio cerdo decidió abandonar la Montaña Langlang y formar un equipo de base con el demonio sapo, el demonio comadreja y el demonio gorila, para emprender el viaje hacia el oeste.",
+    "generos": [
+      "animation",
+      "adventure",
+      "fantasy",
+      "comedy"
+    ],
+    "director": "Yu Shui",
+    "reparto": [
+      "Chen Ziping",
+      "Lu Yang",
+      "Dong Wenliang",
+      "Liu Cong",
+      "Lin Qiang",
+      "Zhang Wentian",
+      "Li Meng",
+      "Chen Zhe"
+    ],
+    "duracion": "1h 58m",
+    "trailer": "XmpXSsyqPjI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1304434",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1304434"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1007734",
     "tipo": "movie",
     "titulo": "Nadie 2",
@@ -602,6 +1125,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "895549",
+    "tipo": "movie",
+    "titulo": "Nyad",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fm1UBC4HGA3INXZvdkBSIUH6T6L.jpg",
+    "posterError": "",
+    "sinopsis": "A los 60 años, la nadadora Diana Nyad se propone hacer realidad el sueño de su vida: la travesía de más de 160 km en mar abierto de Cuba a Florida.",
+    "generos": [
+      "drama",
+      "history"
+    ],
+    "director": "Elizabeth Chai Vasarhelyi",
+    "reparto": [
+      "Annette Bening",
+      "Jodie Foster",
+      "Rhys Ifans",
+      "Ethan Jones Romero",
+      "Luke Cosgrove",
+      "Jeena Yi",
+      "Eric T. Miller",
+      "Anne Marie Kempf",
+      "Carolyn McCormick"
+    ],
+    "duracion": "2h 1m",
+    "trailer": "3anCgVSQb3Q",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/895549",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/895549"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1339713",
     "tipo": "movie",
     "titulo": "Obsession",
@@ -785,6 +1345,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/872585"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "753336",
+    "tipo": "movie",
+    "titulo": "Origin",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/dY0m1fypdNPp61kcmLdsk7KIR7C.jpg",
+    "posterError": "",
+    "sinopsis": "While investigating the global phenomenon of caste and its dark influence on society, a journalist faces unfathomable personal loss and uncovers the beauty of human resilience.",
+    "generos": [
+      "drama",
+      "history"
+    ],
+    "director": "Ava DuVernay",
+    "reparto": [
+      "Aunjanue Ellis-Taylor",
+      "Niecy Nash-Betts",
+      "Jon Bernthal",
+      "Emily Yancy",
+      "Finn Wittrock",
+      "Victoria Pedretti",
+      "Jasmine Cephas Jones",
+      "Isha Blaaker"
+    ],
+    "duracion": "2h 21m",
+    "trailer": "pAweg5PaMuw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/753336",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/753336"
       }
     ],
     "reproductor": "playlatin"
@@ -1043,6 +1639,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1291608"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "420808",
+    "tipo": "movie",
+    "titulo": "Peter Pan & Wendy",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lKZL8NoBarEggebN9pCUDVUXrcI.jpg",
+    "posterError": "",
+    "sinopsis": "Wendy Darling, una niña que no quiere ir al internado, conoce a Peter Pan, un niño que se niega a crecer. Junto a sus hermanos y a Campanilla, un hada diminuta, viajará con Peter hasta el mágico mundo de Nunca Jamás. Allí conocerá a un malvado pirata, el Capitán Garfio, y se embarcará en una apasionante aventura que cambiará su vida para siempre.",
+    "generos": [
+      "family",
+      "fantasy",
+      "action",
+      "adventure"
+    ],
+    "director": "David Lowery",
+    "reparto": [
+      "Alexander Molony",
+      "Ever Anderson",
+      "Jude Law",
+      "Yara Shahidi",
+      "Alyssa Wapanatâhk",
+      "Jim Gaffigan",
+      "Joshua Blue Pickering",
+      "Jacobi Jupe"
+    ],
+    "duracion": "1h 46m",
+    "trailer": "SWeW4wokcv8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/420808",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/420808"
       }
     ],
     "reproductor": "playlatin"
@@ -1595,6 +2229,36 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1375441"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1254181",
+    "tipo": "movie",
+    "titulo": "Primo Appuntamento",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/hT3hIoNkMgSbK93UWIWycyCtHva.jpg",
+    "posterError": "",
+    "sinopsis": "No tenemos una sinopsis en español. Ayúdamos a ampliar nuestra base de datos añadiendo una.",
+    "generos": [
+      "romance",
+      "thriller"
+    ],
+    "director": "Andrea D'Agostino",
+    "reparto": [
+      "Pia Paoletti",
+      "Mattia Fiorentini"
+    ],
+    "duracion": "",
+    "trailer": "oRVOE4StAy0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1254181",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1254181"
       }
     ],
     "reproductor": "playlatin"
@@ -2724,6 +3388,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "974931",
+    "tipo": "movie",
+    "titulo": "Sangrientos dieciséis",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2uQ0klOw0jdm7ipUSDsab5Q72b4.jpg",
+    "posterError": "",
+    "sinopsis": "Después de que su madre es asesinada en Halloween, una adolescente rebelde viaja en el tiempo a 1987, donde debe detener al joven aspirante a asesino y volver a la línea de tiempo que le corresponde antes de quedar atrapada en el pasado para siempre.",
+    "generos": [
+      "horror",
+      "comedy",
+      "science fiction"
+    ],
+    "director": "Nahnatchka Khan",
+    "reparto": [
+      "Kiernan Shipka",
+      "Olivia Holt",
+      "Troy Leigh-Anne Johnson",
+      "Lochlyn Munro",
+      "Charlie Gillespie",
+      "Kelcey Mawema",
+      "Jonathan Potts",
+      "Stephi Chin-Salvo"
+    ],
+    "duracion": "1h 44m",
+    "trailer": "51cEc1IlHlE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/974931",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/974931"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "951491",
     "tipo": "movie",
     "titulo": "Saw X",
@@ -3674,6 +4375,39 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1061474"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1236814",
+    "tipo": "movie",
+    "titulo": "Swapping Workshop for Middle-aged Couples",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/1iVFVLcw9VN1P9kSrit8uw0iBUH.jpg",
+    "posterError": "",
+    "sinopsis": "The young deputy Dong-sik and his wife, along with the middle-aged couple manager, went on a trip together as a couple. In fact, Dong-sik became involved in their friendship trip with ambitions for promotion. However, Dong-sik's wife, Eun-joo, takes care of her wives and is full of dissatisfaction because she seems to have become a helper for them instead of a trip. By chance, Dong-sik witnesses the manager's wife, Mal-sook, having an affair with her manager Seong-gil. In order to shut Dong-sik's mouth, Mal-sook starts her secret proposal...",
+    "generos": [
+      "romance"
+    ],
+    "director": "Kim Tae-hoon",
+    "reparto": [
+      "Dal Rae",
+      "Do Hee",
+      "Jang Mi",
+      "Han Seok-bong",
+      "Hun-i",
+      "Woo Yeol"
+    ],
+    "duracion": "1h 9m",
+    "trailer": "",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1236814",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1236814"
       }
     ],
     "reproductor": "playlatin"
