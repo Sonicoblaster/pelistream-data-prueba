@@ -1,9 +1,10 @@
 {
   "version": 1,
-  "total": 519,
+  "total": 539,
   "files": [
     "catalogo.json",
-    "catalogo2.json"
+    "catalogo2.json",
+    "catalogo3.json"
   ],
-  "actualizado": "2027-01-01T20:46:07.818Z"
+  "actualizado": "2027-01-01T20:59:46.894Z"
 }
