@@ -1,5 +1,698 @@
 [
   {
+    "id": "1151272",
+    "tipo": "movie",
+    "titulo": "Sirat: Trance en el desierto",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/edEDZwU3kZerqdylZsyCn7feH23.jpg",
+    "posterError": "",
+    "sinopsis": "Un hombre y su hijo que llegan a una rave perdidos en medio de lo que se describen como las áridas y fantasmagóricas montañas del sur de Marruecos.",
+    "generos": [
+      "drama",
+      "thriller"
+    ],
+    "director": "Óliver Laxe",
+    "reparto": [
+      "Sergi López",
+      "Bruno Núñez",
+      "Stefania Gadda",
+      "Joshua Liam Henderson",
+      "Richard Bellamy",
+      "Tonin Janvier",
+      "Jade Oukid",
+      "Ahmed Abbou",
+      "Abdellilah Madrari"
+    ],
+    "duracion": "2h 10m",
+    "trailer": "MB6SL4gsldc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1151272",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1151272"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1223601",
+    "tipo": "movie",
+    "titulo": "Sisu: Camino a la venganza",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/qQyc6t9dHS5dlIUt3ccCQnRIAc1.jpg",
+    "posterError": "",
+    "sinopsis": "Al regresar a la casa donde su familia fue brutalmente asesinada durante la guerra, «el hombre que se niega a morir» la desmantela, la carga en un camión y se propone reconstruirla en un lugar seguro en honor a ellos. Cuando el comandante del Ejército Rojo que mató a su familia regresa empeñado en terminar el trabajo, se produce una implacable y espectacular persecución a través del país, una lucha a muerte llena de escenas de acción increíbles e ingeniosas.",
+    "generos": [
+      "action",
+      "war",
+      "thriller"
+    ],
+    "director": "Jalmari Helander",
+    "reparto": [
+      "Jorma Tommila",
+      "Stephen Lang",
+      "Richard Brake",
+      "Tommi Korpela",
+      "Kaspar Velberg",
+      "Pääru Oja",
+      "Erki Laur",
+      "Maksim Demidov",
+      "Mart Nurk"
+    ],
+    "duracion": "1h 29m",
+    "trailer": "SzWyH7r5gM8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1223601",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1223601"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1100782",
+    "tipo": "movie",
+    "titulo": "Smile 2",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/aQtWauWpy5KQEHsBURDnoTD6svd.jpg",
+    "posterError": "",
+    "sinopsis": "La estrella del pop mundial Skye Riley está a punto de embarcarse en una nueva gira mundial cuando empieza a experimentar una serie de sucesos cada vez más aterradores e inexplicables. Angustiada por la espiral de horrores y la abrumadora presión de la fama, Skye tendrá que enfrentarse a su oscuro pasado para recuperar el control de su vida antes de que sea demasiado tarde. Secuela del exitoso film de terror 'Smile' (2022).",
+    "generos": [
+      "horror",
+      "mystery"
+    ],
+    "director": "Parker Finn",
+    "reparto": [
+      "Naomi Scott",
+      "Rosemarie DeWitt",
+      "Lukas Gage",
+      "Miles Gutierrez-Riley",
+      "Peter Jacobson",
+      "Ray Nicholson",
+      "Dylan Gelula",
+      "Raúl Castillo",
+      "Kyle Gallner"
+    ],
+    "duracion": "2h 7m",
+    "trailer": "in32xrxrzzU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1100782",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1100782"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1562642",
+    "tipo": "movie",
+    "titulo": "Soldado fantasma",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tqiST8qoz4XIYfCDrNskNzlDNq5.jpg",
+    "posterError": "",
+    "sinopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
+    "generos": [
+      "action",
+      "thriller"
+    ],
+    "director": "William Eubank",
+    "reparto": [
+      "Jim Caviezel",
+      "Cameron Gayden",
+      "Olivia Thirlby",
+      "Shea Whigham",
+      "Beau Knapp",
+      "Michael Ironside",
+      "Garret Dillahunt",
+      "Carlos Gómez",
+      "Ricky Whittle"
+    ],
+    "duracion": "1h 30m",
+    "trailer": "l0pTZqZWs-c",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1562642",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1562642"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "939243",
+    "tipo": "movie",
+    "titulo": "Sonic 3: La película",
+    "anio": "2020",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/4Hd5l8sdi2Fhkh34X1B1ziXsQeA.jpg",
+    "posterError": "",
+    "sinopsis": "Sonic disfruta de una vida tranquila junto a sus amigos Tom, Maddie y Tails. Sin embargo, la aparición de Shadow, un misterioso erizo de extraordinarios poderes movido por la ira y la venganza, amenaza con ponerlo todo patas arriba. Ante un enemigo más poderoso y peligroso que nunca, Sonic deberá unir fuerzas con sus inseparables compañeros y enfrentarse a una amenaza que pondrá a prueba sus habilidades, su valentía y sus principios. Una trepidante aventura llena de acción, humor y emoción en la que el erizo azul descubrirá que no todos los enemigos pueden convertirse en amigos tan fácilmente.",
+    "generos": [
+      "action",
+      "science fiction",
+      "comedy",
+      "family"
+    ],
+    "director": "Jeff Fowler",
+    "reparto": [
+      "Ben Schwartz",
+      "Jim Carrey",
+      "Keanu Reeves",
+      "Idris Elba",
+      "Colleen O'Shaughnessey",
+      "James Marsden",
+      "Tika Sumpter",
+      "Lee Majdoub",
+      "Krysten Ritter"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "TBd2xLdeNdk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/939243",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/939243"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1119090",
+    "tipo": "movie",
+    "titulo": "Soy Frankelda",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bp7TxHXrUlTfCIiA0z2pdkX9X56.jpg",
+    "posterError": "",
+    "sinopsis": "Frankelda, una decidida escritora mexicana del siglo XIX, viaja a su subconsciente para enfrentarse a los monstruos sobre los que ha escrito. Guiada por un príncipe atormentado, deberá restablecer el equilibrio entre ficción y realidad antes de que sea demasiado tarde.",
+    "generos": [
+      "animation",
+      "fantasy",
+      "horror",
+      "adventure",
+      "family"
+    ],
+    "director": "Arturo Ambriz",
+    "reparto": [
+      "Mireya Mendoza",
+      "Arturo Mercado Jr.",
+      "Luis Leonardo Suarez",
+      "Gaby Cárdenas",
+      "Beto Castillo",
+      "Magda Giner",
+      "Carlos Segundo",
+      "Idzi Dutkiewicz"
+    ],
+    "duracion": "1h 44m",
+    "trailer": "diRwnGRr-Ko",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1119090",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1119090"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "969681",
+    "tipo": "movie",
+    "titulo": "Spider-Man: Brand New Day",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+    "posterError": "",
+    "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Destin Daniel Cretton",
+    "reparto": [
+      "Tom Holland",
+      "Sadie Sink",
+      "Tramell Tillman",
+      "Zendaya",
+      "Jacob Batalon",
+      "Jon Bernthal",
+      "Mark Ruffalo",
+      "Florence Pugh"
+    ],
+    "duracion": "2h 25m",
+    "trailer": "owfWVJoxXR4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/969681",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/969681"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "569094",
+    "tipo": "movie",
+    "titulo": "Spider-Man: Cruzando el Multiverso",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/37WcNMgNOMxdhT87MFl7tq7FM1.jpg",
+    "posterError": "",
+    "sinopsis": "Miles Morales regresa en una nueva aventura a través del Multiverso, donde volverá a encontrarse con Gwen Stacy y conocerá a un extraordinario equipo formado por diferentes versiones de Spider-Man. Juntos deberán enfrentarse a una poderosa amenaza que pone en peligro todas las realidades. Sin embargo, las diferencias sobre cómo afrontar el peligro llevarán a Miles a cuestionar las decisiones de sus compañeros y a tomar su propio camino. Ante la difícil elección de proteger el Multiverso o salvar a las personas que más quiere, el joven héroe tendrá que demostrar su valentía y descubrir qué significa realmente ser Spider-Man.",
+    "generos": [
+      "animation",
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Joaquim Dos Santos",
+    "reparto": [
+      "Shameik Moore",
+      "Hailee Steinfeld",
+      "Oscar Isaac",
+      "Brian Tyree Henry",
+      "Luna Lauren Vélez",
+      "Jake Johnson",
+      "Jason Schwartzman",
+      "Issa Rae"
+    ],
+    "duracion": "2h 20m",
+    "trailer": "0BJ9J5ZFMSI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/569094",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/569094"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1241983",
+    "tipo": "movie",
+    "titulo": "Sueños de trenes",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2gE6z0de4RZVW7YG1IcYBClH9MZ.jpg",
+    "posterError": "",
+    "sinopsis": "Un leñador introvertido pero afable se topa con el amor y la pérdida durante una época de cambios colosales en los EE. UU. de principios del siglo XX.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Clint Bentley",
+    "reparto": [
+      "Joel Edgerton",
+      "Felicity Jones",
+      "Nathaniel Arcand",
+      "Clifton Collins Jr.",
+      "John Diehl",
+      "Paul Schneider",
+      "Kerry Condon",
+      "William H. Macy",
+      "Will Patton"
+    ],
+    "duracion": "1h 42m",
+    "trailer": "_Nk8TrBHOrA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1241983",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1241983"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "502356",
+    "tipo": "movie",
+    "titulo": "Super Mario Bros: La película",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5AIZhT8vwdut7ILImXk0bfRPbaX.jpg",
+    "posterError": "",
+    "sinopsis": "Mientras trabajan en una avería subterránea, los fontaneros de Brooklyn, Mario y su hermano Luigi, viajan por una misteriosa tubería hasta un nuevo mundo mágico. Pero, cuando los hermanos se separan, Mario deberá emprender una épica misión para encontrar a Luigi. Con la ayuda del champiñón local Toad y unas cuantas nociones de combate de la guerrera líder del Reino Champiñón, la princesa Peach, Mario descubre todo el poder que alberga en su interior.",
+    "generos": [
+      "family",
+      "comedy",
+      "adventure",
+      "fantasy",
+      "animation"
+    ],
+    "director": "Aaron Horvath",
+    "reparto": [
+      "Chris Pratt",
+      "Anya Taylor-Joy",
+      "Charlie Day",
+      "Jack Black",
+      "Keegan-Michael Key",
+      "Seth Rogen",
+      "Fred Armisen",
+      "Sebastian Maniscalco"
+    ],
+    "duracion": "1h 33m",
+    "trailer": "uSDMbe64zTg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/502356",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/502356"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1061474",
+    "tipo": "movie",
+    "titulo": "Superman",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fvUJb08yatV2b3NUSwuYdQKYoFd.jpg",
+    "posterError": "",
+    "sinopsis": "En un mundo que ha perdido la fe en la bondad, Superman lucha por reconciliar su herencia kryptoniana con los valores humanos que moldearon su carácter. Criado en la Tierra, representa la verdad, la justicia y el estilo americano, pero debe enfrentarse a un mundo cínico que cuestiona sus ideales. Entre el deber de proteger a la humanidad y la búsqueda de su identidad, Superman demuestra que la esperanza y la bondad nunca pasan de moda, incluso en los tiempos más oscuros, inspirando a otros a creer en un futuro mejor.",
+    "generos": [
+      "science fiction",
+      "adventure",
+      "action"
+    ],
+    "director": "James Gunn",
+    "reparto": [
+      "David Corenswet",
+      "Rachel Brosnahan",
+      "Nicholas Hoult",
+      "Edi Gathegi",
+      "Nathan Fillion",
+      "Isabela Merced",
+      "María Gabriela de Faría",
+      "Skyler Gisondo"
+    ],
+    "duracion": "2h 10m",
+    "trailer": "JCl5ohdEtv8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1061474",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1061474"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1141868",
+    "tipo": "movie",
+    "titulo": "Tante Siska",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ui5arpwdiTrnAJ3P5Ue6XPSBMQx.jpg",
+    "posterError": "",
+    "sinopsis": "No tenemos una sinopsis en español. Ayúdamos a ampliar nuestra base de datos añadiendo una.",
+    "generos": [
+      "drama",
+      "romance"
+    ],
+    "director": "",
+    "reparto": [],
+    "duracion": "",
+    "trailer": "",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1141868",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1141868"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "719221",
+    "tipo": "movie",
+    "titulo": "Tarot",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mGuNJpSbaKcpsfDf05VAcN9h9vb.jpg",
+    "posterError": "",
+    "sinopsis": "Un grupo de amigos de la universidad comienzan a morir de maneras relacionadas con su fortuna después de que les lean los horóscopos.",
+    "generos": [
+      "horror"
+    ],
+    "director": "Anna Halberg",
+    "reparto": [
+      "Harriet Slater",
+      "Wolfgang Novogratz",
+      "Adain Bradley",
+      "Avantika",
+      "Jacob Batalon",
+      "Humberly González",
+      "Larsen Thompson",
+      "Olwen Fouéré",
+      "Sunčica Milanović"
+    ],
+    "duracion": "1h 32m",
+    "trailer": "16TplZqkpSc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/719221",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/719221"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1263256",
+    "tipo": "movie",
+    "titulo": "Terminagolf 2",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/utIg6Vghn65A7rz8tH9ItHUuCzU.jpg",
+    "posterError": "",
+    "sinopsis": "Happy, ya retirado del golf profesional, regresa al circuito no por gloria sino para financiar la escuela de danza de su hija, Viena.",
+    "generos": [
+      "comedy"
+    ],
+    "director": "Kyle Newacheck",
+    "reparto": [
+      "Adam Sandler",
+      "Julie Bowen",
+      "Christopher McDonald",
+      "Benny Safdie",
+      "Ben Stiller",
+      "Bad Bunny",
+      "John Daly",
+      "Dennis Dugan",
+      "Haley Joel Osment"
+    ],
+    "duracion": "1h 58m",
+    "trailer": "5UdZWEp9ghI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1263256",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1263256"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1034541",
+    "tipo": "movie",
+    "titulo": "Terrifier 3",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/iaGfB2itLC8exBvfLUoadS0Q6tP.jpg",
+    "posterError": "",
+    "sinopsis": "El payaso Art desata el caos entre los desprevenidos habitantes del condado de Miles mientras duermen plácidamente en Nochebuena. Tras sobrevivir a la masacre de Halloween perpetrada por el peor asesino en serie desde Jack el Destripador, Sienna y su hermano se esfuerzan por reconstruir sus vidas destrozadas. A medida que se acercan las fiestas de Navidad, intentan abrazar el espíritu navideño y dejar atrás los horrores del pasado. Pero justo cuando creen que están a salvo, el payaso Art regresa, decidido a convertir su alegría navideña en una nueva pesadilla. La temporada festiva se desmorona rápidamente mientras el payaso Art desata su retorcido terror marca de la casa, demostrando que ninguna festividad es segura.",
+    "generos": [
+      "horror"
+    ],
+    "director": "Damien Leone",
+    "reparto": [
+      "Lauren LaVera",
+      "David Howard Thornton",
+      "Samantha Scaffidi",
+      "Elliott Fullam",
+      "Margaret Anne Florence",
+      "Bryce Johnson",
+      "Alexa Blair Robertson",
+      "Antonella Rose"
+    ],
+    "duracion": "2h 5m",
+    "trailer": "Y2u6m2W428g",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1034541",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1034541"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "726759",
+    "tipo": "movie",
+    "titulo": "Tetris",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/qWZTrcZOIhWI4AkpferJFR5n5Ob.jpg",
+    "posterError": "",
+    "sinopsis": "Basada en la historia real del comercial de videojuegos estadounidense Henk Rogers y su descubrimiento del Tetris en 1988. Cuando se dispone a hacer que el juego sea disponible en el mundo, se mete en una peligrosa red de mentiras y corrupción que hay detrás de la Cortina de Hierro.",
+    "generos": [
+      "thriller",
+      "history",
+      "drama"
+    ],
+    "director": "Jon S. Baird",
+    "reparto": [
+      "Taron Egerton",
+      "Nikita Efremov",
+      "Sofia Lebedeva",
+      "Anthony Boyle",
+      "Ben Miles",
+      "Ken Yamamura",
+      "Igor Grabuzov",
+      "Oleg Stefan"
+    ],
+    "duracion": "1h 58m",
+    "trailer": "P3XojOorLOo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/726759",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/726759"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1182047",
+    "tipo": "movie",
+    "titulo": "The Apprentice (La historia de Trump)",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8pY0evcMcpwBHyKcMhsAZ3bk2my.jpg",
+    "posterError": "",
+    "sinopsis": "Un joven Donald Trump, ansioso por hacerse un nombre como hambriento segundo hijo de una familia adinerada en el Nueva York de los años 70, cae bajo el hechizo de Roy Cohn, el despiadado abogado que ayudaría a crear al Donald Trump que conocemos hoy. Cohn ve en Trump al protegido perfecto: alguien con una ambición desmedida, sed de éxito y dispuesto a hacer lo que haga falta para ganar.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Ali Abbasi",
+    "reparto": [
+      "Sebastian Stan",
+      "Jeremy Strong",
+      "Martin Donovan",
+      "Maria Bakalova",
+      "Catherine McNally",
+      "Charlie Carrick",
+      "Ben Sullivan",
+      "Mark Rendall"
+    ],
+    "duracion": "2h 2m",
+    "trailer": "f_7hVpxWXYY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1182047",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1182047"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "549509",
+    "tipo": "movie",
+    "titulo": "The Brutalist",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/3BwkIAjAdQY5Nn4HqDuXue5IZx6.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando el visionario arquitecto László Toth y su esposa Erzsébet huyen de la Europa de posguerra en 1947 para reconstruir su legado y ver el nacimiento de la América moderna, sus vidas cambian a causa de un misterioso y adinerado cliente.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Brady Corbet",
+    "reparto": [
+      "Adrien Brody",
+      "Felicity Jones",
+      "Guy Pearce",
+      "Joe Alwyn",
+      "Raffey Cassidy",
+      "Stacy Martin",
+      "Isaach de Bankolé",
+      "Alessandro Nivola",
+      "Ariane Labed"
+    ],
+    "duracion": "3h 35m",
+    "trailer": "vna5bN96xJg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/549509",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/549509"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "670292",
+    "tipo": "movie",
+    "titulo": "The Creator",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kf8MQ2HfBHWFriUjKCmrFH8vSIa.jpg",
+    "posterError": "",
+    "sinopsis": "En medio de una guerra futura entre la raza humana y las fuerzas de la inteligencia artificial, Joshua, un duro ex-agente de las fuerzas especiales que llora la desaparición de su esposa, es reclutado para cazar y matar al Creador, el escurridizo arquitecto de la IA avanzada que ha desarrollado una misteriosa arma con el poder de acabar con la guerra... y con la propia humanidad.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Gareth Edwards",
+    "reparto": [
+      "John David Washington",
+      "Madeleine Yuna Voyles",
+      "Gemma Chan",
+      "Allison Janney",
+      "Ken Watanabe",
+      "Sturgill Simpson",
+      "Amar Chadha-Patel",
+      "Marc Menchaca"
+    ],
+    "duracion": "2h 13m",
+    "trailer": "XAjf55_ALoM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/670292",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/670292"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "926393",
     "tipo": "movie",
     "titulo": "The Equalizer 3",
@@ -1253,6 +1946,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/791523"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1022796",
+    "tipo": "movie",
+    "titulo": "Wish: El poder de los deseos",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/1VXMrUioKfPAPSsezHKexx77Dbz.jpg",
+    "posterError": "",
+    "sinopsis": "Asha y una pequeña bola de energía ilimitada llamada Star demuestran que cuando la voluntad de un ser humano valiente se conecta con la magia de las estrellas, pueden suceder cosas maravillosas.",
+    "generos": [
+      "animation",
+      "family",
+      "fantasy",
+      "adventure"
+    ],
+    "director": "Chris Buck",
+    "reparto": [
+      "Ariana DeBose",
+      "Chris Pine",
+      "Alan Tudyk",
+      "Angelique Cabral",
+      "Victor Garber",
+      "Natasha Rothwell",
+      "Jennifer Kumiyama",
+      "Harvey Guillén"
+    ],
+    "duracion": "1h 35m",
+    "trailer": "Wksl-PoHC4w",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1022796",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1022796"
       }
     ],
     "reproductor": "playlatin"
