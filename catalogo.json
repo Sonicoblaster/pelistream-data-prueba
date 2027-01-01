@@ -73,6 +73,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1327862",
+    "tipo": "movie",
+    "titulo": "A pesar de ti",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/4lBPiTShr6vHvtnO7UBr35BarWs.jpg",
+    "posterError": "",
+    "sinopsis": "Morgan es una madre joven que intenta evitar que su hija Clara, de 16 años, cometa los mismos errores que ella, que se quedó embarazada y se casó demasiado joven, teniendo que aparcar sus propios sueños. La única persona que trae paz a la tensa relación madre-hija es Chris, su marido y padre de Clara. Pero esa paz se rompe cuando un trágico y extraño accidente trae desgarradoras consecuencias para ellas. Mientras lucha por reconstruir sus vidas, Morgan encuentra consuelo en la última persona que esperaba, mientras Clara se vuelve hacia el único chico que le han prohibido ver.",
+    "generos": [
+      "romance",
+      "drama"
+    ],
+    "director": "Josh Boone",
+    "reparto": [
+      "Allison Williams",
+      "Mckenna Grace",
+      "Dave Franco",
+      "Mason Thames",
+      "Scott Eastwood",
+      "Willa Fitzgerald",
+      "Clancy Brown",
+      "Sam Morelos"
+    ],
+    "duracion": "1h 56m",
+    "trailer": "-Wsx4zQNHw4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1327862",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1327862"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1197306",
     "tipo": "movie",
     "titulo": "A Working Man",
@@ -217,6 +253,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/425274"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1087891",
+    "tipo": "movie",
+    "titulo": "Amateur",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/9WPWF0AmklsKclrXeyKXbQ543ZA.jpg",
+    "posterError": "",
+    "sinopsis": "Charlie Heller es un brillante pero introvertido decodificador de la CIA que trabaja en una oficina en el sótano de la sede de Langley. Su vida cambia radicalmente cuando su esposa muere en un ataque terrorista en Londres. Cuando sus supervisores se niegan a tomar cartas en el asunto, él mismo toma las riendas y se embarca en un peligroso viaje por todo el mundo para localizar a los responsables. Su inteligencia puede ser el arma definitiva para llevar a cabo su venganza.",
+    "generos": [
+      "thriller",
+      "action"
+    ],
+    "director": "James Hawes",
+    "reparto": [
+      "Rami Malek",
+      "Holt McCallany",
+      "Danny Sapani",
+      "Rachel Brosnahan",
+      "Michael Stuhlbarg",
+      "Laurence Fishburne",
+      "Julianne Nicholson",
+      "Caitríona Balfe"
+    ],
+    "duracion": "2h 3m",
+    "trailer": "_F24JE6T5co",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1087891",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1087891"
       }
     ],
     "reproductor": "playlatin"
@@ -555,6 +627,45 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/447273"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "991494",
+    "tipo": "movie",
+    "titulo": "Bob Esponja: Una aventura pirata",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8pE6H7PHwINoQYPPU1fEcQz5gQ6.jpg",
+    "posterError": "",
+    "sinopsis": "Desesperado por ser un gran tipo, Bob Esponja se propone demostrar su valentía al Sr. Krabs siguiendo a The Flying Dutchman, un misterioso pirata fantasma, en una aventura marítima que lo lleva a las profundidades más profundas del mar profundo, donde ninguna Esponja ha ido antes.",
+    "generos": [
+      "adventure",
+      "family",
+      "animation",
+      "comedy",
+      "fantasy"
+    ],
+    "director": "Derek Drymon",
+    "reparto": [
+      "Tom Kenny",
+      "Mark Hamill",
+      "Clancy Brown",
+      "Bill Fagerbakke",
+      "Rodger Bumpass",
+      "Carolyn Lawrence",
+      "Mr. Lawrence",
+      "George López"
+    ],
+    "duracion": "1h 28m",
+    "trailer": "VPBk6izFecU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/991494",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/991494"
       }
     ],
     "reproductor": "playlatin"
@@ -927,6 +1038,46 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1156594"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1167307",
+    "tipo": "movie",
+    "titulo": "David: Una aventura gigante",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/dRGOzTWMvRPGeOXKU0FIyG3YVO5.jpg",
+    "posterError": "",
+    "sinopsis": "En un reino gobernado por el miedo, un joven pastor se atreve a enfrentarse a un gigante y a la oscuridad que se oculta tras él. Su valor despertará a una nación y demostrará que la verdadera fuerza proviene de la confianza, no del poder.",
+    "generos": [
+      "animation",
+      "family",
+      "drama",
+      "history",
+      "adventure"
+    ],
+    "director": "Brent Dawes",
+    "reparto": [
+      "Brandon Engman",
+      "Brian Stivale",
+      "Shahar Taboch",
+      "Aaron Tavaler",
+      "Hector",
+      "Miri Mesika",
+      "Jack Wagman",
+      "Jonathan Shaboo",
+      "Sloan Lucas Muldown"
+    ],
+    "duracion": "1h 55m",
+    "trailer": "Mm4u1Ym6P68",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1167307",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1167307"
       }
     ],
     "reproductor": "playlatin"
@@ -2072,6 +2223,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "710295",
+    "tipo": "movie",
+    "titulo": "Hombre lobo",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6bYzhQ4DbuyEKmekOJosDBTfAyu.jpg",
+    "posterError": "",
+    "sinopsis": "Blake es un hombre casado y padre de familia residente en San Francisco que hereda la remota casa donde creció en una zona rural de Oregón tras la desaparición de su propio padre, dado por muerto. En plena crisis de pareja con su enérgica esposa Charlotte, Blake la convence para tomarse un descanso de la gran ciudad y visitar la propiedad con su hija Ginger. Todo se tuerce cuando, de camino a la granja y en plena noche, la familia sufre el brutal ataque de un animal al que no consiguen ver y, en un intento desesperado por huir, se atrincheran dentro de la casa mientras la criatura merodea por la zona. Pero, con el paso de las horas, Blake comienza a comportarse de un modo extraño y a convertirse en algo irreconocible...",
+    "generos": [
+      "horror",
+      "thriller"
+    ],
+    "director": "Leigh Whannell",
+    "reparto": [
+      "Christopher Abbott",
+      "Julia Garner",
+      "Matilda Firth",
+      "Sam Jaeger",
+      "Ben Prendergast",
+      "Zac Chandler",
+      "Benedict Hardie",
+      "Milo Cawthorne",
+      "Leigh Whannell"
+    ],
+    "duracion": "1h 43m",
+    "trailer": "j9vJx4WYihs",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/710295",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/710295"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1058424",
     "tipo": "movie",
     "titulo": "Hope",
@@ -2336,6 +2524,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1248226",
+    "tipo": "movie",
+    "titulo": "Juegos de niños",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/sWhglhFoGA0T7n5U6Yi0t8LBGjA.jpg",
+    "posterError": "",
+    "sinopsis": "Brian acaba de ser despedido de su trabajo, y se convierte en un padre que se queda en casa. Acepta una invitación para jugar de otro padre, que resulta ser un bala perdida.",
+    "generos": [
+      "action",
+      "comedy"
+    ],
+    "director": "Luke Greenfield",
+    "reparto": [
+      "Alan Ritchson",
+      "Kevin James",
+      "Banks Pierce",
+      "Benjamin Pajak",
+      "Alan Tudyk",
+      "Sarah Chalke",
+      "Stephen Root",
+      "Paul Walter Hauser",
+      "Isla Fisher"
+    ],
+    "duracion": "1h 33m",
+    "trailer": "xGTq0blCPVQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1248226",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1248226"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1260649",
     "tipo": "movie",
     "titulo": "Jumanji: Mundo abierto",
@@ -2406,6 +2631,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1234821"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1326106",
+    "tipo": "movie",
+    "titulo": "Kaiju No. 8: Misión de reconocimiento",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/okYOor2hdF7EFjxs2TxSzwGeKEQ.jpg",
+    "posterError": "",
+    "sinopsis": "En un Japón repleto de Kaiju, Kafka Hibino trabaja como limpiador de monstruos. Tras reencontrarse con su amiga de la infancia, Mina Ashiro, una joven promesa de las Fuerzas de Defensa que luchan contra los Kaiju, decide intentar cumplir su antiguo sueño de unirse a las Fuerzas... cuando de repente se transforma en el poderoso Kaiju nº 8. Con la ayuda de un colega más joven, Reno Ichikawa, Kafka oculta su identidad mientras lucha por cumplir el sueño de su vida: aprobar el examen de las Fuerzas de Defensa y así poder estar al lado de Mina. Pero cuando un misterioso Kaiju inteligente ataca una base de las Fuerzas de Defensa, Kafka se enfrenta a una decisión crucial en una situación desesperada... Película recopilatoria que ofrece un resumen repleto de acción de la primera temporada y un nuevo episodio original, \"El día libre de Hoshina\".",
+    "generos": [
+      "animation",
+      "action",
+      "science fiction"
+    ],
+    "director": "Shigeyuki Miya",
+    "reparto": [
+      "Masaya Fukunishi",
+      "Wataru Katoh",
+      "Fairouz Ai",
+      "Tessyo Genda",
+      "Kengo Kawanishi",
+      "Keisuke Komoto",
+      "Kenta Miyake",
+      "Sayaka Senbongi"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "ojVHG26cnUE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1326106",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1326106"
       }
     ],
     "reproductor": "playlatin"
@@ -2559,6 +2821,79 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1534281",
+    "tipo": "movie",
+    "titulo": "Knifeman",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/svbac6A6IZODgCcHgvAtvGq3K4s.jpg",
+    "posterError": "",
+    "sinopsis": "Mild-mannered IRS employee Horatio Hunt takes justice into his own hands to combat a monstrous threat to his city.",
+    "generos": [
+      "horror",
+      "thriller",
+      "action"
+    ],
+    "director": "MP Hayes",
+    "reparto": [
+      "John Swansiger",
+      "Gina Kim",
+      "Zeke Alton",
+      "Lauren Burton",
+      "Jack Mayer",
+      "Stevie Zaragoza",
+      "Bill Crowe",
+      "Sam Madden",
+      "Liliana Chomsky"
+    ],
+    "duracion": "",
+    "trailer": "XwV8AcwrnqU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1534281",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1534281"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1379266",
+    "tipo": "movie",
+    "titulo": "Kokuho. El maestro del kabuki",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bFTIaokNzOf3YUe0hd0JUCBc3ws.jpg",
+    "posterError": "",
+    "sinopsis": "Yoshizawa Ryo interpreta al actor de kabuki Kikuo, que nació en un clan yakuza pero, por un extraño giro del destino, acabó siendo acogido por una familia de actores de kabuki. A partir de entonces se dedica a las artes escénicas y se convierte en un actor de kabuki de gran talento.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Sang-il Lee",
+    "reparto": [
+      "Ryo Yoshizawa",
+      "Ryusei Yokohama",
+      "Ken Watanabe",
+      "Mitsuki Takahata",
+      "Shinobu Terajima",
+      "Min Tanaka",
+      "Nana Mori",
+      "Ai Mikami"
+    ],
+    "duracion": "2h 54m",
+    "trailer": "htY9T0KCyRY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1379266",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1379266"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1084199",
     "tipo": "movie",
     "titulo": "La acompañante",
@@ -2670,6 +3005,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "999075",
+    "tipo": "movie",
+    "titulo": "La chica zurda",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/xy1JERxBzMIEIlLt1mjKLTgrKLi.jpg",
+    "posterError": "",
+    "sinopsis": "Una madre soltera y sus dos hijas regresan a Taipei tras varios años viviendo en el campo para abrir un puesto en un bullicioso mercado nocturno. Cada una a su manera, tendrán que adaptarse a este nuevo entorno para llegar a fin de mes y conseguir mantener la unidad familiar. Tres generaciones de secretos familiares empiezan a desvelarse después de que su abuelo tradicional le diga a la hija menor, que es zurda, que nunca use su «mano del diablo».",
+    "generos": [
+      "drama"
+    ],
+    "director": "Tsou Shih-ching",
+    "reparto": [
+      "Ma Shih-yuan",
+      "Janel Tsai",
+      "Nina Ye",
+      "Brando Huang",
+      "Akio Chen",
+      "Chao Xin-Yan",
+      "Hsia Teng-hung",
+      "Alvin Lin",
+      "Blaire Chang"
+    ],
+    "duracion": "1h 49m",
+    "trailer": "DQPXi8Lfi8E",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/999075",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/999075"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1098006",
     "tipo": "movie",
     "titulo": "La fuente de la eterna juventud",
@@ -2743,6 +3114,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1284120",
+    "tipo": "movie",
+    "titulo": "La hermanastra fea",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/uI8ho9i1Dl6LUyyJ8ZqkE7SxVq4.jpg",
+    "posterError": "",
+    "sinopsis": "Elvira lucha contra su hermosa hermanastra en un reino donde la belleza reina suprema. Ella recurre a medidas extremas para cautivar al príncipe, en medio de una despiadada competición por la perfección física.",
+    "generos": [
+      "horror",
+      "comedy",
+      "drama"
+    ],
+    "director": "Emilie Blichfeldt",
+    "reparto": [
+      "Lea Myren",
+      "Ane Dahl Torp",
+      "Thea Sofie Loch Næss",
+      "Flo Fagerli",
+      "Isac Calmroth",
+      "Malte Gårdinger",
+      "Ralph Carlsson",
+      "Cecilia Forss"
+    ],
+    "duracion": "1h 49m",
+    "trailer": "eDI-MTUUq-8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1284120",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1284120"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "604079",
     "tipo": "movie",
     "titulo": "La larga marcha",
@@ -2775,6 +3183,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/604079"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1153714",
+    "tipo": "movie",
+    "titulo": "La muerte del unicornio",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/7ONypZBnKXAAzr1zCNDo88AD6qf.jpg",
+    "posterError": "",
+    "sinopsis": "Padre e hija, Ridley y Elliot, atropellan a un unicornio con su coche y lo llevan al refugio, en medio de la naturaleza, de un multimillonario director de una farmacéutica.",
+    "generos": [
+      "horror",
+      "fantasy",
+      "comedy"
+    ],
+    "director": "Alex Scharfman",
+    "reparto": [
+      "Paul Rudd",
+      "Jenna Ortega",
+      "Will Poulter",
+      "Richard E. Grant",
+      "Téa Leoni",
+      "Sunita Mani",
+      "Steve Park",
+      "Anthony Carrigan",
+      "Jessica Hynes"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "5arKLYdy6vg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1153714",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1153714"
       }
     ],
     "reproductor": "playlatin"
@@ -3080,6 +3526,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1355666",
+    "tipo": "movie",
+    "titulo": "Los desenredos del amor",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/osrlCIHYOlqOJaDh7zAaeaqh1LF.jpg",
+    "posterError": "",
+    "sinopsis": "Una adolescente enamoradiza planea conquistar al rompecorazones del instituto alisando su melena rizada... hasta que un nuevo alumno lo cambia todo.",
+    "generos": [
+      "romance",
+      "drama",
+      "comedy"
+    ],
+    "director": "Namkoong Sun",
+    "reparto": [
+      "Shin Eun-soo",
+      "Gong Myoung",
+      "Cha Woo-min",
+      "Youn Sang-hyun",
+      "Kang Mi-na",
+      "Choi Gyu-ri",
+      "Lee So-i",
+      "Shon Hee-rim",
+      "Ryu Seung-soo"
+    ],
+    "duracion": "1h 59m",
+    "trailer": "0HwDE0HXbqc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1355666",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1355666"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1300968",
     "tipo": "movie",
     "titulo": "Los juegos del hambre: Amanecer en la cosecha",
@@ -3150,6 +3634,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1233413"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1267905",
+    "tipo": "movie",
+    "titulo": "Los Rose",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lXumhtgMOxA3aqocplC8YIMwOv8.jpg",
+    "posterError": "",
+    "sinopsis": "La vida parece fácil para la pareja perfecta que forman Ivy y Theo: carreras de éxito, un matrimonio feliz y unos hijos estupendos. Pero detrás de la fachada de su supuesta vida ideal, se avecina una tormenta: la carrera de Theo se desploma mientras que las ambiciones de Ivy despegan, lo que desencadena una caja de Pandora de competitividad y resentimiento ocultos.",
+    "generos": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "director": "Jay Roach",
+    "reparto": [
+      "Olivia Colman",
+      "Benedict Cumberbatch",
+      "Andy Samberg",
+      "Kate McKinnon",
+      "Belinda Bromilow",
+      "Ncuti Gatwa",
+      "Sunita Mani",
+      "Zoë Chao",
+      "Jamie Demetriou"
+    ],
+    "duracion": "1h 45m",
+    "trailer": "E2-SjzMubhs",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1267905",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1267905"
       }
     ],
     "reproductor": "playlatin"
@@ -3571,6 +4093,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1195506",
+    "tipo": "movie",
+    "titulo": "Novocaine",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6YbTJhN5GJQOlZ1IyRiCyhKSiJE.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando la chica de sus sueños es secuestrada, Nate, un chico corriente, convierte su incapacidad para sentir dolor en una fuerza inesperada en su lucha por recuperarla.",
+    "generos": [
+      "action",
+      "comedy",
+      "thriller"
+    ],
+    "director": "Dan Berk",
+    "reparto": [
+      "Jack Quaid",
+      "Amber Midthunder",
+      "Ray Nicholson",
+      "Betty Gabriel",
+      "Matt Walsh",
+      "Jacob Batalon",
+      "Conrad Kemp",
+      "Evan Hengst",
+      "Craig Jackson"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "UXKL7ALRN6k",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1195506",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1195506"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1214931",
     "tipo": "movie",
     "titulo": "Núremberg",
@@ -3682,6 +4242,41 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1098534",
+    "tipo": "movie",
+    "titulo": "Orwell: 2+2=5",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/uPmcGluW7QIYOBrr86uOxspBRfQ.jpg",
+    "posterError": "",
+    "sinopsis": "",
+    "generos": [
+      "documentary"
+    ],
+    "director": "Raoul Peck",
+    "reparto": [
+      "Damian Lewis",
+      "George Orwell",
+      "George W. Bush",
+      "Viktor Orbán",
+      "Colin Powell",
+      "Iósif Stalin",
+      "Malcolm X",
+      "Ernest Hemingway"
+    ],
+    "duracion": "1h 59m",
+    "trailer": "acKIDBKyx9c",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1098534",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1098534"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1291608",
     "tipo": "movie",
     "titulo": "Patriotismo",
@@ -3715,6 +4310,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1291608"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "936108",
+    "tipo": "movie",
+    "titulo": "Pitufos",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/zBdQclxQnEDOhDOjkKgKPW6jEHh.jpg",
+    "posterError": "",
+    "sinopsis": "Película musical de animación centrada en las icónicas creaciones de Peyo. Cuando Papá Pitufo es secuestrado de forma misteriosa por los malvados brujos Razamel y Gargamel, Pitufina lleva a los Pitufos a una misión al mundo real para salvarle. Con la ayuda de nuevos amigos, los Pitufos deberán descubrir qué define su destino para salvar el universo.",
+    "generos": [
+      "animation",
+      "family",
+      "fantasy"
+    ],
+    "director": "Chris Miller",
+    "reparto": [
+      "Rihanna",
+      "James Corden",
+      "Nick Offerman",
+      "JP Karliak",
+      "Dan Levy",
+      "Amy Sedaris",
+      "Natasha Lyonne",
+      "Sandra Oh",
+      "Jimmy Kimmel"
+    ],
+    "duracion": "1h 29m",
+    "trailer": "M0Psng9qu1U",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/936108",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/936108"
       }
     ],
     "reproductor": "playlatin"
@@ -4022,6 +4655,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1088166",
+    "tipo": "movie",
+    "titulo": "Relay",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jUDzCoIAdgxdlOsRdRfRSjcjFkT.jpg",
+    "posterError": "",
+    "sinopsis": "Ash (Riz Ahmed) es un negociador especializado en conflictos entre grandes empresas y denunciantes. Frío, metódico y casi invisible gracias al sofisticado sistema de comunicaciones, de nombre RELAY, con el que trabaja. Pero su mundo da un giro cuando recibe la llamada de Sarah (Lily James), una exempleada de una farmacéutica que posee información peligrosa y teme por su vida. Lo que empieza como un caso más se transforma en una carrera contrarreloj: filtraciones, persecuciones y traiciones los arrastran a ambos a una peligrosa conspiración.",
+    "generos": [
+      "action",
+      "drama",
+      "thriller"
+    ],
+    "director": "David Mackenzie",
+    "reparto": [
+      "Riz Ahmed",
+      "Lily James",
+      "Sam Worthington",
+      "Willa Fitzgerald",
+      "Eisa Davis",
+      "Matthew Maher",
+      "Victor Garber",
+      "Jared Abrahamson",
+      "Pun Bandhu"
+    ],
+    "duracion": "1h 52m",
+    "trailer": "3uDFLXGPBLM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1088166",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1088166"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1208348",
     "tipo": "movie",
     "titulo": "Rental Family (Familia de alquiler)",
@@ -4242,6 +4913,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1567605"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1083433",
+    "tipo": "movie",
+    "titulo": "Sé lo que hicisteis el último verano",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kUv6my6UG81NyXOpTjsJjK4JvSA.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando cinco amigos provocan sin querer un accidente de coche mortal, encubren su implicación y hacen un pacto para mantenerlo en secreto en lugar de afrontar las consecuencias. Un año después, su pasado vuelve para atormentarlos y se ven obligados a enfrentarse a una aterradora verdad: alguien sabe lo que hicieron el último verano... y está empeñado en vengarse. A medida que los amigos son acechados uno a uno por un asesino, descubren que esto ya ha sucedido antes, y recurren a dos supervivientes de la legendaria Masacre de Southport de 1997 en busca de ayuda.",
+    "generos": [
+      "horror",
+      "thriller",
+      "mystery"
+    ],
+    "director": "Jennifer Kaytin Robinson",
+    "reparto": [
+      "Chase Sui Wonders",
+      "Madelyn Cline",
+      "Jonah Hauer-King",
+      "Tyriq Withers",
+      "Sarah Pidgeon",
+      "Jennifer Love Hewitt",
+      "Freddie Prinze Jr.",
+      "Sarah Michelle Gellar"
+    ],
+    "duracion": "1h 51m",
+    "trailer": "UMmsBLH1cxw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1083433",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1083433"
       }
     ],
     "reproductor": "playlatin"
@@ -4689,6 +5397,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/533533"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1241921",
+    "tipo": "movie",
+    "titulo": "Un gran viaje atrevido y maravilloso",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/7Ja9exbCZBl3TEHRTWPESHoiln0.jpg",
+    "posterError": "",
+    "sinopsis": "Sarah y David son dos solteros que se conocen en la boda de un amigo común y, pronto, por un sorprendente giro del destino, se embarcan en Un gran viaje atrevido y maravilloso, una aventura divertida, fantástica y arrolladora en la que reviven juntos momentos importantes de sus respectivos pasados, descubriendo cómo han llegado a donde están.",
+    "generos": [
+      "romance",
+      "fantasy",
+      "drama"
+    ],
+    "director": "Kogonada",
+    "reparto": [
+      "Colin Farrell",
+      "Margot Robbie",
+      "Kevin Kline",
+      "Phoebe Waller-Bridge",
+      "Lily Rabe",
+      "Hamish Linklater",
+      "Jodie Turner-Smith",
+      "Chloe East",
+      "Jennifer Grant"
+    ],
+    "duracion": "1h 49m",
+    "trailer": "EGcsvjDUlfY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1241921",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1241921"
       }
     ],
     "reproductor": "playlatin"
