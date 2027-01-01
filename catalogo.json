@@ -73,6 +73,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "661539",
+    "tipo": "movie",
+    "titulo": "A Complete Unknown",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/staVor97Wqd8omvgEEXbc7sXJR.jpg",
+    "posterError": "",
+    "sinopsis": "Bob Dylan se hizo un nombre en el mundo del folk a muy temprana edad con sus versiones acústicas. Así que cuando en 1965, en el Newport Folk Festival, decidió conectar una guitarra eléctrica y usarla en su concierto, fue un duro golpe para los puristas del folk que veían el futuro del género en el joven. Desde ese momento, la vida de Dylan cambió profundamente. Siendo atacado por un gran grupo de seguidores del folk que lo tachaban de traidor, haciendo que su carrera no volviera a ser la misma. Ese concierto fue clave, se declaró como un músico independiente y fue el comienzo de la voz de una generación.",
+    "generos": [
+      "drama",
+      "music"
+    ],
+    "director": "James Mangold",
+    "reparto": [
+      "Timothée Chalamet",
+      "Edward Norton",
+      "Elle Fanning",
+      "Monica Barbaro",
+      "Scoot McNairy",
+      "Dan Fogler",
+      "Boyd Holbrook",
+      "Will Harrison",
+      "Joe Tippett"
+    ],
+    "duracion": "2h 21m",
+    "trailer": "5WGNuAR__NM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/661539",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/661539"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1327862",
     "tipo": "movie",
     "titulo": "A pesar de ti",
@@ -104,6 +141,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1327862"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1013850",
+    "tipo": "movie",
+    "titulo": "A Real Pain",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tatKBYck226UfCJSnhCgzWmCulE.jpg",
+    "posterError": "",
+    "sinopsis": "Dos primos viajan a Polonia tras la muerte de su abuela para ver de dónde vienen y acaban uniéndose a una gira sobre el Holocausto.",
+    "generos": [
+      "comedy",
+      "drama"
+    ],
+    "director": "Jesse Eisenberg",
+    "reparto": [
+      "Jesse Eisenberg",
+      "Kieran Culkin",
+      "Will Sharpe",
+      "Jennifer Grey",
+      "Kurt Egyiawan",
+      "Liza Sadovy",
+      "Daniel Oreskes",
+      "Ellora Torchia",
+      "Banner Eisenberg"
+    ],
+    "duracion": "1h 30m",
+    "trailer": "hCJiaEkXV-0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1013850",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1013850"
       }
     ],
     "reproductor": "playlatin"
@@ -142,6 +216,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1197306"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1111873",
+    "tipo": "movie",
+    "titulo": "Abigail",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/1wIp3yBijtgEpQrHZLqoX5laGLJ.jpg",
+    "posterError": "",
+    "sinopsis": "A una banda de delincuentes se les ha encargado secuestrar a Abigail, una bailarina de doce años hija de una poderosa figura del inframundo. Su misión requiere también vigilarla durante la noche para poder cobrar un rescate de 50 millones de dólares. En una mansión aislada, los captores comienzan a desaparecer, uno por uno, y descubren, para su creciente horror, que la pequeña niña con la que están encerrados no es normal y está mostrando su verdadera naturaleza.",
+    "generos": [
+      "horror",
+      "thriller",
+      "comedy"
+    ],
+    "director": "Matt Bettinelli-Olpin",
+    "reparto": [
+      "Melissa Barrera",
+      "Dan Stevens",
+      "Alisha Weir",
+      "William Catlett",
+      "Kathryn Newton",
+      "Kevin Durand",
+      "Angus Cloud",
+      "Giancarlo Esposito",
+      "Matthew Goode"
+    ],
+    "duracion": "1h 49m",
+    "trailer": "SoLCxyHpstY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1111873",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1111873"
       }
     ],
     "reproductor": "playlatin"
@@ -633,6 +745,84 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1118031",
+    "tipo": "movie",
+    "titulo": "Apocalipsis Z: el principio del fin",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jaBToJ1DZcwn5wOsQeLOXFVlBLn.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando una especie de rabia que transforma a la gente en criaturas agresivas se extiende por el planeta, Manel se aísla en casa con su gato, recurriendo a su ingenio para sobrevivir; pero pronto deberán salir a buscar comida, por tierra y por mar, sorteando muchos peligros.",
+    "generos": [
+      "drama",
+      "action",
+      "horror"
+    ],
+    "director": "Carles Torrens",
+    "reparto": [
+      "Francisco Ortiz",
+      "José María Yázpik",
+      "Berta Vázquez",
+      "Iria del Río",
+      "Marta Poveda",
+      "Amalia Gómez",
+      "María Salgueiro",
+      "Yuri Mykhaylychenko",
+      "Ian Monclús"
+    ],
+    "duracion": "1h 59m",
+    "trailer": "nH76THmb-Kw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1118031",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1118031"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "645757",
+    "tipo": "movie",
+    "titulo": "Aquella Navidad",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/4ADuaXSfhekuwxearn2D4fp6fLH.jpg",
+    "posterError": "",
+    "sinopsis": "Está siendo una Navidad inolvidable para los habitantes de Wellington-on-Sea, pero la peor tormenta de nieve de la historia altera los planes de todos... incluidos los de Papá Noel.",
+    "generos": [
+      "animation",
+      "comedy",
+      "family",
+      "fantasy",
+      "adventure"
+    ],
+    "director": "Simon Otto",
+    "reparto": [
+      "Brian Cox",
+      "Bill Nighy",
+      "Fiona Shaw",
+      "Jack Wisniewski",
+      "Jodie Whittaker",
+      "India Brown",
+      "Guz Khan",
+      "Lolly Adefope",
+      "Zazie Hayhurst"
+    ],
+    "duracion": "1h 35m",
+    "trailer": "SiCTXSwqzkw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/645757",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/645757"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "804370",
     "tipo": "movie",
     "titulo": "Arco",
@@ -667,6 +857,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/804370"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "848538",
+    "tipo": "movie",
+    "titulo": "Argylle",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/3Db7sBWOB9B4Uo7MqSt9apxYzZp.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando las tramas de sus libros empiezan a parecerse demasiado a las actividades de un siniestro sindicato clandestino, la introvertida autora de novelas de espías Elly Conway y su gato se ven inmersos en el verdadero mundo del espionaje… donde nada, ni nadie, es lo que parece.",
+    "generos": [
+      "action",
+      "adventure",
+      "comedy"
+    ],
+    "director": "Matthew Vaughn",
+    "reparto": [
+      "Bryce Dallas Howard",
+      "Sam Rockwell",
+      "Henry Cavill",
+      "Bryan Cranston",
+      "Catherine O'Hara",
+      "Sofia Boutella",
+      "Dua Lipa",
+      "Ariana DeBose",
+      "John Cena"
+    ],
+    "duracion": "2h 19m",
+    "trailer": "Nd3qNVGIhq0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/848538",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/848538"
       }
     ],
     "reproductor": "playlatin"
@@ -1378,6 +1606,82 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/822119"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "933131",
+    "tipo": "movie",
+    "titulo": "Cazadores en tierra inhóspita",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jPGbcbMlzGUECukPhkEMVt1Kvs5.jpg",
+    "posterError": "",
+    "sinopsis": "Después de un terremoto que convierte Seúl en una tierra inhóspita y sin ley, un cazador entra en acción para rescatar a una chica en manos de un médico trastornado.",
+    "generos": [
+      "action",
+      "adventure",
+      "thriller"
+    ],
+    "director": "Heo Myeong-haeng",
+    "reparto": [
+      "Don Lee",
+      "Lee Jun-young",
+      "Lee Hee-jun",
+      "Roh Jeong-eui",
+      "Ahn Ji-hye",
+      "Park Ji-hoon",
+      "Kang Sung-Wook",
+      "Lee Sung-woo",
+      "Jang Young-nam"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "7u3zBVAxx_w",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/933131",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/933131"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "967847",
+    "tipo": "movie",
+    "titulo": "Cazafantasmas: Imperio helado",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fIUqk6Pjo3uf5RiOGT19KQ53ekq.jpg",
+    "posterError": "",
+    "sinopsis": "Después de los eventos de Oklahoma, el equipo de Cazafantasmas regresa a donde comenzó todo: ¡Nueva York! La historia de la familia Spengler continúa con un nuevo grupo de Cazafantasmas.",
+    "generos": [
+      "fantasy",
+      "adventure",
+      "comedy"
+    ],
+    "director": "Gil Kenan",
+    "reparto": [
+      "Mckenna Grace",
+      "Paul Rudd",
+      "Carrie Coon",
+      "Finn Wolfhard",
+      "Dan Aykroyd",
+      "Kumail Nanjiani",
+      "Patton Oswalt",
+      "Celeste O'Connor",
+      "Logan Kim"
+    ],
+    "duracion": "1h 55m",
+    "trailer": "gXam__8p3H4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/967847",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/967847"
       }
     ],
     "reproductor": "playlatin"
@@ -2615,6 +2919,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "957452",
+    "tipo": "movie",
+    "titulo": "El cuervo",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/uUUx4kN6uCvXnjGWOv79gUBxdYE.jpg",
+    "posterError": "",
+    "sinopsis": "Eric Draven y Shelly Webster son brutalmente asesinados cuando los demonios de su oscuro pasado les alcanzan. Ante la oportunidad de sacrificarse para salvar a su verdadero amor, Eric se propone vengarse despiadadamente de sus asesinos, atravesando el mundo de los vivos y los muertos para saldar sus deudas.",
+    "generos": [
+      "action",
+      "fantasy",
+      "horror"
+    ],
+    "director": "Rupert Sanders",
+    "reparto": [
+      "Bill Skarsgård",
+      "FKA twigs",
+      "Danny Huston",
+      "Josette Simon",
+      "Laura Birn",
+      "Sami Bouajila",
+      "Karel Dobrý",
+      "Jordan Bolger",
+      "Sebastian Orozco"
+    ],
+    "duracion": "1h 51m",
+    "trailer": "djSKp_pwmOA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/957452",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/957452"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1275779",
     "tipo": "movie",
     "titulo": "El día de la revelación",
@@ -2796,6 +3138,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/982843"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1278101",
+    "tipo": "movie",
+    "titulo": "El Gran Mundo",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/rLj287mA1tp4hZmd69umb1rOZu8.jpg",
+    "posterError": "",
+    "sinopsis": "Liu Chunhe, que sufre parálisis cerebral, rompe valientemente las cadenas del cuerpo y la mente para realizar la etapa de sueño de su abuela, mientras intenta encontrar las coordenadas de su propia vida. Tras experimentar una transformación veraniega, finalmente emprende un nuevo viaje.",
+    "generos": [
+      "drama",
+      "family"
+    ],
+    "director": "Yang Lina",
+    "reparto": [
+      "Jackson Yee",
+      "Lin Xiaojie",
+      "Jiang Qinqin",
+      "Zhou Yutong",
+      "Liao Xueqiu",
+      "Yue Xiaojun",
+      "Li Gengyou",
+      "Zhang Jiali",
+      "You Xiaoying"
+    ],
+    "duracion": "2h 11m",
+    "trailer": "DPCZaofIKuc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1278101",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1278101"
       }
     ],
     "reproductor": "playlatin"
@@ -3093,6 +3472,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1623160"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1005331",
+    "tipo": "movie",
+    "titulo": "Equipaje de mano",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/xQzQIrVbwft9nICAt6S6BWkthF5.jpg",
+    "posterError": "",
+    "sinopsis": "El día de Nochebuena, un viajero misterioso chantajea a un agente de seguridad del aeropuerto para que le deje subir un objeto peligroso al avión.",
+    "generos": [
+      "thriller",
+      "action"
+    ],
+    "director": "Jaume Collet Serra",
+    "reparto": [
+      "Taron Egerton",
+      "Jason Bateman",
+      "Sofia Carson",
+      "Danielle Deadwyler",
+      "Theo Rossi",
+      "Logan Marshall-Green",
+      "Dean Norris",
+      "Sinqua Walls"
+    ],
+    "duracion": "",
+    "trailer": "9Wr6V2aguEE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1005331",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1005331"
       }
     ],
     "reproductor": "playlatin"
@@ -3939,6 +4354,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "936245",
+    "tipo": "movie",
+    "titulo": "Hidden Face",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8H6pQ0g9MeWrJ9kZHREVkwLN8Pv.jpg",
+    "posterError": "",
+    "sinopsis": "Un talentoso director de orquesta queda devastado tras la misteriosa desaparición de su prometida. Pero mientras intenta rehacer su vida con otra mujer, descubre un oscuro secreto oculto tras las paredes de su casa. Remake de la película colombiana 'La cara oculta', de Andrés Baiz.",
+    "generos": [
+      "mystery",
+      "thriller"
+    ],
+    "director": "Kim Dae-woo",
+    "reparto": [
+      "Song Seung-heon",
+      "Cho Yeo-jeong",
+      "Park Ji-hyun",
+      "Park Ji-young",
+      "Park Seong-geun",
+      "Cha Mi-kyung",
+      "Byun Joong-hee",
+      "Park Young-jun",
+      "Joo Ye-rin"
+    ],
+    "duracion": "1h 53m",
+    "trailer": "qJt2gVS66Bk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/936245",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/936245"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "974635",
     "tipo": "movie",
     "titulo": "Hit Man. Asesino por casualidad",
@@ -4685,6 +5137,80 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1288072"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1160018",
+    "tipo": "movie",
+    "titulo": "Kill: Masacre en el tren",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kMg8CtABBhIjmevP72wJnlSXqIO.jpg",
+    "posterError": "",
+    "sinopsis": "Sigue a un pasajero en un tren a Nueva Delhi. El tren pronto se convierte en un campo de batalla en el que un par de comandos se enfrentan a un ejército de bandidos invasores.",
+    "generos": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "director": "Nikhil Nagesh Bhat",
+    "reparto": [
+      "Lakshya",
+      "Raghav Juyal",
+      "Tanya Maniktala",
+      "Ashish Vidhyarthi",
+      "Abhishek Chauhan",
+      "Harsh Chhaya",
+      "Adrija Sinha",
+      "Meenal Kapoor",
+      "Madhu Raja"
+    ],
+    "duracion": "1h 45m",
+    "trailer": "cVyNeDYu9Kk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1160018",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1160018"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1029955",
+    "tipo": "movie",
+    "titulo": "Kinds of Kindness",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8loKNUHhW0KPe3iS7JYozXHLIOB.jpg",
+    "posterError": "",
+    "sinopsis": "Fábula en forma de tríptico que narra tres historias: la de un hombre atrapado que intenta tomar las riendas de su propia vida; la de un policía aterrado porque su mujer, que había desaparecido en el mar, ha vuelto y parece otra persona; y la de una mujer decidida a encontrar a alguien con un don especial, destinado a convertirse en un prodigioso líder espiritual.",
+    "generos": [
+      "comedy",
+      "drama"
+    ],
+    "director": "Yorgos Lánthimos",
+    "reparto": [
+      "Emma Stone",
+      "Jesse Plemons",
+      "Willem Dafoe",
+      "Margaret Qualley",
+      "Hong Chau",
+      "Mamoudou Athie",
+      "Joe Alwyn",
+      "Hunter Schafer"
+    ],
+    "duracion": "2h 44m",
+    "trailer": "6v-qgsOWgEc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1029955",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1029955"
       }
     ],
     "reproductor": "playlatin"
@@ -6996,6 +7522,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "516729",
+    "tipo": "movie",
+    "titulo": "Paddington: Aventura en la selva",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mlqvgdzoFkUULsQtXFkO7xHLFqF.jpg",
+    "posterError": "",
+    "sinopsis": "Paddington y la familia Brown visitan a la tía Lucy en Perú, pero un misterio los envía a la selva amazónica y a las montañas peruanas",
+    "generos": [
+      "adventure",
+      "comedy",
+      "family"
+    ],
+    "director": "Dougal Wilson",
+    "reparto": [
+      "Ben Whishaw",
+      "Hugh Bonneville",
+      "Emily Mortimer",
+      "Samuel Joslin",
+      "Madeleine Harris",
+      "Antonio Banderas",
+      "Carla Tous",
+      "Olivia Colman"
+    ],
+    "duracion": "1h 46m",
+    "trailer": "W0p9jThOHEU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/516729",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/516729"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1159206",
     "tipo": "movie",
     "titulo": "Padre, madre, hermana, hermano",
@@ -7065,6 +7628,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1291608"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1252309",
+    "tipo": "movie",
+    "titulo": "Pídeme lo que quieras",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5rtaLwyKAjbceww4J1ro8aA8BNB.jpg",
+    "posterError": "",
+    "sinopsis": "Judith Flores es una chica normal. Tiene un trabajo que le apasiona, muy buenos amigos y un padre encantador. Pero su vida cambia radicalmente cuando conoce a Eric Zimmerman, dueño de la empresa donde ella trabaja. Su relación con Eric está a punto de dinamitar su vida por completo.",
+    "generos": [
+      "romance",
+      "drama"
+    ],
+    "director": "Lucía Alemany",
+    "reparto": [
+      "Gabriela Andrada",
+      "Mario Ermito",
+      "Celia Freijeiro",
+      "David Solans",
+      "Alba Ribas",
+      "Joel Bosqued",
+      "Alicia Bercan",
+      "Anna Karinvinge",
+      "Fernando Oyagüez"
+    ],
+    "duracion": "1h 54m",
+    "trailer": "vG89ig5P4g0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1252309",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1252309"
       }
     ],
     "reproductor": "playlatin"
@@ -8368,6 +8968,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "719221",
+    "tipo": "movie",
+    "titulo": "Tarot",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mGuNJpSbaKcpsfDf05VAcN9h9vb.jpg",
+    "posterError": "",
+    "sinopsis": "Un grupo de amigos de la universidad comienzan a morir de maneras relacionadas con su fortuna después de que les lean los horóscopos.",
+    "generos": [
+      "horror"
+    ],
+    "director": "Anna Halberg",
+    "reparto": [
+      "Harriet Slater",
+      "Wolfgang Novogratz",
+      "Adain Bradley",
+      "Avantika",
+      "Jacob Batalon",
+      "Humberly González",
+      "Larsen Thompson",
+      "Olwen Fouéré",
+      "Sunčica Milanović"
+    ],
+    "duracion": "1h 32m",
+    "trailer": "16TplZqkpSc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/719221",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/719221"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1263256",
     "tipo": "movie",
     "titulo": "Terminagolf 2",
@@ -8434,6 +9070,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1034541"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "549509",
+    "tipo": "movie",
+    "titulo": "The Brutalist",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/3BwkIAjAdQY5Nn4HqDuXue5IZx6.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando el visionario arquitecto László Toth y su esposa Erzsébet huyen de la Europa de posguerra en 1947 para reconstruir su legado y ver el nacimiento de la América moderna, sus vidas cambian a causa de un misterioso y adinerado cliente.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Brady Corbet",
+    "reparto": [
+      "Adrien Brody",
+      "Felicity Jones",
+      "Guy Pearce",
+      "Joe Alwyn",
+      "Raffey Cassidy",
+      "Stacy Martin",
+      "Isaach de Bankolé",
+      "Alessandro Nivola",
+      "Ariane Labed"
+    ],
+    "duracion": "3h 35m",
+    "trailer": "vna5bN96xJg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/549509",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/549509"
       }
     ],
     "reproductor": "playlatin"
@@ -9298,6 +9970,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1100099",
+    "tipo": "movie",
+    "titulo": "Vivir el momento",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/RiE4GRCOgSS9OgDi4nUuEvgGyK.jpg",
+    "posterError": "",
+    "sinopsis": "Almut y Tobias se conocen en un encuentro inesperado que cambia sus vidas. A través de pasajes de su vida en común −se enamoran, construyen un hogar, forman una familia− se nos revela una difícil verdad que amenaza con sacudir sus cimientos. A medida que emprenden un camino que los límites del tiempo desafían, los protagonistas aprenderán a apreciar cada momento del inusual camino que ha tomado su historia de amor, que abarca una década.",
+    "generos": [
+      "romance",
+      "drama"
+    ],
+    "director": "John Crowley",
+    "reparto": [
+      "Andrew Garfield",
+      "Florence Pugh",
+      "Grace Delaney",
+      "Lee Braithwaite",
+      "Aoife Hinds",
+      "Adam James",
+      "Douglas Hodge",
+      "Amy Morgan",
+      "Niamh Cusack"
+    ],
+    "duracion": "1h 48m",
+    "trailer": "KEXnFIqkApk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1100099",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1100099"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1241436",
     "tipo": "movie",
     "titulo": "Warfare: Tiempo de guerra",
@@ -9506,6 +10215,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/791523"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "877817",
+    "tipo": "movie",
+    "titulo": "Wolfs",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/uNNVMzJg7NVqxRu8mDLEwIiQgDJ.jpg",
+    "posterError": "",
+    "sinopsis": "Dos “solucionadores” rivales cruzan sus caminos cuando los llaman a ambos para ayudar a ocultar el desliz de una importante funcionaria de Nueva York. Durante una noche muy intensa, deberán dejar de lado sus pequeñas rencillas -y sus egos- para terminar el trabajo.",
+    "generos": [
+      "crime",
+      "comedy"
+    ],
+    "director": "Jon Watts",
+    "reparto": [
+      "George Clooney",
+      "Brad Pitt",
+      "Austin Abrams",
+      "Amy Ryan",
+      "Poorna Jagannathan",
+      "Zlatko Burić",
+      "Richard Kind",
+      "Frances McDormand",
+      "Sergio Cota Jr."
+    ],
+    "duracion": "1h 48m",
+    "trailer": "Xan11okjnog",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/877817",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/877817"
       }
     ],
     "reproductor": "playlatin"
