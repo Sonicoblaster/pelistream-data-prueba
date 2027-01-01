@@ -937,6 +937,116 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "614933",
+    "tipo": "movie",
+    "titulo": "Atlas",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/xiobDRrc5whuQIyEQVCPFH2zdVR.jpg",
+    "posterError": "",
+    "sinopsis": "Una brillante analista antiterrorista recela de la IA hasta que descubre que podría ser su única esperanza cuando se tuerce una misión para atrapar a un robot rebelde.",
+    "generos": [
+      "science fiction",
+      "action"
+    ],
+    "director": "Brad Peyton",
+    "reparto": [
+      "Jennifer Lopez",
+      "Simu Liu",
+      "Sterling K. Brown",
+      "Gregory James Cohan",
+      "Abraham Popoola",
+      "Lana Parrilla",
+      "Mark Strong",
+      "Briella Guiza"
+    ],
+    "duracion": "",
+    "trailer": "Y_QJOzbfR_E",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/614933",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/614933"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1333100",
+    "tipo": "movie",
+    "titulo": "Attack on Titan: THE LAST ATTACK",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2vKweKp6Nynd4kBiKhOGyP0iSdO.jpg",
+    "posterError": "",
+    "sinopsis": "Película recopilatoria para cines de los dos últimos episodios especiales de la última temporada de \"Ataque a los Titanes\". La humanidad vivía en paz tras los enormes muros construidos para protegerse de la amenaza de unas criaturas monstruosas llamadas Titanes. Su siglo de paz se vio truncado por un ataque a su ciudad que dejó huérfano de madre a un niño, Eren Yeager, que juró vengarse de los titanes. Años después de unirse a la Tropa de Reconocimiento, Eren se enfrenta a un enemigo mortal y acaba adquiriendo una habilidad especial que revela una nueva verdad sobre el mundo que conoce... Tras aventurarse más allá de los muros y separarse de sus camaradas, Eren, motivado por sus nuevos conocimientos del mundo, planea el \"Retumbar\", un terrorífico plan para erradicar a todo ser vivo del mundo. Con el destino del mundo pendiendo de un hilo, un variopinto grupo de antiguos camaradas y enemigos de Eren lucha por detener su letal misión. La única pregunta es: ¿lo conseguirán?",
+    "generos": [
+      "animation",
+      "action",
+      "adventure",
+      "drama"
+    ],
+    "director": "Yuichiro Hayashi",
+    "reparto": [
+      "Yuki Kaji",
+      "Yui Ishikawa",
+      "Marina Inoue",
+      "Hiroshi Kamiya",
+      "Yu Shimamura",
+      "Romi Park",
+      "Yoshimasa Hosoya",
+      "Kisho Taniyama"
+    ],
+    "duracion": "2h 25m",
+    "trailer": "MiKxN0Ne4Ms",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1333100",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1333100"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1000837",
+    "tipo": "movie",
+    "titulo": "Aún estoy aquí",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pnhi5LYyTY1p9cgug0XwC13xVtk.jpg",
+    "posterError": "",
+    "sinopsis": "Brasil, 1971. Un país en las garras de una dictadura militar. Una madre se ve obligada a reinventarse cuando la vida de su familia se ve destrozada por un acto de violencia arbitraria.",
+    "generos": [
+      "drama",
+      "history"
+    ],
+    "director": "Walter Salles",
+    "reparto": [
+      "Fernanda Torres",
+      "Fernanda Montenegro",
+      "Selton Mello",
+      "Valentina Herszage",
+      "Maria Manoella",
+      "Bárbara Luz",
+      "Gabriela Carneiro da Cunha",
+      "Luiza Kosovski"
+    ],
+    "duracion": "2h 18m",
+    "trailer": "xUGhm86h-Q4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1000837",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1000837"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1466115",
     "tipo": "movie",
     "titulo": "Aunque nuestro amor se desvanezca esta noche",
@@ -1456,6 +1566,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/991494"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "365177",
+    "tipo": "movie",
+    "titulo": "Borderlands",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jtEZi4eZxDjxcDIeMbkQ8HmvRs1.jpg",
+    "posterError": "",
+    "sinopsis": "Lilith, una infame cazatesoros con un misterioso pasado, regresa a su planeta natal de Pandora para encontrar a la hija desaparecida del poderoso Atlas. Para ello forma una alianza inesperada con un heterogéneo equipo de inadaptados: Roland, un antiguo mercenario de élite ahora desesperado por la redención; Tiny Tina, una demolicionista salvaje preadolescente; Krieg, el musculoso protector de Tina; la científica Tannis; y Claptrap, un robot muy peculiar. Estos extraños héroes deberán luchar contra monstruos alienígenas y peligrosos bandidos para buscar y proteger a la niña desaparecida, que puede tener la clave de un poder inimaginable.",
+    "generos": [
+      "action",
+      "science fiction",
+      "comedy"
+    ],
+    "director": "Eli Roth",
+    "reparto": [
+      "Cate Blanchett",
+      "Kevin Hart",
+      "Edgar Ramírez",
+      "Jamie Lee Curtis",
+      "Ariana Greenblatt",
+      "Florian Munteanu",
+      "Janina Gavankar",
+      "Jack Black",
+      "Benjamin Byron Davis"
+    ],
+    "duracion": "1h 41m",
+    "trailer": "yRjtVQMuAMo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/365177",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/365177"
       }
     ],
     "reproductor": "playlatin"
@@ -2363,6 +2511,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "811941",
+    "tipo": "movie",
+    "titulo": "Devara: Parte 1",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lQfuaXjANoTsdx5iS0gCXlK9D2L.jpg",
+    "posterError": "",
+    "sinopsis": "Un intrépido hombre llamado Devara se aventura en el traicionero mundo del mar para proteger la vida de su pueblo. Ignorante de la conspiración de su hermano Bhaira, acaba transmitiendo su legado a su apacible hijo Varada.",
+    "generos": [
+      "drama",
+      "action"
+    ],
+    "director": "Koratala Siva",
+    "reparto": [
+      "N.T. Rama Rao Jr.",
+      "Saif Ali Khan",
+      "Prakash Raj",
+      "Srikanth",
+      "Kalaiyarasan",
+      "Shruti Marathe",
+      "Janhvi Kapoor",
+      "Shine Tom Chacko",
+      "Ajay"
+    ],
+    "duracion": "2h 58m",
+    "trailer": "S5wQD_0WGTA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/811941",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/811941"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1151031",
     "tipo": "movie",
     "titulo": "Devuélvemela",
@@ -2840,6 +3025,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1220564"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "858017",
+    "tipo": "movie",
+    "titulo": "El brillo de la televisión",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/l7em0F7aK6dYPfBMP4zR0POAADA.jpg",
+    "posterError": "",
+    "sinopsis": "Dos adolescentes comparten su amor por una serie de televisión de terror, pero esta se cancela misteriosamente.",
+    "generos": [
+      "drama",
+      "horror"
+    ],
+    "director": "Jane Schoenbrun",
+    "reparto": [
+      "Justice Smith",
+      "Jack Haven",
+      "Ian Foreman",
+      "Helena Howard",
+      "Lindsey Jordan",
+      "Danielle Deadwyler",
+      "Fred Durst",
+      "Conner O'Malley",
+      "Emma Portner"
+    ],
+    "duracion": "1h 40m",
+    "trailer": "kymDzCgPwj0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/858017",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/858017"
       }
     ],
     "reproductor": "playlatin"
@@ -3330,6 +3552,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "704239",
+    "tipo": "movie",
+    "titulo": "El sindicato",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/1UHp2QEBPnTrcx0i6aYw6jWtDbI.jpg",
+    "posterError": "",
+    "sinopsis": "Un obrero de Nueva Jersey pasa de ser un tío normal a un aspirante a espía cuando su novia del instituto, desaparecida desde hace tiempo, lo recluta para una misión de espionaje.",
+    "generos": [
+      "action",
+      "comedy"
+    ],
+    "director": "Julian Farino",
+    "reparto": [
+      "Mark Wahlberg",
+      "Halle Berry",
+      "J.K. Simmons",
+      "Mike Colter",
+      "Adewale Akinnuoye-Agbaje",
+      "Jessica De Gouw",
+      "Alice Lee",
+      "Jackie Earle Haley"
+    ],
+    "duracion": "1h 49m",
+    "trailer": "q1stQKQry9o",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/704239",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/704239"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1106289",
     "tipo": "movie",
     "titulo": "El último encargo",
@@ -3363,6 +3621,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1106289"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "938614",
+    "tipo": "movie",
+    "titulo": "El último late night",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gNQEgx5xoobcigMOmFkWDQR42zM.jpg",
+    "posterError": "",
+    "sinopsis": "En la noche de Halloween de 1977, el caos se desata cuando el presentador Jack Delroy entrevista a una parapsicóloga y a una joven adolescente que es la única superviviente de una matanza masiva en una iglesia satánica.",
+    "generos": [
+      "horror"
+    ],
+    "director": "Cameron Cairnes",
+    "reparto": [
+      "David Dastmalchian",
+      "Laura Gordon",
+      "Ian Bliss",
+      "Fayssal Bazzi",
+      "Ingrid Torelli",
+      "Rhys Auteri",
+      "Georgina Haig",
+      "Josh Quong Tart",
+      "Steve Mouzakis"
+    ],
+    "duracion": "1h 33m",
+    "trailer": "G62XM8BTG9M",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/938614",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/938614"
       }
     ],
     "reproductor": "playlatin"
@@ -5846,6 +6140,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "927547",
+    "tipo": "movie",
+    "titulo": "La luz que imaginamos",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/n6erZpKik89aVFUWoJiTLbcpXzL.jpg",
+    "posterError": "",
+    "sinopsis": "En Mumbai, la rutina de la enfermera Prabha se ve alterada cuando recibe un regalo inesperado de su marido separado. Su compañera de piso más joven, Anu, intenta en vano encontrar un lugar en la ciudad para intimar con su novio. Un viaje a una ciudad costera les permite encontrar un espacio para que sus deseos se manifiesten.",
+    "generos": [
+      "drama",
+      "romance"
+    ],
+    "director": "Payal Kapadia",
+    "reparto": [
+      "Kani Kusruti",
+      "Divya Prabha",
+      "Chhaya Kadam",
+      "Hridhu Haroon",
+      "Azees Nedumangad",
+      "Tintumol Joseph",
+      "Anand Sami",
+      "Lovleen Mishra",
+      "Madhu Raja"
+    ],
+    "duracion": "1h 57m",
+    "trailer": "jYMy7kI_BgU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/927547",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/927547"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1153714",
     "tipo": "movie",
     "titulo": "La muerte del unicornio",
@@ -6291,6 +6622,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "832964",
+    "tipo": "movie",
+    "titulo": "Lee Miller",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kc6vCBHH81zlmYZ4h14U0cx4sux.jpg",
+    "posterError": "",
+    "sinopsis": "La historia de la fotógrafa Elizabeth 'Lee' Miller, una modelo que se convirtió en una aclamada corresponsal de guerra de la revista Vogue durante la Segunda Guerra Mundial.",
+    "generos": [
+      "history",
+      "drama",
+      "war"
+    ],
+    "director": "Ellen Kuras",
+    "reparto": [
+      "Kate Winslet",
+      "Andy Samberg",
+      "Alexander Skarsgård",
+      "Marion Cotillard",
+      "Andrea Riseborough",
+      "Noémie Merlant",
+      "Josh O'Connor",
+      "James Murray"
+    ],
+    "duracion": "1h 57m",
+    "trailer": "RKWITkHKIkI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/832964",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/832964"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1421903",
     "tipo": "movie",
     "titulo": "Licantropo",
@@ -6322,6 +6690,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1421903"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "955916",
+    "tipo": "movie",
+    "titulo": "Lift: Un robo de primera clase",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/veUHao6XPxcb5MeRDdhokevxiz5.jpg",
+    "posterError": "",
+    "sinopsis": "Un ladrón y su banda se preparan para dar un golpe de altura: robar 500 millones de dólares en oro de una caja fuerte... ¡a bordo de un avión a 9000 m de altitud!",
+    "generos": [
+      "action",
+      "comedy",
+      "crime"
+    ],
+    "director": "F. Gary Gray",
+    "reparto": [
+      "Kevin Hart",
+      "Gugu Mbatha-Raw",
+      "Sam Worthington",
+      "Vincent D'Onofrio",
+      "Úrsula Corberó",
+      "Jean Reno",
+      "Billy Magnussen",
+      "Kim Yun-jee",
+      "Viveik Kalra"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "lUrdhFZpNjg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/955916",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/955916"
       }
     ],
     "reproductor": "playlatin"
@@ -6667,6 +7073,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1086747",
+    "tipo": "movie",
+    "titulo": "Los vigilantes",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/hxd2Jzz2IGpKxNvzqCUqfKhV8tS.jpg",
+    "posterError": "",
+    "sinopsis": "Sigue a Mina, una artista de 28 años que queda varada en un bosque en el oeste de Irlanda. Cuando Mina encuentra refugio, sin saberlo, queda atrapada junto a tres extraños que son observados y acechados por misteriosas criaturas cada noche.",
+    "generos": [
+      "fantasy",
+      "horror",
+      "mystery"
+    ],
+    "director": "Ishana Night Shyamalan",
+    "reparto": [
+      "Dakota Fanning",
+      "Georgina Campbell",
+      "Olwen Fouéré",
+      "Oliver Finnegan",
+      "Alistair Brammer",
+      "John Lynch",
+      "Siobhan Hewlett",
+      "Hannah Dargan",
+      "Emily Dargan"
+    ],
+    "duracion": "1h 42m",
+    "trailer": "ay_EjuitOVc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1086747",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1086747"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1071585",
     "tipo": "movie",
     "titulo": "M3GAN 2.0",
@@ -6815,6 +7259,78 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1023922",
+    "tipo": "movie",
+    "titulo": "MaXXXine",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mu1YNlNz6Zx005A1IAE2JNHtAbB.jpg",
+    "posterError": "",
+    "sinopsis": "Sigue a Maxine, superviviente de los sangrientos incidentes de X, mientras continúa su viaje hacia la fama para ser actriz en Los Ángeles de la década de 1980.",
+    "generos": [
+      "horror"
+    ],
+    "director": "Ti West",
+    "reparto": [
+      "Mia Goth",
+      "Elizabeth Debicki",
+      "Moses Sumney",
+      "Michelle Monaghan",
+      "Bobby Cannavale",
+      "Halsey",
+      "Lily Collins",
+      "Giancarlo Esposito"
+    ],
+    "duracion": "1h 43m",
+    "trailer": "nNx62MC9yyg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1023922",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1023922"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "592831",
+    "tipo": "movie",
+    "titulo": "Megalópolis",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6jW627n4kOQnAZCa24bbOd1S0CF.jpg",
+    "posterError": "",
+    "sinopsis": "Una fábula épica romana ambientada en una América moderna imaginada. La ciudad de Nueva Roma debe cambiar, lo que provoca un conflicto entre César Catilina, un genio artista que busca saltar hacia un futuro utópico e idealista, y su opositor, el alcalde Franklyn Cicero, que sigue comprometido con un statu quo regresivo, perpetuando la codicia, los intereses particulares y la guerra partidista. Dividida entre ellos está la socialité Julia Cicero, la hija del alcalde, cuyo amor por César ha dividido su lealtad, obligándola a descubrir lo que realmente cree que la humanidad merece.",
+    "generos": [
+      "science fiction",
+      "drama",
+      "fantasy"
+    ],
+    "director": "Francis Ford Coppola",
+    "reparto": [
+      "Adam Driver",
+      "Giancarlo Esposito",
+      "Nathalie Emmanuel",
+      "Aubrey Plaza",
+      "Shia LaBeouf",
+      "Jon Voight",
+      "Laurence Fishburne",
+      "Talia Shire"
+    ],
+    "duracion": "2h 18m",
+    "trailer": "_jITFAhkLMI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/592831",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/592831"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "936075",
     "tipo": "movie",
     "titulo": "Michael",
@@ -6885,6 +7401,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/696506"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "969492",
+    "tipo": "movie",
+    "titulo": "Misión hostil",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/cawaXqf12YFiThhngc1wbt5MfBs.jpg",
+    "posterError": "",
+    "sinopsis": "Kinney, un controlador de apoyo aéreo con poca experiencia, se incorpora a un equipo Delta Force en una misión en Filipinas. Cuando el equipo queda atrapado sin armas, las oportunidades de sobrevivir dependen de la habilidad de Reaper, un piloto de drones de las Fuerzas Aéreas.",
+    "generos": [
+      "action",
+      "war",
+      "thriller"
+    ],
+    "director": "William Eubank",
+    "reparto": [
+      "Liam Hemsworth",
+      "Russell Crowe",
+      "Luke Hemsworth",
+      "Ricky Whittle",
+      "Milo Ventimiglia",
+      "Chika Ikogwe",
+      "Daniel MacPherson",
+      "Robert Rabiah",
+      "Jack Finsterer"
+    ],
+    "duracion": "1h 53m",
+    "trailer": "7vHG3DqEo7Y",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/969492",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/969492"
       }
     ],
     "reproductor": "playlatin"
@@ -7595,6 +8149,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "840705",
+    "tipo": "movie",
+    "titulo": "Parpadea dos veces",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/rtvvyUXTLVDWWYlHBaBlA4CeTLg.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando el magnate de la tecnología Slater King (Channing Tatum) conoce a la camarera Frida (Naomi Ackie) en su gala de recaudación de fondos, saltan chispas. Él la invita a acompañarle a él y a sus amigos a unas vacaciones de ensueño en su isla privada. Un auténtico paraíso. Las noches salvajes se mezclan con mañanas bañadas por el sol y todo el mundo se lo pasa en grande. Nadie quiere que el viaje termine, pero cuando empiezan a suceder cosas extrañas, Frida intuye que algo anda mal en ese lugar. Tendrá que descubrir la verdad si quiere salir viva de la fiesta.",
+    "generos": [
+      "mystery",
+      "thriller"
+    ],
+    "director": "Zoë Kravitz",
+    "reparto": [
+      "Naomi Ackie",
+      "Channing Tatum",
+      "Alia Shawkat",
+      "Christian Slater",
+      "Simon Rex",
+      "Adria Arjona",
+      "Haley Joel Osment",
+      "Liz Caribel Sierra",
+      "Levon Hawke"
+    ],
+    "duracion": "1h 42m",
+    "trailer": "sK3E8Cp9sCQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/840705",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/840705"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1291608",
     "tipo": "movie",
     "titulo": "Patriotismo",
@@ -8151,6 +8742,82 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "647245",
+    "tipo": "movie",
+    "titulo": "Reagan",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/v9uu5RZzz3bRKtV5T8ChamVzA0n.jpg",
+    "posterError": "",
+    "sinopsis": "Narrada por la voz del ex agente de la KGB Viktor Petrovich, cuya vida se vincula inextricablemente con la de Ronald Reagan cuando Reagan llamó por primera vez la atención de los soviéticos como actor en Hollywood, Reagan supera las probabilidades para convertirse en el 40º presidente de los Estados Unidos.",
+    "generos": [
+      "history",
+      "drama"
+    ],
+    "director": "Sean McNamara",
+    "reparto": [
+      "Dennis Quaid",
+      "Penelope Ann Miller",
+      "Jon Voight",
+      "Kevin Dillon",
+      "Olek Krupa",
+      "David Henrie",
+      "Mark Moses",
+      "Xander Berkeley",
+      "Nick Searcy"
+    ],
+    "duracion": "2h 21m",
+    "trailer": "n_f7mYh1dog",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/647245",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/647245"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "646097",
+    "tipo": "movie",
+    "titulo": "Rebel Ridge",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lH3uawGaDUEV6oJNc5No4n8IQPA.jpg",
+    "posterError": "",
+    "sinopsis": "Un exmarine se enfrenta a la corrupción en una pequeña ciudad cuando la policía local le confisca, de forma injusta, la bolsa de dinero que necesita para la fianza de su primo.",
+    "generos": [
+      "crime",
+      "action",
+      "thriller",
+      "drama"
+    ],
+    "director": "Jeremy Saulnier",
+    "reparto": [
+      "Aaron Pierre",
+      "Don Johnson",
+      "AnnaSophia Robb",
+      "Emory Cohen",
+      "David Denman",
+      "Oscar Gale",
+      "Steve Zissis",
+      "Daniel Chung",
+      "Dana Lee"
+    ],
+    "duracion": "2h 11m",
+    "trailer": "fJxmeBiM78k",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/646097",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/646097"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "845781",
     "tipo": "movie",
     "titulo": "Red One",
@@ -8631,6 +9298,34 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1228100",
+    "tipo": "movie",
+    "titulo": "Silverback",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/iCtWM6zaAnh0jP5ceBXx9lUPLpN.jpg",
+    "posterError": "",
+    "sinopsis": "Feature-length documentary following award-winning wildlife cameraman Vianet Djenguet as he documents a gruelling but vital mission to ‘habituate’ a notoriously protective 450lb silverback, in a last-ditch effort to save the critically endangered eastern lowland gorillas from extinction.",
+    "generos": [
+      "documentary"
+    ],
+    "director": "Miles Blayden-Ryall",
+    "reparto": [
+      "Vianet Djenguet"
+    ],
+    "duracion": "",
+    "trailer": "",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1228100",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1228100"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1151272",
     "tipo": "movie",
     "titulo": "Sirat: Trance en el desierto",
@@ -9070,6 +9765,41 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1034541"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1182047",
+    "tipo": "movie",
+    "titulo": "The Apprentice (La historia de Trump)",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8pY0evcMcpwBHyKcMhsAZ3bk2my.jpg",
+    "posterError": "",
+    "sinopsis": "Un joven Donald Trump, ansioso por hacerse un nombre como hambriento segundo hijo de una familia adinerada en el Nueva York de los años 70, cae bajo el hechizo de Roy Cohn, el despiadado abogado que ayudaría a crear al Donald Trump que conocemos hoy. Cohn ve en Trump al protegido perfecto: alguien con una ambición desmedida, sed de éxito y dispuesto a hacer lo que haga falta para ganar.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Ali Abbasi",
+    "reparto": [
+      "Sebastian Stan",
+      "Jeremy Strong",
+      "Martin Donovan",
+      "Maria Bakalova",
+      "Catherine McNally",
+      "Charlie Carrick",
+      "Ben Sullivan",
+      "Mark Rendall"
+    ],
+    "duracion": "2h 2m",
+    "trailer": "f_7hVpxWXYY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1182047",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1182047"
       }
     ],
     "reproductor": "playlatin"
