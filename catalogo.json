@@ -484,6 +484,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1064213",
+    "tipo": "movie",
+    "titulo": "Anora",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/n5wEFSLkm2fCtN0FVAuphrCAjf8.jpg",
+    "posterError": "",
+    "sinopsis": "Anora, una joven prostituta de Brooklyn, tiene la oportunidad de vivir una historia de Cenicienta cuando conoce e impulsivamente se casa con el hijo de un oligarca. Cuando la noticia llega a Rusia, su cuento de hadas se ve amenazado, ya que los padres parten hacia Nueva York para intentar conseguir la anulación del matrimonio.",
+    "generos": [
+      "drama",
+      "comedy",
+      "romance"
+    ],
+    "director": "Sean Baker",
+    "reparto": [
+      "Mikey Madison",
+      "Mark Eydelshteyn",
+      "Yura Borisov",
+      "Karren Karagulian",
+      "Vache Tovmasyan",
+      "Luna Sofía Miranda",
+      "Lindsey Normington",
+      "Darya Ekamasova"
+    ],
+    "duracion": "2h 19m",
+    "trailer": "xV7jnVhBD2E",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1064213",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1064213"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "804370",
     "tipo": "movie",
     "titulo": "Arco",
@@ -744,6 +781,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/541671"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "866398",
+    "tipo": "movie",
+    "titulo": "Beekeeper: El protector",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gBdhYoROX6SHE3vVnBfEHI7Ojma.jpg",
+    "posterError": "",
+    "sinopsis": "La brutal campaña de venganza de Adam Clay adquiere tintes nacionales tras revelarse que es un antiguo agente de una poderosa organización clandestina conocida como \"Beekeeper\".",
+    "generos": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "director": "David Ayer",
+    "reparto": [
+      "Jason Statham",
+      "Emmy Raver-Lampman",
+      "Josh Hutcherson",
+      "Jeremy Irons",
+      "Bobby Naderi",
+      "David Witts",
+      "Michael Epp",
+      "Taylor James"
+    ],
+    "duracion": "1h 45m",
+    "trailer": "oJm0t84q8c8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/866398",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/866398"
       }
     ],
     "reproductor": "playlatin"
@@ -1422,6 +1496,83 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "533535",
+    "tipo": "movie",
+    "titulo": "Deadpool y Lobezno",
+    "anio": "2016",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/9TFSqghEHrlBMRR63yTx80Orxva.jpg",
+    "posterError": "",
+    "sinopsis": "Un apático Wade Wilson se afana en la vida civil tras dejar atrás sus días como Deadpool, un mercenario moralmente flexible. Pero cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe volver a vestirse a regañadientes con un Lobezno aún más reacio a ayudar.",
+    "generos": [
+      "action",
+      "comedy",
+      "science fiction"
+    ],
+    "director": "Shawn Levy",
+    "reparto": [
+      "Ryan Reynolds",
+      "Hugh Jackman",
+      "Emma Corrin",
+      "Matthew Macfadyen",
+      "Dafne Keen",
+      "Jon Favreau",
+      "Morena Baccarin",
+      "Rob Delaney",
+      "Leslie Uggams"
+    ],
+    "duracion": "2h 8m",
+    "trailer": "H3yTwnO5C2g",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/533535",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/533535"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1022789",
+    "tipo": "movie",
+    "titulo": "Del revés 2 (Inside Out 2)",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lE3DCRI7bQgHSiIuEPcFiXpiuGV.jpg",
+    "posterError": "",
+    "sinopsis": "Riley entra en la adolescencia y el Cuartel General de su cabeza sufre una repentina reforma para hacerle hueco a algo totalmente inesperado propio de la pubertad: ¡nuevas emociones! Alegría, Tristeza, Ira, Miedo y Asco, con años de impecable gestión a sus espaldas (según ellos...) no saben muy bien qué sentir cuando aparece con enorme ímpetu Ansiedad. Y no viene sola: le acompañan envidia, vergüenza y aburrimiento.",
+    "generos": [
+      "animation",
+      "adventure",
+      "comedy",
+      "family"
+    ],
+    "director": "Kelsey Mann",
+    "reparto": [
+      "Amy Poehler",
+      "Maya Hawke",
+      "Kensington Tallman",
+      "Liza Lapira",
+      "Tony Hale",
+      "Lewis Black",
+      "Phyllis Smith",
+      "Ayo Edebiri",
+      "Lilimar"
+    ],
+    "duracion": "1h 37m",
+    "trailer": "VXT-vk5jtGc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1022789",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1022789"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "574475",
     "tipo": "movie",
     "titulo": "Destino final: Lazos de sangre",
@@ -1752,6 +1903,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1246049"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "693134",
+    "tipo": "movie",
+    "titulo": "Dune: Parte dos",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/d5rQu142ojSvZ2T14xrFZyhxjP8.jpg",
+    "posterError": "",
+    "sinopsis": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+    "generos": [
+      "science fiction",
+      "adventure"
+    ],
+    "director": "Denis Villeneuve",
+    "reparto": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Rebecca Ferguson",
+      "Javier Bardem",
+      "Josh Brolin",
+      "Austin Butler",
+      "Florence Pugh",
+      "Dave Bautista",
+      "Christopher Walken"
+    ],
+    "duracion": "2h 47m",
+    "trailer": "Qv7I3wDfFzI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/693134",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/693134"
       }
     ],
     "reproductor": "playlatin"
@@ -2675,6 +2863,35 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "823219",
+    "tipo": "movie",
+    "titulo": "Flow, un mundo que salvar",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/337MqZW7xii2evUDVeaWXAtopff.jpg",
+    "posterError": "",
+    "sinopsis": "En un mundo al borde del colapso, un gato solitario pierde su hogar por una inundación y encuentra refugio en un barco con otras especies. Juntos, deberán superar diferencias y desafíos mientras navegan por un misterioso paisaje sumergido.",
+    "generos": [
+      "adventure",
+      "animation",
+      "family",
+      "fantasy"
+    ],
+    "director": "Gints Zilbalodis",
+    "reparto": [],
+    "duracion": "1h 25m",
+    "trailer": "P75HKQWAtNw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/823219",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/823219"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1062722",
     "tipo": "movie",
     "titulo": "Frankenstein",
@@ -2707,6 +2924,120 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1062722"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "786892",
+    "tipo": "movie",
+    "titulo": "Furiosa: De la saga Mad Max",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tGHUlykWn9V2IIQ4ZaATIAq9VLB.jpg",
+    "posterError": "",
+    "sinopsis": "En un mundo postapocalíptico donde todo ha perdido su valor, los pocos supervivientes se guían por la ley del más fuerte. Sin aprecio por la vida, lo único que despierta un brutal interés es la gasolina, sinónimo de poder y objetivo de bandas armadas hasta los dientes y sin escrúpulos. En este contexto conoceremos la historia de la arrebatadoramente despiadada, salvaje y joven Furiosa, quien cae en manos de una horda de motoristas y debe sobrevivir a muchas pruebas mientras reúne los medios para encontrar el camino de vuelta a casa. Precuela de 'Mad Max: Furia en la carretera' (2015).",
+    "generos": [
+      "action",
+      "science fiction",
+      "adventure"
+    ],
+    "director": "George Miller",
+    "reparto": [
+      "Anya Taylor-Joy",
+      "Chris Hemsworth",
+      "Tom Burke",
+      "Alyla Browne",
+      "George Shevtsov",
+      "Lachy Hulme",
+      "John Howard",
+      "Angus Sampson"
+    ],
+    "duracion": "2h 28m",
+    "trailer": "S3Vx7TZ0yZw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/786892",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/786892"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "823464",
+    "tipo": "movie",
+    "titulo": "Godzilla y Kong: El nuevo imperio",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2YqZ6IyFk7menirwziJvfoVvSOh.jpg",
+    "posterError": "",
+    "sinopsis": "Una aventura cinematográfica completamente nueva, que enfrentará al todopoderoso Kong y al temible Godzilla contra una colosal amenaza desconocida escondida dentro de nuestro mundo. La nueva y épica película profundizará en las historias de estos titanes, sus orígenes y los misterios de Isla Calavera y más allá, mientras descubre la batalla mítica que ayudó a forjar a estos seres extraordinarios y los unió a la humanidad para siempre.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Adam Wingard",
+    "reparto": [
+      "Rebecca Hall",
+      "Brian Tyree Henry",
+      "Dan Stevens",
+      "Kaylee Hottle",
+      "Alex Ferns",
+      "Fala Chen",
+      "Rachel House",
+      "Ron Smyck",
+      "Chantelle Jamieson"
+    ],
+    "duracion": "1h 55m",
+    "trailer": "xwWp8BX2WVg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/823464",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/823464"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "519182",
+    "tipo": "movie",
+    "titulo": "Gru 4. Mi villano favorito",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/b6JX0fBne5yPFNBtdp4Imi3CpiE.jpg",
+    "posterError": "",
+    "sinopsis": "Gru, Lucy y las niñas -Margo, Edith y Agnes- dan la bienvenida a un nuevo miembro en la familia: Gru Junior, que parece llegar con el propósito de ser un suplicio para su padre. Gru tendrá que enfrentarse en esta ocasión a su nueva némesis Maxime Le Mal y su sofisticada y malévola novia Valentina, lo que obligará a la familia a tener que darse a la fuga. Cuarta entrega de 'Gru, mi villano favorito'.",
+    "generos": [
+      "animation",
+      "comedy",
+      "action",
+      "science fiction",
+      "family"
+    ],
+    "director": "Chris Renaud",
+    "reparto": [
+      "Steve Carell",
+      "Kristen Wiig",
+      "Will Ferrell",
+      "Sofía Vergara",
+      "Miranda Cosgrove",
+      "Dana Gaier",
+      "Madison Skyy Polan",
+      "Pierre Coffin"
+    ],
+    "duracion": "1h 34m",
+    "trailer": "ulPKDcGwxUg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/519182",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/519182"
       }
     ],
     "reproductor": "playlatin"
@@ -2818,6 +3149,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/858024"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1260951",
+    "tipo": "movie",
+    "titulo": "Her Story",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/l65OFHGSxAtXv3SLxDYRR1qu2FV.jpg",
+    "posterError": "",
+    "sinopsis": "Wang Tiemei, a single mother, loses her job and moves, befriending neighbor Xiaoye who appears cheerful but is depressed. Their bond grows as Tiemei navigates relationships with her ex-husband causing trouble.",
+    "generos": [
+      "drama",
+      "romance"
+    ],
+    "director": "Shao Yihui",
+    "reparto": [
+      "Song Jia",
+      "Zhong Chuxi",
+      "Zeng Mumei",
+      "Zhang Yu",
+      "Mark Chao You-ting",
+      "Ren Bin",
+      "Zhang Chi",
+      "Zhou Yemang",
+      "Wang Ju"
+    ],
+    "duracion": "2h 3m",
+    "trailer": "OKXNGLR6SPM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1260951",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1260951"
       }
     ],
     "reproductor": "playlatin"
@@ -3607,6 +3975,46 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1011985",
+    "tipo": "movie",
+    "titulo": "Kung Fu Panda 4",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/r7QvqB1cDRUb2VmIFfkxgjUHYL4.jpg",
+    "posterError": "",
+    "sinopsis": "Po se prepara para ser el líder espiritual del Valle de la Paz, buscando un sucesor como Guerrero Dragón. Mientras entrena a un nuevo practicante de kung fu, enfrenta al villano llamado \"el Camaleón\", que evoca villanos del pasado, desafiando todo lo que Po y sus amigos han aprendido.",
+    "generos": [
+      "animation",
+      "comedy",
+      "adventure",
+      "action",
+      "family"
+    ],
+    "director": "Mike Mitchell",
+    "reparto": [
+      "Jack Black",
+      "Awkwafina",
+      "Viola Davis",
+      "Dustin Hoffman",
+      "Bryan Cranston",
+      "James Hong",
+      "Ian McShane",
+      "Ke Huy Quan",
+      "Ronny Chieng"
+    ],
+    "duracion": "1h 34m",
+    "trailer": "yD8rNMiaX-w",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1011985",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1011985"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1084199",
     "tipo": "movie",
     "titulo": "La acompañante",
@@ -4009,6 +4417,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1368337"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "933260",
+    "tipo": "movie",
+    "titulo": "La sustancia",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/4cJyrYA7I29QabrQ0S89N1iWUV2.jpg",
+    "posterError": "",
+    "sinopsis": "'Tú, pero mejor en todos los sentidos'. Esa es la promesa de la sustancia, un producto revolucionario basado en la división celular, que crea un alter ego más joven, más bello, más perfecto.",
+    "generos": [
+      "horror",
+      "science fiction"
+    ],
+    "director": "Coralie Fargeat",
+    "reparto": [
+      "Demi Moore",
+      "Margaret Qualley",
+      "Dennis Quaid",
+      "Edward Hamilton-Clark",
+      "Gore Abrams",
+      "Oscar Lesage",
+      "Christian Erickson",
+      "Robin Greer",
+      "Tom Morton"
+    ],
+    "duracion": "2h 21m",
+    "trailer": "2M03oTyJdHc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/933260",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/933260"
       }
     ],
     "reproductor": "playlatin"
@@ -5098,6 +5543,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "426063",
+    "tipo": "movie",
+    "titulo": "Nosferatu",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jivUhECegXI3OYtPVflWoIDtENt.jpg",
+    "posterError": "",
+    "sinopsis": "Historia gótica de obsesión entre una joven hechizada y el aterrador vampiro encaprichado de ella que causa un indescriptible terror a su paso.",
+    "generos": [
+      "horror",
+      "fantasy"
+    ],
+    "director": "Robert Eggers",
+    "reparto": [
+      "Lily-Rose Depp",
+      "Nicholas Hoult",
+      "Bill Skarsgård",
+      "Aaron Taylor-Johnson",
+      "Willem Dafoe",
+      "Emma Corrin",
+      "Ralph Ineson",
+      "Simon McBurney"
+    ],
+    "duracion": "2h 13m",
+    "trailer": "LJKtTecI6Vo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/426063",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/426063"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1195506",
     "tipo": "movie",
     "titulo": "Novocaine",
@@ -5837,6 +6318,45 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "845781",
+    "tipo": "movie",
+    "titulo": "Red One",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/dpskAcm71w5v8zQ8RmPmJiP31Om.jpg",
+    "posterError": "",
+    "sinopsis": "Tras el secuestro de Papá Noel (nombre en clave: RED ONE), el Jefe de Seguridad del Polo Norte (Dwayne Johnson) debe formar equipo con el cazarrecompensas más infame del mundo (Chris Evans) en una misión trotamundos llena de acción para salvar la Navidad.",
+    "generos": [
+      "action",
+      "adventure",
+      "comedy",
+      "fantasy"
+    ],
+    "director": "Jake Kasdan",
+    "reparto": [
+      "Dwayne Johnson",
+      "Chris Evans",
+      "Lucy Liu",
+      "J.K. Simmons",
+      "Bonnie Hunt",
+      "Kristofer Hivju",
+      "Kiernan Shipka",
+      "Mary Elizabeth Ellis",
+      "Wesley Kimmel"
+    ],
+    "duracion": "2h 4m",
+    "trailer": "HMFK7mzUEKI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/845781",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/845781"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1088166",
     "tipo": "movie",
     "titulo": "Relay",
@@ -5982,6 +6502,45 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/878608"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1184918",
+    "tipo": "movie",
+    "titulo": "Robot salvaje",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/a0a7RC01aTa7pOnskgJb3mCD2Ba.jpg",
+    "posterError": "",
+    "sinopsis": "Esta aventura épica cuenta la historia de una robot, Rozzum 7-1-3-4, \"Roz\" para abreviar, que naufraga en una isla inhabitada y debe aprender a adaptarse a los entornos rigurosos construyendo relaciones con los animales de la isla y convirtiéndose en la madre adoptiva de una cría de ganso huérfana.",
+    "generos": [
+      "family",
+      "animation",
+      "science fiction",
+      "adventure"
+    ],
+    "director": "Chris Sanders",
+    "reparto": [
+      "Lupita Nyong'o",
+      "Pedro Pascal",
+      "Kit Connor",
+      "Bill Nighy",
+      "Stephanie Hsu",
+      "Matt Berry",
+      "Ving Rhames",
+      "Mark Hamill",
+      "Catherine O'Hara"
+    ],
+    "duracion": "1h 42m",
+    "trailer": "4zWux-Bqt40",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1184918",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1184918"
       }
     ],
     "reproductor": "playlatin"
@@ -6272,6 +6831,45 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1562642"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "939243",
+    "tipo": "movie",
+    "titulo": "Sonic 3: La película",
+    "anio": "2020",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/4Hd5l8sdi2Fhkh34X1B1ziXsQeA.jpg",
+    "posterError": "",
+    "sinopsis": "Sonic disfruta de una vida tranquila junto a sus amigos Tom, Maddie y Tails. Sin embargo, la aparición de Shadow, un misterioso erizo de extraordinarios poderes movido por la ira y la venganza, amenaza con ponerlo todo patas arriba. Ante un enemigo más poderoso y peligroso que nunca, Sonic deberá unir fuerzas con sus inseparables compañeros y enfrentarse a una amenaza que pondrá a prueba sus habilidades, su valentía y sus principios. Una trepidante aventura llena de acción, humor y emoción en la que el erizo azul descubrirá que no todos los enemigos pueden convertirse en amigos tan fácilmente.",
+    "generos": [
+      "action",
+      "science fiction",
+      "comedy",
+      "family"
+    ],
+    "director": "Jeff Fowler",
+    "reparto": [
+      "Ben Schwartz",
+      "Jim Carrey",
+      "Keanu Reeves",
+      "Idris Elba",
+      "Colleen O'Shaughnessey",
+      "James Marsden",
+      "Tika Sumpter",
+      "Lee Majdoub",
+      "Krysten Ritter"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "TBd2xLdeNdk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/939243",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/939243"
       }
     ],
     "reproductor": "playlatin"
@@ -7059,6 +7657,45 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1241982",
+    "tipo": "movie",
+    "titulo": "Vaiana 2",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bit1B5F7IQydiWqdwAAD8f9TkXs.jpg",
+    "posterError": "",
+    "sinopsis": "Tras recibir una inesperada llamada de sus antepasados, Vaiana debe viajar a los lejanos mares de Oceanía y adentrarse en peligrosas aguas perdidas para vivir una aventura sin precedentes.",
+    "generos": [
+      "adventure",
+      "animation",
+      "comedy",
+      "family",
+      "fantasy"
+    ],
+    "director": "Dana Ledoux Miller",
+    "reparto": [
+      "Auliʻi Cravalho",
+      "Dwayne Johnson",
+      "Hualālai Chung",
+      "Rose Matafeo",
+      "David Fane",
+      "Awhimai Fraser",
+      "Khaleesi Lambert-Tsuda",
+      "Temuera Morrison"
+    ],
+    "duracion": "1h 40m",
+    "trailer": "-WnFSVRnKuE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1241982",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1241982"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1124566",
     "tipo": "movie",
     "titulo": "Valor sentimental",
@@ -7126,6 +7763,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1003596"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "912649",
+    "tipo": "movie",
+    "titulo": "Venom: El último baile",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/deCHAeP0QeW2v08I5Cz0jKcNmJ7.jpg",
+    "posterError": "",
+    "sinopsis": "Eddie y Venom están a la fuga. Perseguidos por sus sendos mundos y cada vez más cercados, el dúo se ve abocado a tomar una decisión devastadora que hará que caiga el telón sobre el último baile de Venom y Eddie.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Kelly Marcel",
+    "reparto": [
+      "Tom Hardy",
+      "Chiwetel Ejiofor",
+      "Juno Temple",
+      "Rhys Ifans",
+      "Stephen Graham",
+      "Peggy Lu",
+      "Clark Backo",
+      "Alanna Ubach",
+      "Cristo Fernández"
+    ],
+    "duracion": "1h 49m",
+    "trailer": "jcTP9BvoW1o",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/912649",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/912649"
       }
     ],
     "reproductor": "playlatin"
@@ -7227,6 +7902,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1494809"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "402431",
+    "tipo": "movie",
+    "titulo": "Wicked",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/hDQXqvmmikekQ15uxhisBDwEA63.jpg",
+    "posterError": "",
+    "sinopsis": "Ambientada en la Tierra de Oz, mucho antes de la llegada de Dorothy Gale desde Kansas. Elphaba es una joven incomprendida por su inusual color verde que aún no ha descubierto su verdadero poder. Glinda es una popular joven marcada por sus privilegios y su ambición que aún no ha descubierto su verdadera pasión. Las dos se conocen como estudiantes de la Universidad Shiz, en la fantástica Tierra de Oz, y forjan una insólita pero profunda amistad. La trama abarca los acontecimientos del primer acto del musical de Broadway.",
+    "generos": [
+      "drama",
+      "romance",
+      "fantasy"
+    ],
+    "director": "Jon M. Chu",
+    "reparto": [
+      "Cynthia Erivo",
+      "Ariana Grande",
+      "Michelle Yeoh",
+      "Jonathan Bailey",
+      "Ethan Slater",
+      "Marissa Bode",
+      "Jeff Goldblum",
+      "Peter Dinklage",
+      "Andy Nyman"
+    ],
+    "duracion": "2h 42m",
+    "trailer": "JDSRDbFqc_E",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/402431",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/402431"
       }
     ],
     "reproductor": "playlatin"
@@ -7376,6 +8089,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1489187"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1232449",
+    "tipo": "movie",
+    "titulo": "Young Hearts",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/3fTngLHmgVERMlVPeHUpyj9aUa8.jpg",
+    "posterError": "",
+    "sinopsis": "Elias se siente atraído por su nuevo vecino Alexander. Pronto se da cuenta de que está realmente enamorado por primera vez.",
+    "generos": [
+      "drama",
+      "romance"
+    ],
+    "director": "Anthony Schatteman",
+    "reparto": [
+      "Lou Goossens",
+      "Marius De Saeger",
+      "Geert Van Rampelberg",
+      "Emilie De Roo",
+      "Dirk van Dijck",
+      "Jul Goossens",
+      "Ezra van Dongen",
+      "Olivier Englebert",
+      "Olga De Saeger"
+    ],
+    "duracion": "1h 39m",
+    "trailer": "1aCTG9HplF8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1232449",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1232449"
       }
     ],
     "reproductor": "playlatin"
