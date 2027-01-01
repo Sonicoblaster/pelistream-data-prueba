@@ -248,6 +248,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "964960",
+    "tipo": "movie",
+    "titulo": "A fuego lento",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/zUmRm043sZx4p5q93lklw0c6jMJ.jpg",
+    "posterError": "",
+    "sinopsis": "Francia, 1885. Narra la relación entre Eugenie, una reputada cocinera, y Dodin, el gourmet para el que ha estado trabajando durante los últimos 20 años.",
+    "generos": [
+      "romance",
+      "drama"
+    ],
+    "director": "Trần Anh Hùng",
+    "reparto": [
+      "Benoît Magimel",
+      "Juliette Binoche",
+      "Patrick d'Assumçao",
+      "Emmanuel Salinger",
+      "Jan Hammenecker",
+      "Frédéric Fisbach",
+      "Galatea Bellugi",
+      "Pierre Gagnaire",
+      "Bonnie Chagneau-Ravoire"
+    ],
+    "duracion": "2h 15m",
+    "trailer": "2BtQjrT1Qks",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/964960",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/964960"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1327862",
     "tipo": "movie",
     "titulo": "A pesar de ti",
@@ -1299,6 +1336,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "643215",
+    "tipo": "movie",
+    "titulo": "Astérix y Obélix: El reino medio",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gQy5hTqiioNHe85RuPcMyaio9Sp.jpg",
+    "posterError": "",
+    "sinopsis": "Es el año 50 A.C., la Emperatriz de China acaba de ser encarcelada tras un golpe de Estado incitado por Dang Sin Kuing, un príncipe traidor. Ayudada por Granodemaíz, el comerciante fenicio, y su fiel guardaespaldas Wang Tah, la única hija de la Emperatriz, la Princesa Fo Yong, huye a la Galia para pedir ayuda a dos valientes guerreros, Astérix y Obélix, quienes están dotados de una fuerza sobrehumana gracias a su poción mágica. Nuestros dos inseparables galos aceptan por supuesto ayudar a la Princesa a salvar a su madre y liberar a su país. Y así comienza un gran viaje y aventura rumbo a China. Pero César y su poderoso ejército, sedientos de una nueva conquista, también se dirigen hacia el Reino Medio...",
+    "generos": [
+      "family",
+      "comedy",
+      "adventure",
+      "fantasy"
+    ],
+    "director": "Guillaume Canet",
+    "reparto": [
+      "Guillaume Canet",
+      "Gilles Lellouche",
+      "Vincent Cassel",
+      "Jonathan Cohen",
+      "Julie Chen",
+      "Leanna Chea",
+      "Marion Cotillard",
+      "José Garcia"
+    ],
+    "duracion": "1h 51m",
+    "trailer": "3kQ2__AsiBA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/643215",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/643215"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "747188",
     "tipo": "movie",
     "titulo": "Asteroid City",
@@ -2114,6 +2189,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/447273"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "746524",
+    "tipo": "movie",
+    "titulo": "Blood de Brad Anderson",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5kx4cU1G7qvsciaFqdF1p1QcTeY.jpg",
+    "posterError": "",
+    "sinopsis": "Jess, una madre y enfermera recién separada, se muda a su antigua granja familiar con Tyler, su hija adolescente, y Owen, su hijo de ocho años. Una noche, el perro de la familia detecta algo en el bosque y sale corriendo a buscarlo. Regresa un par de días después y ataca a Owen, mordiéndolo salvajemente antes de que Jess pueda intervenir. Owen es llevado de urgencia al hospital. Su condición empeora y nadie puede entender por qué... hasta que Jess descubre una cura inquietante...",
+    "generos": [
+      "horror",
+      "mystery",
+      "thriller"
+    ],
+    "director": "Brad Anderson",
+    "reparto": [
+      "Michelle Monaghan",
+      "Skeet Ulrich",
+      "Finlay Wojtak-Hissong",
+      "Skylar Morgan Jones",
+      "June B. Wilde",
+      "Erik Athavale",
+      "Onalee Ames",
+      "Danika Frederick"
+    ],
+    "duracion": "1h 48m",
+    "trailer": "hd-5KeWAkMg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/746524",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/746524"
       }
     ],
     "reproductor": "playlatin"
@@ -2978,6 +3090,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1072790"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "744857",
+    "tipo": "movie",
+    "titulo": "Cuando acecha la maldad",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/AukMMYYHYWaj5G3TPkmgKg7Qr96.jpg",
+    "posterError": "",
+    "sinopsis": "En una aldea remota donde dos hermanos encuentran a un hombre infectado por un demonio que está a punto de dar a luz al mal mismo. En un momento en que el exorcismo parece ser de poca utilidad para protegerse del mal, después de advertir a los vecinos de la ciudad, deciden deshacerse del hombre, pero simplemente logran ayudarlo a librar el infierno.",
+    "generos": [
+      "horror",
+      "thriller"
+    ],
+    "director": "Demián Rugna",
+    "reparto": [
+      "Ezequiel Rodríguez",
+      "Demián Salomón",
+      "Silvina Sabater",
+      "Luis Ziembrowski",
+      "Marcelo Michinaux",
+      "Emilio Vodanovich",
+      "Virginia Garófalo",
+      "Paula Rubinsztein"
+    ],
+    "duracion": "1h 40m",
+    "trailer": "ezHUtaIlgvY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/744857",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/744857"
       }
     ],
     "reproductor": "playlatin"
@@ -5144,6 +5292,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "812037",
+    "tipo": "movie",
+    "titulo": "El último verano",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/eUh6lzns97I11wwBBbxmyQXspJP.jpg",
+    "posterError": "",
+    "sinopsis": "Anne, una brillante abogada que vive con su esposo Pierre y sus hijas, entabla gradualmente una relación apasionada con Theo, el hijo de Pierre de un matrimonio anterior, poniendo en peligro su carrera y su vida familiar.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Catherine Breillat",
+    "reparto": [
+      "Léa Drucker",
+      "Samuel Kircher",
+      "Olivier Rabourdin",
+      "Clotilde Courau",
+      "Serena Hu",
+      "Angela Chen",
+      "Lila-Rose Gilberti",
+      "Karim Achoui",
+      "Valérie Schlumberger"
+    ],
+    "duracion": "1h 44m",
+    "trailer": "aNJY9fnVya4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/812037",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/812037"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "635910",
     "tipo": "movie",
     "titulo": "El último viaje del Demeter",
@@ -6158,6 +6342,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/786892"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "961331",
+    "tipo": "movie",
+    "titulo": "G-Men",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/dRqKkSegHxl93XyuRx6zx7GzbL6.jpg",
+    "posterError": "",
+    "sinopsis": "Shota Kadomatsu, a first-year high school student who transferred to a private Takehana Boys' High School surrounded by four girls' high schools just because he wanted to have a girlfriend. However, the class he entered was a group of problem children, Class 1 G, who were isolated from the school building and feared by the teachers. Shota is surprised by the dilapidated classroom and his classmates with strong quirks, but he spends his days happily in love and friendship. However, the evil organization Tennokai, which was supposed to have been crushed by the urban legend of the delinquent group G-Men after a deadly battle, was closing in on them.",
+    "generos": [
+      "drama",
+      "romance",
+      "comedy"
+    ],
+    "director": "Toichiro Ruto",
+    "reparto": [
+      "Yuta Kishi",
+      "Ryo Ryusei",
+      "Yuri Tsunematsu",
+      "Yuma Yamoto",
+      "Shintaro Morimoto",
+      "Rintaro",
+      "Riho Yoshioka",
+      "Kengo Kora"
+    ],
+    "duracion": "",
+    "trailer": "hjGXC4_HGr0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/961331",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/961331"
       }
     ],
     "reproductor": "playlatin"
@@ -7283,6 +7504,80 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1073070",
+    "tipo": "movie",
+    "titulo": "Island",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bUuoIweElWXBoDaFMgudq9Cwoc7.jpg",
+    "posterError": "",
+    "sinopsis": "Las vacaciones de un grupo de jóvenes se convierten en una interminable y aterradora pesadilla después de que una apuesta perdida los obligue a pasar una noche en una isla desierta. Cuando se topan con un misterioso pueblo abandonado allí, accidentalmente rompen un viejo hechizo que se colocó para contener a un espíritu antagonista atrapado en la isla. Uno por uno, deben sufrir las terribles y apasionantes consecuencias de sus errores, enfureciendo a una criatura malvada que necesita sangre humana para mantenerse con vida. La única salida está en manos de una chica que necesita desesperadamente usar su don sobrenatural para desenredar una historia inquietante conectada con una historia de amor transcultural contaminada.",
+    "generos": [
+      "horror",
+      "adventure"
+    ],
+    "director": "Euho",
+    "reparto": [
+      "Amelia Henderson",
+      "Alif Satar",
+      "Ikmal Amry",
+      "Joey Leong",
+      "Sanjna Suri",
+      "Evie Feroza",
+      "Jazmy Juma",
+      "Vikar",
+      "Nam Ron"
+    ],
+    "duracion": "1h 51m",
+    "trailer": "pQ_mbrY11So",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1073070",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1073070"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "937020",
+    "tipo": "movie",
+    "titulo": "Jailer",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pTmMxAHqX4vsIDE6HPPxOR0Q6TN.jpg",
+    "posterError": "",
+    "sinopsis": "Muthuvel Pandian vive una vida pacífica con su familia, pero una repentina irrupción de personas no deseadas en la vida de su familia lo obliga a tomar un camino que había dejado atrás hace mucho tiempo.",
+    "generos": [
+      "action",
+      "comedy"
+    ],
+    "director": "Nelson Dilipkumar",
+    "reparto": [
+      "Rajinikanth",
+      "Vinayakan",
+      "Vasanth Ravi",
+      "Yogi Babu",
+      "Ramya Krishnan",
+      "Mirnaa",
+      "Rithvik",
+      "G. Marimuthu",
+      "Harshad"
+    ],
+    "duracion": "2h 45m",
+    "trailer": "xenOE1Tma0A",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/937020",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/937020"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "872906",
     "tipo": "movie",
     "titulo": "Jawan",
@@ -7315,6 +7610,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/872906"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "921452",
+    "tipo": "movie",
+    "titulo": "Jeanne du Barry",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bB2gII3YgyzA9rEtHwDe4xbImuM.jpg",
+    "posterError": "",
+    "sinopsis": "Jeanne, una joven de clase trabajadora ávida de cultura y placer, utiliza su inteligencia y su atractivo para ascender uno a uno los peldaños de la escala social. Se convierte en la favorita del rey Luis XV, quien desconociendo su condición de cortesana, recupera a través de ella su apetito por la vida. Se enamoran perdidamente. Contra todo decoro y etiqueta, Jeanne se traslada a Versalles, donde su llegada escandaliza a la corte...",
+    "generos": [
+      "drama",
+      "history",
+      "romance"
+    ],
+    "director": "Maïwenn",
+    "reparto": [
+      "Maïwenn",
+      "Johnny Depp",
+      "Benjamin Lavernhe",
+      "Melvil Poupaud",
+      "Robin Renucci",
+      "Pierre Richard",
+      "Marianne Basler",
+      "Caroline Chaniolleau"
+    ],
+    "duracion": "1h 57m",
+    "trailer": "mRD-AfnolL8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/921452",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/921452"
       }
     ],
     "reproductor": "playlatin"
@@ -7466,6 +7798,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/604685"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "910571",
+    "tipo": "movie",
+    "titulo": "Juego limpio",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/f9DEQQTeNPLBQvy40AGdcoD3hGE.jpg",
+    "posterError": "",
+    "sinopsis": "Recién comprometidos, Emily (Phoebe Dynevor) y Luke (Alden Ehrenreich), una próspera pareja de Nueva York, no se cansan el uno del otro. Cuando surge un codiciado ascenso en su despiadada empresa financiera, los intercambios de apoyo entre los amantes comienzan a agriarse hasta convertirse en algo más siniestro. A medida que la dinámica de poder cambia irrevocablemente en su relación, Luke y Emily deben enfrentarse al verdadero precio del éxito y a los desconcertantes límites de la ambición.",
+    "generos": [
+      "drama",
+      "thriller",
+      "romance"
+    ],
+    "director": "Chloe Domont",
+    "reparto": [
+      "Phoebe Dynevor",
+      "Alden Ehrenreich",
+      "Eddie Marsan",
+      "Rich Sommer",
+      "Sebastian de Souza",
+      "Sia Alipour",
+      "Yacine Ramoul",
+      "Brandon Bassir",
+      "Jamie Wilkes"
+    ],
+    "duracion": "1h 53m",
+    "trailer": "vICUPlr3EEI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/910571",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/910571"
       }
     ],
     "reproductor": "playlatin"
@@ -8658,6 +9028,45 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/552688"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "923939",
+    "tipo": "movie",
+    "titulo": "La maravillosa historia de Henry Sugar",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5oeLyShu9JK7C8U57xF00zuTovf.jpg",
+    "posterError": "",
+    "sinopsis": "Un cuento de Roald Dahl sobre un hombre rico que oye hablar de un gurú que puede ver sin abrir los ojos y decide aprender su técnica para hacer trampas en el juego.",
+    "generos": [
+      "fantasy",
+      "comedy",
+      "adventure",
+      "drama"
+    ],
+    "director": "Wes Anderson",
+    "reparto": [
+      "Ralph Fiennes",
+      "Benedict Cumberbatch",
+      "Dev Patel",
+      "Ben Kingsley",
+      "Richard Ayoade",
+      "Jarvis Cocker",
+      "Rebecca Cornford",
+      "David Gant",
+      "Martin Foreman"
+    ],
+    "duracion": "",
+    "trailer": "Y72lZycJRyA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/923939",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/923939"
       }
     ],
     "reproductor": "playlatin"
@@ -10043,6 +10452,36 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1079659",
+    "tipo": "movie",
+    "titulo": "Los osos gigantes de Alaska",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/q2heEJVaxZQUhyPA19pEA902oHG.jpg",
+    "posterError": "",
+    "sinopsis": "Este documental se sumerge en la vida de los osos pardos de Alaska, enfocándose en los imponentes ejemplares de la isla de Kodiak, algunos de los más grandes del mundo. A medida que su entorno experimenta cambios significativos, estos osos pardos se adaptan de maneras sorprendentes, convirtiéndose en los protagonistas de una interacción fascinante dentro de su ecosistema. A través de impresionantes imágenes y observaciones detalladas, el documental explora la complejidad de sus hábitos, cómo gestionan la competencia por los recursos y su interacción con otras especies. Es una ventana al mundo de estos magníficos animales y a su lucha por sobrevivir en un mundo que cambia rápidamente, resaltando la importancia de la conservación y el equilibrio ecológico.",
+    "generos": [
+      "documentary",
+      "tv movie"
+    ],
+    "director": "Jürgen Hansen",
+    "reparto": [
+      "Daniel Schindler",
+      "Oliver Schmitz"
+    ],
+    "duracion": "",
+    "trailer": "",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1079659",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1079659"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1233413",
     "tipo": "movie",
     "titulo": "Los pecadores",
@@ -10228,6 +10667,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1086747"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1108211",
+    "tipo": "movie",
+    "titulo": "Lost in the Stars",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/oJ0X8ULclI1fQUXj14VcUFCjvXo.jpg",
+    "posterError": "",
+    "sinopsis": "La esposa de He Fei, Li Muzi, desaparece durante su viaje de aniversario. Cuando ella reaparece, él insiste en que ella no es su esposa. A medida que Chen Mai, un destacado abogado, se involucra en este extraño caso, comienzan a surgir más misterios.",
+    "generos": [
+      "mystery",
+      "crime",
+      "thriller"
+    ],
+    "director": "Cui Rui",
+    "reparto": [
+      "Zhu Yilong",
+      "Ni Ni",
+      "Janice Man Wing-San",
+      "Du Jiang",
+      "Huang Ziqi",
+      "Supattarapong Yangpimai",
+      "Liu Er-jin",
+      "Krajangphalakorn Chanidapha",
+      "Hongnapa Chan"
+    ],
+    "duracion": "2h 2m",
+    "trailer": "smm6mo-VgjA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1108211",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1108211"
       }
     ],
     "reproductor": "playlatin"
@@ -10674,499 +11151,6 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/696506"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "940551",
-    "tipo": "movie",
-    "titulo": "Migración. Un viaje patas arriba",
-    "anio": "2023",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/diEeiB2DmZZadHISkg24RO2n0rT.jpg",
-    "posterError": "",
-    "sinopsis": "La familia Mallard se ha quedado 'estancada'. Mientras papá Mack se siente realizado cuidando de su familia en su estanque de Nueva Inglaterra, mamá Pam se muere de ganas de vivir la vida y hacer descubrir a sus hijos –el adolescente Dax y la patita Gwen– el mundo en toda su amplitud. Después de que una familia de patos migratorios llegue a su estanque con maravillosas historias de lugares lejanos, Pam consigue convencer a Mack de que deben viajar a la tropical Jamaica pasando por Nueva York. Los Mallard emprenden el viaje hacia el sur para pasar el invierno, pero nada sale como estaba previsto. La experiencia les ayudará a descubrir horizontes desconocidos, a hacer nuevos amigos, a vivir experiencias que jamás imaginaron, y de paso, a conocerse mejor.",
-    "generos": [
-      "family",
-      "comedy",
-      "adventure",
-      "animation"
-    ],
-    "director": "Benjamin Renner",
-    "reparto": [
-      "Kumail Nanjiani",
-      "Elizabeth Banks",
-      "Caspar Jennings",
-      "Tresi Gazal",
-      "Awkwafina",
-      "Carol Kane",
-      "Keegan-Michael Key",
-      "Danny DeVito",
-      "David Mitchell"
-    ],
-    "duracion": "1h 23m",
-    "trailer": "biHVmIlRy9g",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/940551",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/940551"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "969492",
-    "tipo": "movie",
-    "titulo": "Misión hostil",
-    "anio": "2024",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/cawaXqf12YFiThhngc1wbt5MfBs.jpg",
-    "posterError": "",
-    "sinopsis": "Kinney, un controlador de apoyo aéreo con poca experiencia, se incorpora a un equipo Delta Force en una misión en Filipinas. Cuando el equipo queda atrapado sin armas, las oportunidades de sobrevivir dependen de la habilidad de Reaper, un piloto de drones de las Fuerzas Aéreas.",
-    "generos": [
-      "action",
-      "war",
-      "thriller"
-    ],
-    "director": "William Eubank",
-    "reparto": [
-      "Liam Hemsworth",
-      "Russell Crowe",
-      "Luke Hemsworth",
-      "Ricky Whittle",
-      "Milo Ventimiglia",
-      "Chika Ikogwe",
-      "Daniel MacPherson",
-      "Robert Rabiah",
-      "Jack Finsterer"
-    ],
-    "duracion": "1h 53m",
-    "trailer": "7vHG3DqEo7Y",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/969492",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/969492"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "575265",
-    "tipo": "movie",
-    "titulo": "Misión: Imposible - Sentencia final",
-    "anio": "2025",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/mKK7cVNg4mQmKl0Qry9fvr5AqP7.jpg",
-    "posterError": "",
-    "sinopsis": "El agente Ethan Hunt continúa su misión de impedir que Gabriel controle el tecnológicamente omnipotente programa de IA conocido como La Entidad.",
-    "generos": [
-      "action",
-      "thriller",
-      "adventure"
-    ],
-    "director": "Christopher McQuarrie",
-    "reparto": [
-      "Tom Cruise",
-      "Hayley Atwell",
-      "Ving Rhames",
-      "Simon Pegg",
-      "Esai Morales",
-      "Pom Klementieff",
-      "Henry Czerny",
-      "Holt McCallany",
-      "Janet McTeer"
-    ],
-    "duracion": "2h 49m",
-    "trailer": "Zk8gDi2ef9Y",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/575265",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/575265"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "575264",
-    "tipo": "movie",
-    "titulo": "Misión: Imposible - Sentencia mortal parte uno",
-    "anio": "2023",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/83sGKvCv2T2CulYbd40Aeduc7n2.jpg",
-    "posterError": "",
-    "sinopsis": "Ethan Hunt y la IMF emprenden la misión más peligrosa a la que nunca se han enfrentado: rastrear una nueva y aterradora arma que amenaza a toda la humanidad antes de que caiga en las manos de un enemigo todopoderoso y misterioso.",
-    "generos": [
-      "action",
-      "adventure",
-      "thriller"
-    ],
-    "director": "Christopher McQuarrie",
-    "reparto": [
-      "Tom Cruise",
-      "Hayley Atwell",
-      "Ving Rhames",
-      "Simon Pegg",
-      "Rebecca Ferguson",
-      "Vanessa Kirby",
-      "Esai Morales",
-      "Pom Klementieff",
-      "Henry Czerny"
-    ],
-    "duracion": "2h 43m",
-    "trailer": "kYOw02V976s",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/575264",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/575264"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1002088",
-    "tipo": "movie",
-    "titulo": "Misiones cruzadas",
-    "anio": "2024",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/eM0dIjnUmv4UFdy6vxTantBbXTW.jpg",
-    "posterError": "",
-    "sinopsis": "En esta prueba de fuego matrimonial, un agente que ahora es amo de casa acaba envuelto en una arriesgada misión con su esposa inspectora... que ignora el pasado del marido.",
-    "generos": [
-      "action",
-      "comedy"
-    ],
-    "director": "Lee Myung-hoon",
-    "reparto": [
-      "Hwang Jung-min",
-      "Yum Jung-ah",
-      "Jeon Hye-jin",
-      "Jeong Man-sik",
-      "Kim Chan-hyung",
-      "Kim Ju-hun",
-      "Cha Rae-hyung",
-      "Lee Ho-cheol",
-      "Kim Jun-han"
-    ],
-    "duracion": "1h 40m",
-    "trailer": "ukOQwgbZk9U",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1002088",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1002088"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1579433",
-    "tipo": "movie",
-    "titulo": "Misiones cruzadas 2",
-    "anio": "2026",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/5c414htW0Cwhib9ORqZn7x9brHB.jpg",
-    "posterError": "",
-    "sinopsis": "Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon.",
-    "generos": [
-      "action",
-      "comedy"
-    ],
-    "director": "Lee Myung-hoon",
-    "reparto": [
-      "Hwang Jung-min",
-      "Yum Jung-ah",
-      "Jeong Man-sik",
-      "Yoon Kyung-ho",
-      "Im Sung-jae",
-      "Cha In-pyo",
-      "Kim Guk-hee",
-      "Cha Rae-hyung",
-      "Lee Ho-cheol"
-    ],
-    "duracion": "1h 53m",
-    "trailer": "aDrr_NnPoAY",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1579433",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1579433"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "768362",
-    "tipo": "movie",
-    "titulo": "Missing",
-    "anio": "2023",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/5Q59hQEwqRURySkT9Fc7wznjQ2L.jpg",
-    "posterError": "",
-    "sinopsis": "Cuando su madre desaparece estando de vacaciones en Colombia con su nuevo novio, la búsqueda de respuestas por parte de June se ve entorpecida por la burocracia internacional. Atascada en Los Ángeles, a miles de kilómetros de distancia, June utiliza toda la tecnología a su disposición para intentar encontrarla antes de que sea demasiado tarde. Pero cuanto más profundiza en su búsqueda, su investigación digital levanta más preguntas que respuestas… y cuando June revela secretos sobre su madre, se da cuenta de que nunca la conoció realmente. Secuela de 'Searching' (2018).",
-    "generos": [
-      "drama",
-      "mystery",
-      "thriller"
-    ],
-    "director": "Will Merrick",
-    "reparto": [
-      "Storm Reid",
-      "Joaquim de Almeida",
-      "Ken Leung",
-      "Amy Landecker",
-      "Daniel Henney",
-      "Nia Long",
-      "Megan Suri",
-      "Tim Griffin",
-      "Rick Chambers"
-    ],
-    "duracion": "1h 51m",
-    "trailer": "-iHlvyFPbfQ",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/768362",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/768362"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "945729",
-    "tipo": "movie",
-    "titulo": "Misterio en Venecia",
-    "anio": "2023",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/kWz6Aa2chxcNUgAQNooYS4yyLkC.jpg",
-    "posterError": "",
-    "sinopsis": "En la Venecia posterior a la Segunda Guerra Mundial, Poirot, ahora retirado y viviendo en su propio exilio, asiste a regañadientes a una sesión de espiritismo, cuando uno de los invitados es asesinado, por lo que depende del ex detective descubrir una vez más al asesino.",
-    "generos": [
-      "mystery",
-      "thriller",
-      "crime"
-    ],
-    "director": "Kenneth Branagh",
-    "reparto": [
-      "Kenneth Branagh",
-      "Kyle Allen",
-      "Camille Cottin",
-      "Jamie Dornan",
-      "Tina Fey",
-      "Jude Hill",
-      "Ali Khan",
-      "Emma Laird",
-      "Kelly Reilly"
-    ],
-    "duracion": "1h 44m",
-    "trailer": "kDGpcy91RQs",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/945729",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/945729"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "816904",
-    "tipo": "movie",
-    "titulo": "Momias",
-    "anio": "2023",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/nqt0jrqBG2zEScNkTuuRAd11Unc.jpg",
-    "posterError": "",
-    "sinopsis": "En las entrañas de la tierra, ¡existe una ciudad de momias! Por mandato imperial, la Princesa Nefer debe casarse con Thut, un ex auriga de carros. Ninguno desea el matrimonio; Nefer porque ansía la libertad, y Thut porque es alérgico al matrimonio. Pero los designios de los dioses son irrevocables: Thut deberá desposar a Nefer y custodiar el anillo real que el Faraón le ha otorgado; si algo le ocurriera a este, Thut perdería los ojos y la lengua. Mientras tanto, en nuestro mundo, Lord Carnaby lleva a cabo una excavación arqueológica y encuentra algo único: ¡un anillo de boda real egipcia! Thut debe ir al mundo de los humanos para recuperarlo. Le acompaña Sekhem, su hermano de 12 años, con su mascota cocodrilo, y Nefer. Juntos vivirán una gran aventura en la moderna Londres y descubrirán algo que no entraba en sus planes: enamorarse.",
-    "generos": [
-      "animation",
-      "adventure",
-      "fantasy",
-      "family",
-      "comedy"
-    ],
-    "director": "Juan Jesús García Galocha",
-    "reparto": [
-      "Joe Thomas",
-      "Eleanor Tomlinson",
-      "Santiago Winder",
-      "Hugh Bonneville",
-      "Sean Bean",
-      "Shakka",
-      "Dan Starkey",
-      "Celia Imrie",
-      "Morwenna Banks"
-    ],
-    "duracion": "1h 28m",
-    "trailer": "1f43dJ8pvBg",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/816904",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/816904"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1050035",
-    "tipo": "movie",
-    "titulo": "Monstruo",
-    "anio": "2023",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/8frC5TllwK0jnQCqgZDE8xzsT5b.jpg",
-    "posterError": "",
-    "sinopsis": "Cuando su joven hijo Minato empieza a comportarse de forma extraña, su madre siente que algo va mal. Al descubrir que el responsable de todo ello es un profesor, irrumpe en la escuela exigiendo saber qué está pasando. Pero a medida que la historia se desarrolla a través de los ojos de la madre, el profesor y el niño, la verdad va saliendo a la luz, poco a poco...",
-    "generos": [
-      "mystery",
-      "thriller",
-      "drama"
-    ],
-    "director": "Hirokazu Koreeda",
-    "reparto": [
-      "Sakura Ando",
-      "Soya Kurokawa",
-      "Hinata Hiiragi",
-      "Eita Nagayama",
-      "Yuko Tanaka",
-      "Mitsuki Takahata",
-      "Akihiro Kakuta",
-      "Shidou Nakamura"
-    ],
-    "duracion": "2h 5m",
-    "trailer": "lA9ADgHQ3yk",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1050035",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1050035"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "762509",
-    "tipo": "movie",
-    "titulo": "Mufasa: El rey león",
-    "anio": "2024",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/dmw74cWIEKaEgl5Dv3kUTcCob6D.jpg",
-    "posterError": "",
-    "sinopsis": "Rafiki debe transmitir la leyenda de Mufasa a la joven cachorro de león Kiara, hija de Simba y Nala, y con Timón y Pumba prestando su estilo característico. Mufasa, un cachorro huérfano, perdido y solo, conoce a un simpático león llamado Taka, heredero de un linaje real. Este encuentro casual pone en marcha un viaje de un extraordinario grupo de inadaptados que buscan su destino.",
-    "generos": [
-      "adventure",
-      "family",
-      "animation"
-    ],
-    "director": "Barry Jenkins",
-    "reparto": [
-      "Aaron Pierre",
-      "Kelvin Harrison Jr.",
-      "Tiffany Boone",
-      "Kagiso Lediga",
-      "Preston Nyman",
-      "Blue Ivy Carter",
-      "John Kani",
-      "Mads Mikkelsen"
-    ],
-    "duracion": "1h 58m",
-    "trailer": "GWTeGrr7yF0",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/762509",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/762509"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "897160",
-    "tipo": "movie",
-    "titulo": "Mujer Valiente",
-    "anio": "2023",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/hdqbujWmlmsdVm62Ob8sGuC2kDk.jpg",
-    "posterError": "",
-    "sinopsis": "Es una película de acción de héroes orientada a la vida que cuenta la historia de una mujer que alguna vez fue prospecto del boxeo, pero que se convirtió en maestra a plazo fijo y enfrenta la injusticia que tiene que soportar para convertirse en una profesora a tiempo completo. Basado en el webtoon original de Naver del mismo nombre.",
-    "generos": [
-      "action",
-      "drama",
-      "comedy"
-    ],
-    "director": "Park Jin-pyo",
-    "reparto": [
-      "Shin Hae-sun",
-      "Lee Jun-young",
-      "Park Jung-woo",
-      "Park Hyuk-kwon",
-      "Cha Chung-hwa",
-      "Son Sook",
-      "Lee Joong-ok",
-      "Lee Chan-hyeong",
-      "Bae Hyeon-jun"
-    ],
-    "duracion": "1h 52m",
-    "trailer": "nLx7YXszBYI",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/897160",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/897160"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1304434",
-    "tipo": "movie",
-    "titulo": "Nadie",
-    "anio": "2025",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/mCa8Pb4L0X56gxV1sIQkLJ2RKz0.jpg",
-    "posterError": "",
-    "sinopsis": "El pequeño demonio cerdo decidió abandonar la Montaña Langlang y formar un equipo de base con el demonio sapo, el demonio comadreja y el demonio gorila, para emprender el viaje hacia el oeste.",
-    "generos": [
-      "animation",
-      "adventure",
-      "fantasy",
-      "comedy"
-    ],
-    "director": "Yu Shui",
-    "reparto": [
-      "Chen Ziping",
-      "Lu Yang",
-      "Dong Wenliang",
-      "Liu Cong",
-      "Lin Qiang",
-      "Zhang Wentian",
-      "Li Meng",
-      "Chen Zhe"
-    ],
-    "duracion": "1h 58m",
-    "trailer": "XmpXSsyqPjI",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1304434",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1304434"
       }
     ],
     "reproductor": "playlatin"
