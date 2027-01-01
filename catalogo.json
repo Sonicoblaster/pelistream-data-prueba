@@ -258,6 +258,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1064028",
+    "tipo": "movie",
+    "titulo": "Alice (Subservience)",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/4S7Enfu0ZzOja8xMTIHKU2L0yLN.jpg",
+    "posterError": "",
+    "sinopsis": "Con su mujer en el hospital, un padre en apuros compra una Inteligencia Artificial para ayudarle en las tareas de casa. Pero a medida que la robot se encariña de su nuevo dueño, los límites empiezan a cruzarse. Pronto ella se empeña en eliminar lo que percibe como la verdadera amenaza para su felicidad: su familia.",
+    "generos": [
+      "horror",
+      "science fiction",
+      "thriller"
+    ],
+    "director": "S.K. Dale",
+    "reparto": [
+      "Megan Fox",
+      "Michele Morrone",
+      "Madeline Zima",
+      "Matilda Firth",
+      "Andrew Whipp",
+      "Atanas Srebrev",
+      "Kate Nichols",
+      "Trevor Van Uden",
+      "Euan Macnaughton"
+    ],
+    "duracion": "1h 45m",
+    "trailer": "C81jwT_8u8A",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1064028",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1064028"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "945961",
     "tipo": "movie",
     "titulo": "Alien. Romulus",
@@ -401,6 +439,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1126166"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "639720",
+    "tipo": "movie",
+    "titulo": "Amigos imaginarios",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8RgGuC7w8JxhykauzTC4bwha1J8.jpg",
+    "posterError": "",
+    "sinopsis": "Una niña pasa por una experiencia difícil y entonces empieza a ver a los amigos imaginarios de todo el mundo que se han ido quedando atrás a medida que sus amigos de la vida real han ido creciendo.",
+    "generos": [
+      "comedy",
+      "fantasy",
+      "family"
+    ],
+    "director": "John Krasinski",
+    "reparto": [
+      "Cailey Fleming",
+      "Ryan Reynolds",
+      "John Krasinski",
+      "Fiona Shaw",
+      "Steve Carell",
+      "Phoebe Waller-Bridge",
+      "Louis Gossett Jr.",
+      "Alan Kim"
+    ],
+    "duracion": "1h 44m",
+    "trailer": "TG8O16RYMUY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/639720",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/639720"
       }
     ],
     "reproductor": "playlatin"
@@ -1082,6 +1157,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1196668",
+    "tipo": "movie",
+    "titulo": "Blue Sky Jo",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2tTGfliKBDnJk5G1fiUzZWcnwOZ.jpg",
+    "posterError": "",
+    "sinopsis": "With the help of a gruff old neighbor, a little girl from Limoilou, blessed with a fertile imagination, sets out to make her father happier.",
+    "generos": [
+      "drama",
+      "comedy"
+    ],
+    "director": "Patrice Sauvé",
+    "reparto": [
+      "Juliette Bharucha",
+      "Gildor Roy",
+      "Vincent-Guillaume Otis",
+      "Marilyn Castonguay",
+      "Gabrielle B. Thuot",
+      "Mia Drolet",
+      "Élia St-Pierre",
+      "Denis Houle",
+      "Jack Robitaille"
+    ],
+    "duracion": "1h 45m",
+    "trailer": "",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1196668",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1196668"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "991494",
     "tipo": "movie",
     "titulo": "Bob Esponja: Una aventura pirata",
@@ -1676,6 +1788,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1156593"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "763215",
+    "tipo": "movie",
+    "titulo": "Damsel",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6tJWxRfBKWGIPFkfLTod2CgCexU.jpg",
+    "posterError": "",
+    "sinopsis": "La boda de una joven con un príncipe encantador se convierte en una encarnizada lucha por sobrevivir cuando la ofrecen como sacrificio a una dragona escupefuego.",
+    "generos": [
+      "fantasy",
+      "action",
+      "adventure"
+    ],
+    "director": "Juan Carlos Fresnadillo",
+    "reparto": [
+      "Millie Bobby Brown",
+      "Brooke Carter",
+      "Nick Robinson",
+      "Robin Wright",
+      "Milo Twomey",
+      "Ray Winstone",
+      "Angela Bassett",
+      "Nicole Joseph"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "5bsj36LqRVk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/763215",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/763215"
       }
     ],
     "reproductor": "playlatin"
@@ -2387,6 +2536,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1220564"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1084736",
+    "tipo": "movie",
+    "titulo": "El Conde de Montecristo",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/r2PGzaGA7bgcuy6PX7nx0BfDYsK.jpg",
+    "posterError": "",
+    "sinopsis": "Todos los sueños del joven Edmundo Dantés están a punto de hacerse realidad. Traicionado por sus rivales, es encarcelado sin juicio en el Castillo de If sin esperanza de escapar. Tras catorce años de encierro, Dantés consigue escapar y hacerse con el legendario tesoro escondido en la isla de Montecristo. Ahora, con una enorme fortuna, urde un plan extraordinario para vengarse.",
+    "generos": [
+      "adventure",
+      "action",
+      "drama"
+    ],
+    "director": "Alexandre de La Patellière",
+    "reparto": [
+      "Pierre Niney",
+      "Bastien Bouillon",
+      "Anaïs Demoustier",
+      "Laurent Lafitte",
+      "Pierfrancesco Favino",
+      "Patrick Mille",
+      "Vassili Schneider",
+      "Julien de Saint Jean"
+    ],
+    "duracion": "2h 58m",
+    "trailer": "v4lz8A768Cc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1084736",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1084736"
       }
     ],
     "reproductor": "playlatin"
@@ -3379,6 +3565,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "748783",
+    "tipo": "movie",
+    "titulo": "Garfield: La película",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tkdc73JiPVvzngSpbLEIfFNjll1.jpg",
+    "posterError": "",
+    "sinopsis": "El mundialmente famoso Garfield, el gato casero que odia los lunes y que adora la lasaña, está a punto de vivir una aventura ¡en el salvaje mundo exterior! Tras una inesperada reunión con su largamente perdido padre – el desaliñado gato callejero Vic – Garfield y su amigo canino Odie se ven forzados a abandonar sus perfectas y consentidas vidas al unirse a Vic en un hilarante y muy arriesgado atraco.",
+    "generos": [
+      "adventure",
+      "animation",
+      "comedy",
+      "family"
+    ],
+    "director": "Mark Dindal",
+    "reparto": [
+      "Chris Pratt",
+      "Samuel L. Jackson",
+      "Hannah Waddingham",
+      "Ving Rhames",
+      "Nicholas Hoult",
+      "Cecily Strong",
+      "Harvey Guillén",
+      "Brett Goldstein"
+    ],
+    "duracion": "1h 41m",
+    "trailer": "6aeM7hfhmyM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/748783",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/748783"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "558449",
     "tipo": "movie",
     "titulo": "Gladiator II",
@@ -3532,6 +3756,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1012201",
+    "tipo": "movie",
+    "titulo": "Haikyu!! La batalla del basurero",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/nqdzN2C7L2vVWAfFZLx8510AUGe.jpg",
+    "posterError": "",
+    "sinopsis": "El encuentro entre los equipos rivales de Karasuno y Nekoma hará que la tensión aumente, ya que ambos equipos están decididos a salir victoriosos en el campeonato nacional de voleibol. Primera película del proyecto en dos partes para el final de \"Haikyu!\".",
+    "generos": [
+      "animation",
+      "comedy"
+    ],
+    "director": "Susumu Mitsunaka",
+    "reparto": [
+      "Ayumu Murase",
+      "Kaito Ishikawa",
+      "Yuki Kaji",
+      "Yuichi Nakamura",
+      "Satoshi Hino",
+      "Koki Uchiyama",
+      "Yuu Hayashi",
+      "Nobuhiko Okamoto"
+    ],
+    "duracion": "1h 24m",
+    "trailer": "lO9NGVRTmJg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1012201",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1012201"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "556574",
     "tipo": "movie",
     "titulo": "Hamilton",
@@ -3674,6 +3934,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1138194"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "974635",
+    "tipo": "movie",
+    "titulo": "Hit Man. Asesino por casualidad",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pWkpI5w07073TpTiJRgTig85gLC.jpg",
+    "posterError": "",
+    "sinopsis": "Gary Johnson es el asesino profesional más buscado de Nueva Orleans. Para sus clientes, es el sicario ideal. Pero si le pagas para que elimine a un cónyuge infiel o a un jefe maltratador, será mejor que tengas cuidado: trabaja para la policía. Cuando rompe el protocolo para ayudar a una mujer desesperada que intenta huir de un marido maltratador, se convierte en uno de sus falsos personajes, se enamora de la mujer y coquetea con convertirse él mismo en un criminal.",
+    "generos": [
+      "comedy",
+      "romance",
+      "crime"
+    ],
+    "director": "Richard Linklater",
+    "reparto": [
+      "Glen Powell",
+      "Adria Arjona",
+      "Austin Amelio",
+      "Retta",
+      "Sanjay Rao",
+      "Molly Bernard",
+      "Evan Holtzman",
+      "Gralen Bryant Banks",
+      "Mike Markoff"
+    ],
+    "duracion": "1h 56m",
+    "trailer": "6dE7Xg-ypiY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/974635",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/974635"
       }
     ],
     "reproductor": "playlatin"
@@ -3975,6 +4273,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/749170"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "889737",
+    "tipo": "movie",
+    "titulo": "Joker: Folie à Deux",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/i90gQD1ogdrX2EE2bYCtYSuqjRV.jpg",
+    "posterError": "",
+    "sinopsis": "Tras crear el caos, Arthur Fleck ha sido internado en Arkham a la espera de juicio por sus crímenes como Joker. Mientras lidia con su doble identidad, Arthur no sólo se topa con el amor verdadero, sino que también descubre la música que siempre ha estado dentro de él.",
+    "generos": [
+      "drama",
+      "crime",
+      "thriller"
+    ],
+    "director": "Todd Phillips",
+    "reparto": [
+      "Joaquin Phoenix",
+      "Lady Gaga",
+      "Brendan Gleeson",
+      "Catherine Keener",
+      "Zazie Beetz",
+      "Steve Coogan",
+      "Harry Lawtey",
+      "Leigh Gill",
+      "Ken Leung"
+    ],
+    "duracion": "2h 18m",
+    "trailer": "GD4RVzGgfbQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/889737",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/889737"
       }
     ],
     "reproductor": "playlatin"
@@ -4495,6 +4831,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1379266"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "539972",
+    "tipo": "movie",
+    "titulo": "Kraven the Hunter",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gz5w7GbX3phXLjmoJNqAlAO2Vrq.jpg",
+    "posterError": "",
+    "sinopsis": "Kraven, un hombre cuya compleja relación con su despiadado padre, Nikolai Kravinoff, le hace emprender un camino de venganza con brutales consecuencias, motivándole a convertirse no sólo en el mejor cazador del mundo, sino también en uno de los más temidos.",
+    "generos": [
+      "action",
+      "adventure",
+      "thriller"
+    ],
+    "director": "J.C. Chandor",
+    "reparto": [
+      "Aaron Taylor-Johnson",
+      "Ariana DeBose",
+      "Fred Hechinger",
+      "Alessandro Nivola",
+      "Christopher Abbott",
+      "Russell Crowe",
+      "Yuri Kolokolnikov",
+      "Levi Miller"
+    ],
+    "duracion": "2h 6m",
+    "trailer": "JoWdhvrkKjo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/539972",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/539972"
       }
     ],
     "reproductor": "playlatin"
@@ -5098,6 +5471,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1032823",
+    "tipo": "movie",
+    "titulo": "La trampa",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/j81fGYj8hjDhpdNSHzREWMaE8p8.jpg",
+    "posterError": "",
+    "sinopsis": "Un padre y su hija adolescente asisten a un concierto de música pop, donde se dan cuenta de que están en el centro de un oscuro y siniestro suceso.",
+    "generos": [
+      "thriller",
+      "crime",
+      "horror"
+    ],
+    "director": "M. Night Shyamalan",
+    "reparto": [
+      "Josh Hartnett",
+      "Ariel Donoghue",
+      "Saleka",
+      "Hayley Mills",
+      "Jonathan Langdon",
+      "Alison Pill",
+      "Mark Bacolcol",
+      "Marnie McPhail",
+      "Kid Cudi"
+    ],
+    "duracion": "1h 45m",
+    "trailer": "v7BpWoDJDaI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1032823",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1032823"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1620334",
     "tipo": "movie",
     "titulo": "La venganza",
@@ -5428,6 +5839,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1226578",
+    "tipo": "movie",
+    "titulo": "Longlegs",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tMdOL2d6bTv2ZhRbbUuNBrRAZ1G.jpg",
+    "posterError": "",
+    "sinopsis": "Lee Harker, una nueva y talentosa agente del FBI, ha sido asignada a un caso sin resolver de un asesino en serie. A medida que la investigación se complica y se descubren pruebas ocultistas, Harker se da cuenta de que existe un vínculo personal con el despiadado asesino y debe actuar con rapidez para evitar otro asesinato familiar.",
+    "generos": [
+      "crime",
+      "horror",
+      "mystery"
+    ],
+    "director": "Osgood Perkins",
+    "reparto": [
+      "Maika Monroe",
+      "Nicolas Cage",
+      "Blair Underwood",
+      "Alicia Witt",
+      "Michelle Choi-Lee",
+      "Dakota Daulby",
+      "Lauren Acala",
+      "Kiernan Shipka",
+      "Maïla Hosie"
+    ],
+    "duracion": "1h 41m",
+    "trailer": "3iOYTv5QRek",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1226578",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1226578"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1244492",
     "tipo": "movie",
     "titulo": "Look Back: Continúa dibujando",
@@ -5730,6 +6179,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "634492",
+    "tipo": "movie",
+    "titulo": "Madame Web",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/blq050GHBt0Fzx1j9FvohaEuknJ.jpg",
+    "posterError": "",
+    "sinopsis": "Cassandra Webb es una paramédica en Manhattan que podría tener habilidades clarividentes. Obligada a enfrentarse a sucesos que se han revelado de su pasado, crea una relación con tres jóvenes destinadas a tener un futuro poderoso... si consiguen sobrevivir a un presente mortal.",
+    "generos": [
+      "action",
+      "fantasy"
+    ],
+    "director": "SJ Clarkson",
+    "reparto": [
+      "Dakota Johnson",
+      "Sydney Sweeney",
+      "Isabela Merced",
+      "Celeste O'Connor",
+      "Tahar Rahim",
+      "Mike Epps",
+      "Emma Roberts",
+      "Adam Scott",
+      "Kerry Bishé"
+    ],
+    "duracion": "1h 57m",
+    "trailer": "plv6ppDBGCk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/634492",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/634492"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1317288",
     "tipo": "movie",
     "titulo": "Marty Supreme",
@@ -5990,6 +6476,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "762509",
+    "tipo": "movie",
+    "titulo": "Mufasa: El rey león",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/dmw74cWIEKaEgl5Dv3kUTcCob6D.jpg",
+    "posterError": "",
+    "sinopsis": "Rafiki debe transmitir la leyenda de Mufasa a la joven cachorro de león Kiara, hija de Simba y Nala, y con Timón y Pumba prestando su estilo característico. Mufasa, un cachorro huérfano, perdido y solo, conoce a un simpático león llamado Taka, heredero de un linaje real. Este encuentro casual pone en marcha un viaje de un extraordinario grupo de inadaptados que buscan su destino.",
+    "generos": [
+      "adventure",
+      "family",
+      "animation"
+    ],
+    "director": "Barry Jenkins",
+    "reparto": [
+      "Aaron Pierre",
+      "Kelvin Harrison Jr.",
+      "Tiffany Boone",
+      "Kagiso Lediga",
+      "Preston Nyman",
+      "Blue Ivy Carter",
+      "John Kani",
+      "Mads Mikkelsen"
+    ],
+    "duracion": "1h 58m",
+    "trailer": "GWTeGrr7yF0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/762509",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/762509"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1304434",
     "tipo": "movie",
     "titulo": "Nadie",
@@ -6174,6 +6697,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1432474"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1114513",
+    "tipo": "movie",
+    "titulo": "No hables con extraños",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/4rFJZjGPZjeOg8LpdeXpWB7uzJ1.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando una familia estadounidense va invitada a pasar un fin de semana en la idílica finca campestre de una encantadora familia británica que conocieron en unas vacaciones, lo que comienza como una escapada de ensueño pronto se convierte en una retorcida pesadilla psicológica.",
+    "generos": [
+      "horror",
+      "thriller"
+    ],
+    "director": "James Watkins",
+    "reparto": [
+      "James McAvoy",
+      "Mackenzie Davis",
+      "Scoot McNairy",
+      "Aisling Franciosi",
+      "Alix West Lefler",
+      "Dan Hough",
+      "Kris Hitchen",
+      "Motaz Malhees"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "hq99V6sIcGA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1114513",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1114513"
       }
     ],
     "reproductor": "playlatin"
@@ -7547,6 +8106,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1100782",
+    "tipo": "movie",
+    "titulo": "Smile 2",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/aQtWauWpy5KQEHsBURDnoTD6svd.jpg",
+    "posterError": "",
+    "sinopsis": "La estrella del pop mundial Skye Riley está a punto de embarcarse en una nueva gira mundial cuando empieza a experimentar una serie de sucesos cada vez más aterradores e inexplicables. Angustiada por la espiral de horrores y la abrumadora presión de la fama, Skye tendrá que enfrentarse a su oscuro pasado para recuperar el control de su vida antes de que sea demasiado tarde. Secuela del exitoso film de terror 'Smile' (2022).",
+    "generos": [
+      "horror",
+      "mystery"
+    ],
+    "director": "Parker Finn",
+    "reparto": [
+      "Naomi Scott",
+      "Rosemarie DeWitt",
+      "Lukas Gage",
+      "Miles Gutierrez-Riley",
+      "Peter Jacobson",
+      "Ray Nicholson",
+      "Dylan Gelula",
+      "Raúl Castillo",
+      "Kyle Gallner"
+    ],
+    "duracion": "2h 7m",
+    "trailer": "in32xrxrzzU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1100782",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1100782"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1562642",
     "tipo": "movie",
     "titulo": "Soldado fantasma",
@@ -7803,6 +8399,41 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1263256"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1034541",
+    "tipo": "movie",
+    "titulo": "Terrifier 3",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/iaGfB2itLC8exBvfLUoadS0Q6tP.jpg",
+    "posterError": "",
+    "sinopsis": "El payaso Art desata el caos entre los desprevenidos habitantes del condado de Miles mientras duermen plácidamente en Nochebuena. Tras sobrevivir a la masacre de Halloween perpetrada por el peor asesino en serie desde Jack el Destripador, Sienna y su hermano se esfuerzan por reconstruir sus vidas destrozadas. A medida que se acercan las fiestas de Navidad, intentan abrazar el espíritu navideño y dejar atrás los horrores del pasado. Pero justo cuando creen que están a salvo, el payaso Art regresa, decidido a convertir su alegría navideña en una nueva pesadilla. La temporada festiva se desmorona rápidamente mientras el payaso Art desata su retorcido terror marca de la casa, demostrando que ninguna festividad es segura.",
+    "generos": [
+      "horror"
+    ],
+    "director": "Damien Leone",
+    "reparto": [
+      "Lauren LaVera",
+      "David Howard Thornton",
+      "Samantha Scaffidi",
+      "Elliott Fullam",
+      "Margaret Anne Florence",
+      "Bryce Johnson",
+      "Alexa Blair Robertson",
+      "Antonella Rose"
+    ],
+    "duracion": "2h 5m",
+    "trailer": "Y2u6m2W428g",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1034541",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1034541"
       }
     ],
     "reproductor": "playlatin"
@@ -8069,6 +8700,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "698687",
+    "tipo": "movie",
+    "titulo": "Transformers One",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/1jzVCZxBmgvpGILuEU8icfX77Io.jpg",
+    "posterError": "",
+    "sinopsis": "La historia jamás contada del origen de Optimus Prime y Megatron y de cómo pasaron de ser hermanos de armas que cambiaron el destino de Cybertron para siempre, a convertirse en enemigos acérrimos.",
+    "generos": [
+      "animation",
+      "science fiction",
+      "adventure",
+      "family"
+    ],
+    "director": "Josh Cooley",
+    "reparto": [
+      "Chris Hemsworth",
+      "Brian Tyree Henry",
+      "Scarlett Johansson",
+      "Keegan-Michael Key",
+      "Jon Hamm",
+      "Steve Buscemi",
+      "Laurence Fishburne",
+      "Vanessa Liguori"
+    ],
+    "duracion": "1h 44m",
+    "trailer": "tc65fp8aGS8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/698687",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/698687"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "533533",
     "tipo": "movie",
     "titulo": "Tron: Ares",
@@ -8143,6 +8812,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "718821",
+    "tipo": "movie",
+    "titulo": "Twisters",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/50xgtaDR0xJkLSVghdTGUeMoPHP.jpg",
+    "posterError": "",
+    "sinopsis": "Kate Carter, una ex cazadora de tormentas perseguida por un devastador encuentro con un tornado, es llamada por su amigo Javi de regreso a las llanuras para probar un nuevo e innovador sistema de seguimiento. Allí, se cruza con el encantador e imprudente ídolo de las redes sociales Tyler Owens y su estridente equipo. A medida que la temporada de tormentas se intensifica, se desatan fenómenos terroríficos nunca vistos, y Kate, Tyler y sus equipos competidores se encuentran directamente en el camino de múltiples sistemas de tormentas que convergen sobre Oklahoma en lo que será una lucha por sobrevivir.",
+    "generos": [
+      "action",
+      "thriller"
+    ],
+    "director": "Lee Isaac Chung",
+    "reparto": [
+      "Daisy Edgar-Jones",
+      "Glen Powell",
+      "Anthony Ramos",
+      "Brandon Perea",
+      "Maura Tierney",
+      "Harry Hadden-Paton",
+      "Sasha Lane",
+      "Daryl McCormack",
+      "Kiernan Shipka"
+    ],
+    "duracion": "2h 3m",
+    "trailer": "gUBCmS1H8O4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/718821",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/718821"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1241921",
     "tipo": "movie",
     "titulo": "Un gran viaje atrevido y maravilloso",
@@ -8176,6 +8882,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1241921"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "762441",
+    "tipo": "movie",
+    "titulo": "Un lugar tranquilo: Día uno",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6efQJ7pu9GPketUDBAhJtgZLkvD.jpg",
+    "posterError": "",
+    "sinopsis": "Una mujer llamada Sam trata de sobrevivir a una invasión en la ciudad de Nueva York por criaturas alienígenas sedientas de sangre con oídos ultrasónicos. Tercera entrega de la saga y precuela de las dos anteriores.",
+    "generos": [
+      "horror",
+      "science fiction",
+      "thriller"
+    ],
+    "director": "Michael Sarnoski",
+    "reparto": [
+      "Lupita Nyong'o",
+      "Joseph Quinn",
+      "Alex Wolff",
+      "Djimon Hounsou",
+      "Eliane Umuhire",
+      "Takunda Khumalo",
+      "Alfie Todd",
+      "Avy-Berry Worrall",
+      "Ronnie Le Drew"
+    ],
+    "duracion": "1h 40m",
+    "trailer": "G0HL9dFjm5E",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/762441",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/762441"
       }
     ],
     "reproductor": "playlatin"
