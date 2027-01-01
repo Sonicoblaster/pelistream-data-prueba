@@ -1,5 +1,348 @@
 [
   {
+    "id": "1007734",
+    "tipo": "movie",
+    "titulo": "Nadie 2",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/qwdBh0102NX5fslXv3L9MSlXqKc.jpg",
+    "posterError": "",
+    "sinopsis": "Cuatro años después de enfrentarse involuntariamente a la mafia rusa, Hutch Mansell sigue intentando saldar una deuda de 30 millones de dólares con golpes a criminales internacionales. Agotado y distanciado de su familia, organiza unas vacaciones con su esposa e hijos en Plummerville, el lugar donde solía ir con su hermano de niño. Pero un pequeño altercado los convierte en el objetivo de un peligroso mafioso local y de su corrupto sheriff, poniendo en riesgo toda la familia.",
+    "generos": [
+      "action",
+      "thriller",
+      "crime"
+    ],
+    "director": "Timo Tjahjanto",
+    "reparto": [
+      "Bob Odenkirk",
+      "Connie Nielsen",
+      "John Ortiz",
+      "Colin Hanks",
+      "RZA",
+      "Colin Salmon",
+      "Christopher Lloyd",
+      "Sharon Stone",
+      "Daniel Bernhardt"
+    ],
+    "duracion": "1h 29m",
+    "trailer": "Qe_0NUZTST0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1007734",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1007734"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "753342",
+    "tipo": "movie",
+    "titulo": "Napoleón",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/opn1o3OClYWOHgsJ0QWA74ytwBx.jpg",
+    "posterError": "",
+    "sinopsis": "Una mirada personal a los orígenes del líder militar francés y su rápido y despiadado ascenso a emperador. La historia se ve a través de la lente de la relación adictiva y volátil de Napoleón Bonaparte con su esposa y único amor verdadero, Josefina.",
+    "generos": [
+      "history",
+      "war",
+      "drama"
+    ],
+    "director": "Ridley Scott",
+    "reparto": [
+      "Joaquin Phoenix",
+      "Vanessa Kirby",
+      "Tahar Rahim",
+      "Rupert Everett",
+      "Mark Bonnar",
+      "Paul Rhys",
+      "Ben Miles",
+      "Riana Duce",
+      "Edouard Philipponnat"
+    ],
+    "duracion": "2h 38m",
+    "trailer": "v0_gxsfmY4Q",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/753342",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/753342"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1022964",
+    "tipo": "movie",
+    "titulo": "Navidad en Candy Cane Lane",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8tpxgH4hAeG61dFfjPKiVZFTFoZ.jpg",
+    "posterError": "",
+    "sinopsis": "Después de que Chris, sin darse cuenta, haga un trato con una traviesa elfa llamada Pepper para mejorar sus posibilidades de ganar, ella lanza un hechizo mágico donde los 12 días de Navidad cobran vida y causan estragos en toda la ciudad. A riesgo de arruinar las fiestas para su familia, Chris, su esposa Carol y sus tres hijos deben correr contrarreloj para romper el hechizo de Pepper, luchar contra retorcidos personajes mágicos y salvar la Navidad para todos.",
+    "generos": [
+      "comedy",
+      "fantasy",
+      "family"
+    ],
+    "director": "Reginald Hudlin",
+    "reparto": [
+      "Eddie Murphy",
+      "Tracee Ellis Ross",
+      "Jillian Bell",
+      "Genneya Walton",
+      "Thaddeus J. Mixson",
+      "Madison Thomas",
+      "Nick Offerman",
+      "Chris Redd",
+      "Robin Thede"
+    ],
+    "duracion": "1h 57m",
+    "trailer": "OTfvnMjllak",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1022964",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1022964"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "980477",
+    "tipo": "movie",
+    "titulo": "Ne Zha 2",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jz5sGlPGf0cWZ0uJPDc8cSjjFcZ.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando los cuerpos de los dos amigos, Aobing y Nezha, están a punto de ser destruidos, se les permite que sus almas sigan existiendo. Su maestro, Taiyi Zhenren, restaura sus cuerpos con la ayuda de una flor de loto. Después de esto, Nezha parte en busca de enfrentar al Rey Dragón del Mar del Este, Ao Guang.",
+    "generos": [
+      "animation",
+      "action",
+      "fantasy",
+      "adventure"
+    ],
+    "director": "Jiao Zi",
+    "reparto": [
+      "Lu Yanting",
+      "Joseph",
+      "Han Mo",
+      "Chen Hao",
+      "Lu Qi",
+      "Zhang Jiaming",
+      "Yang Wei",
+      "Wang Deshun",
+      "Yu Chen"
+    ],
+    "duracion": "2h 24m",
+    "trailer": "DcPlH91KqDc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/980477",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/980477"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "913673",
+    "tipo": "movie",
+    "titulo": "Nefarious. Cuando habla el diablo",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/9LY3P2mW82mq9qP0r3ltvhLgRkA.jpg",
+    "posterError": "",
+    "sinopsis": "Un asesino en serie convicto en el día que está programado para su ejecución, afirma ser un demonio y pasa por una evaluación psiquiátrica para determinar si está mentalmente apto para recibir su sentencia.",
+    "generos": [
+      "horror",
+      "drama"
+    ],
+    "director": "Cary Solomon",
+    "reparto": [
+      "Sean Patrick Flanery",
+      "Jordan Belfi",
+      "Tom Ohmer",
+      "Glenn Beck",
+      "Daniel Martin Berkey",
+      "Mark De Alessandro",
+      "Cameron Arnett",
+      "James Healy Jr.",
+      "Sarah Hernandez"
+    ],
+    "duracion": "1h 36m",
+    "trailer": "B526GJV_AkQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/913673",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/913673"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1148207",
+    "tipo": "movie",
+    "titulo": "New Fears Eve",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8BmSVQh4fDiWL1hnZZmxknci466.jpg",
+    "posterError": "",
+    "sinopsis": "Unbeknownst to the trio, their corporate obligation will soon become a fight for survival. When The Doctor targets them, the celebration descends into a blood-soaked nightmare. Trapped in Hooper Industries' towering building, Leslie, Brian, Moses, and their unsuspecting colleagues must confront a deranged killer intent on making this night unforgettable-for all the wrong reasons.",
+    "generos": [
+      "horror",
+      "comedy"
+    ],
+    "director": "P.J. Starks",
+    "reparto": [
+      "Lily-Claire Harvey",
+      "Matthew Tichenor",
+      "Turner Vaughn",
+      "Dave Sheridan",
+      "Felissa Rose",
+      "Hannah Fierman",
+      "Kevin Duffy",
+      "Jeffrey Reddick",
+      "Roni Jonah"
+    ],
+    "duracion": "1h 34m",
+    "trailer": "nRHzPglVBtU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1148207",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1148207"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "961323",
+    "tipo": "movie",
+    "titulo": "Nimona",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/w4YxG02JkB6XPLjTDG6VPei8lby.jpg",
+    "posterError": "",
+    "sinopsis": "Un caballero acusado de un trágico crimen se alía con una peleona joven metamorfa para demostrar su inocencia. Pero ¿podría ser ella el monstruo al que juró destruir?",
+    "generos": [
+      "animation",
+      "family",
+      "fantasy",
+      "adventure",
+      "science fiction",
+      "action"
+    ],
+    "director": "Nick Bruno",
+    "reparto": [
+      "Chloë Grace Moretz",
+      "Riz Ahmed",
+      "Eugene Lee Yang",
+      "Frances Conroy",
+      "Lorraine Toussaint",
+      "Beck Bennett",
+      "RuPaul",
+      "Lillah Indya Moore"
+    ],
+    "duracion": "1h 41m",
+    "trailer": "f_fuHRyQbOc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/961323",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/961323"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1432474",
+    "tipo": "movie",
+    "titulo": "Nimrods: A Green Day Comedy",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/9DShRzKYULy6ENCNaAozPpogIF1.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando Tommy recibe una llamada en la que invitan a su banda a ser teloneros de Green Day en Nochevieja, no se da cuenta de que se trata de una elaborada broma de su hermano mayor, Wayne. Desesperado por creer que su vida está a punto de cambiar, Tommy roba el coche de Wayne y empieza a conducir con su banda desde Kansas City hasta Los Ángeles, decidido a llegar en tres días. Lo que sigue es un viaje por carretera desenfrenado y divertidísimo por Estados Unidos, inspirado en los primeros años de gira de Green Day en una furgoneta, mucho antes del lanzamiento de Dookie, el álbum que los catapultó a la fama.",
+    "generos": [
+      "comedy",
+      "music"
+    ],
+    "director": "Lee Kirk",
+    "reparto": [
+      "Mason Thames",
+      "Kylr Coffman",
+      "Ryan Foust",
+      "Jenna Fischer",
+      "Mckenna Grace",
+      "Angela Kinsey",
+      "Keen Ruffalo",
+      "Ignacio Diaz-Silverio",
+      "Billie Joe Armstrong"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "5mtbOhpqroo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1432474",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1432474"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "614930",
+    "tipo": "movie",
+    "titulo": "Ninja Turtles: Caos mutante",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mgBXgA8jHext4KRWg84Cux5Y94L.jpg",
+    "posterError": "",
+    "sinopsis": "Después de pasar años apartados del mundo humano, los hermanos Tortuga se proponen ganarse el corazón de los habitantes de Nueva York y que les acepten como quinceañeros normales, llevando a cabo actos heroicos. Su nueva amiga April O'Neil les ayuda a enfrentarse a un misterioso sindicato del crimen, pero pronto se ven superados ante el ataque de un ejército de mutantes que se abalanza sobre ellos.",
+    "generos": [
+      "animation",
+      "comedy",
+      "action",
+      "science fiction"
+    ],
+    "director": "Jeff Rowe",
+    "reparto": [
+      "Micah Abbey",
+      "Shamon Brown Jr.",
+      "Nicolas Cantu",
+      "Brady Noon",
+      "Ayo Edebiri",
+      "Maya Rudolph",
+      "John Cena",
+      "Seth Rogen",
+      "Rose Byrne"
+    ],
+    "duracion": "1h 40m",
+    "trailer": "GTX1prQ6d-8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/614930",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/614930"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1114513",
     "tipo": "movie",
     "titulo": "No hables con extraños",
@@ -105,6 +448,45 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/709631"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "891699",
+    "tipo": "movie",
+    "titulo": "Noche de paz",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pea7Wjf7c7siaXrlzLD7XYXubbI.jpg",
+    "posterError": "",
+    "sinopsis": "Es Nochebuena y un padre es testigo de la muerte de su hijo cuando este queda atrapado en un fuego cruzado entre bandas. Roto de dolor y sin voz, debido a una herida profunda que afecta a sus cuerdas vocales, decidirá someterse a un estricto entrenamiento para vengar su muerte.",
+    "generos": [
+      "action",
+      "thriller",
+      "crime",
+      "drama"
+    ],
+    "director": "John Woo",
+    "reparto": [
+      "Joel Kinnaman",
+      "Kid Cudi",
+      "Harold Torres",
+      "Catalina Sandino Moreno",
+      "Valeria Santaella",
+      "Vinny O'Brien",
+      "Acoyani Chacon",
+      "Angeles Woo",
+      "Alejandro De Los Monteros"
+    ],
+    "duracion": "1h 44m",
+    "trailer": "yBnTqn0lBDA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/891699",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/891699"
       }
     ],
     "reproductor": "playlatin"
@@ -773,6 +1155,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "667216",
+    "tipo": "movie",
+    "titulo": "Piscina infinita",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kOFKpWdNu8Q14PyOUL87LcNpNZD.jpg",
+    "posterError": "",
+    "sinopsis": "Mientras se hospedan en un resort aislado en una isla, James y Em disfrutan de unas vacaciones perfectas en playas vírgenes, un personal excepcional y tomando el sol. Pero guiados por la seductora y misteriosa Gabi, se aventuran fuera de los terrenos del resort y se encuentran en una cultura llena de violencia, hedonismo y horror indescriptible.",
+    "generos": [
+      "horror",
+      "science fiction",
+      "thriller"
+    ],
+    "director": "Brandon Cronenberg",
+    "reparto": [
+      "Alexander Skarsgård",
+      "Mia Goth",
+      "Cleopatra Coleman",
+      "Jalil Lespert",
+      "Adam Boncz",
+      "Amanda Brugel",
+      "John Ralston",
+      "Jeff Ricketts",
+      "Caroline Boulton"
+    ],
+    "duracion": "1h 58m",
+    "trailer": "PVnIMvVEkrA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/667216",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/667216"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "936108",
     "tipo": "movie",
     "titulo": "Pitufos",
@@ -1180,6 +1600,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1020006",
+    "tipo": "movie",
+    "titulo": "Priscilla",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2i9EgnxyXcD0POswNcirYCSm2iP.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando la adolescente Priscilla Beaulieu conoce a Elvis Presley en una fiesta, él ya es una meteórica superestrella del rock and roll pero se convierte en alguien totalmente inesperado en momentos privados: un apasionante flechazo, un aliado en la soledad, un vulnerable mejor amigo. Película basada en las memorias 'Elvis and Me', escritas por Priscilla Beaulieu Presley, publicadas en 1985 y que relatan el largo noviazgo y turbulento matrimonio de Elvis y Priscilla, desde una base militar alemana hasta su finca de ensueño en Graceland.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Sofia Coppola",
+    "reparto": [
+      "Cailee Spaeny",
+      "Jacob Elordi",
+      "Ari Cohen",
+      "Dagmara Dominczyk",
+      "Tim Post",
+      "Lynne Griffin",
+      "Dan Beirne",
+      "Rodrigo Fernandez-Stoll",
+      "Dan Abramovici"
+    ],
+    "duracion": "1h 53m",
+    "trailer": "iIWY-cvb9JA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1020006",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1020006"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "496450",
     "tipo": "movie",
     "titulo": "Prodigiosa: Las aventuras de Ladybug: La película",
@@ -1395,6 +1851,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/656908"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "581395",
+    "tipo": "movie",
+    "titulo": "Ransomed",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/yTyi44d1dcX5CiQrIQPkeydqTfS.jpg",
+    "posterError": "",
+    "sinopsis": "In Beirut 1986, during the Lebanese civil war a Korean diplomat is taken hostage without a trace. Two years pass and long forgotten, a young diplomat Min-jun receives a phone call proving that the hostage is still alive. With the given mission, Min-jun is sent to Beirut to save the hostage with a bag of ransom money.",
+    "generos": [
+      "action",
+      "thriller",
+      "drama"
+    ],
+    "director": "Kim Seong-hun",
+    "reparto": [
+      "Ha Jung-woo",
+      "Ju Ji-hoon",
+      "Im Hyung-kook",
+      "Kim Eung-soo",
+      "Kim Jong-soo",
+      "Park Hyuk-kwon",
+      "Yoo Seung-mok",
+      "Jang So-yeon",
+      "Choi Jung-woo"
+    ],
+    "duracion": "2h 12m",
+    "trailer": "XRxSpCJaKcM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/581395",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/581395"
       }
     ],
     "reproductor": "playlatin"
@@ -1781,6 +2275,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1083862",
+    "tipo": "movie",
+    "titulo": "Resident Evil: Death Island",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/dbN7VhlJOqJWWIYVP6620cgVw3.jpg",
+    "posterError": "",
+    "sinopsis": "El agente Leon S. Kennedy tiene la misión de rescatar al Dr. Antonio Taylor de unos secuestradores, cuando una mujer misteriosa frustra su búsqueda. Mientras tanto, Chris Redfield está investigando un brote de zombis en San Francisco, donde no se puede identificar la causa de la infección. Lo único que tienen en común las víctimas es que todas visitaron la isla de Alcatraz recientemente. Siguiendo esa pista, Chris y su equipo se dirigen a la isla, donde les espera un nuevo horror.",
+    "generos": [
+      "action",
+      "animation",
+      "science fiction",
+      "horror"
+    ],
+    "director": "Eiichiro Hasumi",
+    "reparto": [
+      "Matthew Mercer",
+      "Nicole Tompkins",
+      "Kevin Dorman",
+      "Stephanie Panisello",
+      "Erin Cahill",
+      "Salli Saffioti",
+      "Daman Mills",
+      "Lucien Dodge"
+    ],
+    "duracion": "1h 27m",
+    "trailer": "L-vkuA8oqMY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1083862",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1083862"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "878608",
     "tipo": "movie",
     "titulo": "Resurrection",
@@ -2075,6 +2607,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1242419"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1040148",
+    "tipo": "movie",
+    "titulo": "Ruby, aventuras de una kraken adolescente",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kAU8CSAY5aCS91dSD5oky5TZcJU.jpg",
+    "posterError": "",
+    "sinopsis": "Una tímida adolescente descubre que forma parte de la legendaria realeza de los míticos Kraken, los señores del mar, y que su destino en las profundidades del océano es mucho mayor de lo que jamás había soñado.",
+    "generos": [
+      "animation",
+      "family",
+      "fantasy",
+      "comedy"
+    ],
+    "director": "Kirk DeMicco",
+    "reparto": [
+      "Lana Condor",
+      "Toni Collette",
+      "Annie Murphy",
+      "Sam Richardson",
+      "Liza Koshy",
+      "Will Forte",
+      "Colman Domingo",
+      "Jaboukie Young-White"
+    ],
+    "duracion": "1h 32m",
+    "trailer": "fORXd1iuypw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1040148",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1040148"
       }
     ],
     "reproductor": "playlatin"
@@ -2445,6 +3015,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "813477",
+    "tipo": "movie",
+    "titulo": "Shin Kamen Rider",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/9dTO2RygcDT0cQkawABw4QkDegN.jpg",
+    "posterError": "",
+    "sinopsis": "A man forced to bear power and stripped of humanity. A woman skeptical of happiness. Takeshi Hongo, an Augmentation made by SHOCKER, and Ruriko Midorikawa, a rebel of the organization, escape while fighting off assassins. What’s justice? What’s evil? Will this violence end? Despite his power, Hongo tries to remain human. Along with freedom, Ruriko has regained a heart. What paths will they choose?",
+    "generos": [
+      "action",
+      "drama",
+      "science fiction"
+    ],
+    "director": "Hideaki Anno",
+    "reparto": [
+      "Sosuke Ikematsu",
+      "Minami Hamabe",
+      "Tasuku Emoto",
+      "Mirai Moriyama",
+      "Nanase Nishino",
+      "Toru Tezuka",
+      "Nao Omori",
+      "Kanata Hongo"
+    ],
+    "duracion": "2h 1m",
+    "trailer": "Eu5RihzuPeQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/813477",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/813477"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1228100",
     "tipo": "movie",
     "titulo": "Silverback",
@@ -2579,6 +3186,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1223601"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "964592",
+    "tipo": "movie",
+    "titulo": "Sleep",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/9LORlryG3kSGoLyqRXycxx0Ggpm.jpg",
+    "posterError": "",
+    "sinopsis": "LUna mujer embarazada comienza a preocuparse por los hábitos de sueño de su esposo. Lo que comienza poco a poco como un sueño ligero en el que habla pronto se intensifica y se convierte en un comportamiento inesperadamente grotesco. Ambos consultan a una clínica del sueño sin éxito y, a medida que aumenta su comportamiento de pesadilla, buscan desesperadamente la ayuda de un chamán.",
+    "generos": [
+      "horror",
+      "mystery",
+      "thriller"
+    ],
+    "director": "Jason Yu",
+    "reparto": [
+      "Jung Yu-mi",
+      "Lee Sun-kyun",
+      "Kim Guk-hee",
+      "Lee Kyung-jin",
+      "Yoon Kyung-ho",
+      "Kim Keum-soon",
+      "Choi Ah-rin",
+      "Kim Jun",
+      "Lee Dong-chan"
+    ],
+    "duracion": "1h 35m",
+    "trailer": "SiyrEBNhvek",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/964592",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/964592"
       }
     ],
     "reproductor": "playlatin"
@@ -2848,6 +3493,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1062807",
+    "tipo": "movie",
+    "titulo": "Spy x Family Código: Blanco",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/uFVAAqVvzY10cVLsOzUb0eJJfVO.jpg",
+    "posterError": "",
+    "sinopsis": "Él es un espía. Ella es una asesina. Juntos, Loid y Yor se guardan su doble vida para sí mismos mientras pretenden ser la familia perfecta. Sin embargo, su hija adoptiva Anya, una telépata, conoce apasionantes secretos de ambos sin que ellos lo sepan. Con el pretexto de llevar a su familia a una escapada de fin de semana invernal, el intento de Loid de avanzar en su misión actual, la Operación Strix, resulta difícil cuando Anya se involucra por error y desencadena eventos que amenazan la paz mundial.",
+    "generos": [
+      "animation",
+      "comedy",
+      "adventure",
+      "action"
+    ],
+    "director": "Takashi Katagiri",
+    "reparto": [
+      "Takuya Eguchi",
+      "Atsumi Tanezaki",
+      "Saori Hayami",
+      "Kenichirou Matsuda",
+      "Tomoya Nakamura",
+      "Kento Kaku",
+      "Banjo Ginga",
+      "Shunsuke Takeuchi"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "G_YPSW2uA7k",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1062807",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1062807"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1241983",
     "tipo": "movie",
     "titulo": "Sueños de trenes",
@@ -2879,6 +3562,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1241983"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1196656",
+    "tipo": "movie",
+    "titulo": "Sugar Baby",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/96MiE78ur3CQyDVNHTHT4RqBboI.jpg",
+    "posterError": "",
+    "sinopsis": "Two high school friends turned sugar babies, who sacrifice everything for each other. Until love gets in the way",
+    "generos": [
+      "romance"
+    ],
+    "director": "Christian Paolo Lat",
+    "reparto": [
+      "Azi Acosta",
+      "Robb Guinto",
+      "Jeffrey Hidalgo",
+      "Josef Elizalde",
+      "Ralmon Mendoza",
+      "Kian Co",
+      "Archie Adamos",
+      "Shiena Yu",
+      "Zsara Tiblani"
+    ],
+    "duracion": "1h 54m",
+    "trailer": "yekpavk5olI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1196656",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1196656"
       }
     ],
     "reproductor": "playlatin"
@@ -4206,6 +4925,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1456349"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "636173",
+    "tipo": "movie",
+    "titulo": "Un sueño",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/dWWKzI1AQ2WZgZLXCrLnSxMC2P2.jpg",
+    "posterError": "",
+    "sinopsis": "Un grupo de hombres sin techo se esfuerza al máximo por competir en un torneo internacional de fútbol... a pesar de tener un entrenador muy borde. ¿Darán la campanada?",
+    "generos": [
+      "comedy",
+      "drama"
+    ],
+    "director": "Lee Byeong-heon",
+    "reparto": [
+      "Park Seo-joon",
+      "IU",
+      "Kim Jong-soo",
+      "Ko Chang-seok",
+      "Jung Seung-kil",
+      "Lee Hyun-woo",
+      "Yang Hyun-min",
+      "Hong Wan-pyo",
+      "Heo Joon-seok"
+    ],
+    "duracion": "2h 7m",
+    "trailer": "bIjRJjpeg-c",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/636173",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/636173"
       }
     ],
     "reproductor": "playlatin"
