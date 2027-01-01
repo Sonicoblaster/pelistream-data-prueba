@@ -300,6 +300,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1126336",
+    "tipo": "movie",
+    "titulo": "Aniversario",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/puHyA47Zer2maa1dAvcD9Be3i6p.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando Josh, el hijo de Ellen y Paul, presenta a su nueva novia en la fiesta de su vigesimoquinto aniversario, nadie sospecha que es el principio del fin para esta familia feliz. La nueva novia es Liz, una antigua alumna de Ellen que dejó la universidad unos años antes, después de que Ellen la confrontara en clase por su ideología radical.",
+    "generos": [
+      "thriller",
+      "drama"
+    ],
+    "director": "Jan Komasa",
+    "reparto": [
+      "Diane Lane",
+      "Kyle Chandler",
+      "Phoebe Dynevor",
+      "Dylan O'Brien",
+      "Zoey Deutch",
+      "Mckenna Grace",
+      "Madeline Brewer",
+      "Daryl McCormack",
+      "Selda Kaya"
+    ],
+    "duracion": "1h 52m",
+    "trailer": "Uk6LhwvTYrE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1126336",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1126336"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "83533",
     "tipo": "movie",
     "titulo": "Avatar: Fuego y ceniza",
@@ -445,6 +482,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1301248"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1197137",
+    "tipo": "movie",
+    "titulo": "Black Phone 2",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/i5OfOjbZMxNfiFGkdETdbJUOLAq.jpg",
+    "posterError": "",
+    "sinopsis": "Ambientada en 1982, cuatro años después de que Finney Blake lograra matar al secuestrador y asesino en serie conocido como \"The Grabber\". Finney, ahora marcado por el trauma, junto a su hermana menor Gwen, que tiene habilidades psíquicas, comienzan a tener visiones relacionadas con asesinatos ocurridos en un campamento cristiano en las Montañas Rocosas. Decididos a descubrir la verdad, viajan junto con Ernesto, un amigo, al campamento donde trabajó su madre, que también tenía dones psíquicos y fue víctima del asesino.",
+    "generos": [
+      "horror",
+      "thriller"
+    ],
+    "director": "Scott Derrickson",
+    "reparto": [
+      "Mason Thames",
+      "Madeleine McGraw",
+      "Ethan Hawke",
+      "Demián Bichir",
+      "Miguel Mora",
+      "Jeremy Davies",
+      "Arianna Rivas",
+      "Maev Beaty",
+      "Graham Abbey"
+    ],
+    "duracion": "1h 54m",
+    "trailer": "a5X5S9kDLUc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1197137",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1197137"
       }
     ],
     "reproductor": "playlatin"
@@ -710,6 +784,80 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1233575",
+    "tipo": "movie",
+    "titulo": "Confidencial (Black Bag)",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/1MTMK7xcZECsUir3EptGGI1fE2n.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando su amada esposa Kathryn es sospechosa de traicionar a la nación, el legendario agente de inteligencia George Woodhouse se enfrenta a la prueba definitiva: la lealtad a su matrimonio o a su país.",
+    "generos": [
+      "mystery",
+      "thriller"
+    ],
+    "director": "Steven Soderbergh",
+    "reparto": [
+      "Cate Blanchett",
+      "Michael Fassbender",
+      "Tom Burke",
+      "Marisa Abela",
+      "Regé-Jean Page",
+      "Naomie Harris",
+      "Gustaf Skarsgård",
+      "Kae Alexander"
+    ],
+    "duracion": "1h 34m",
+    "trailer": "AVFM-uAbPtA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1233575",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1233575"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1242265",
+    "tipo": "movie",
+    "titulo": "Cuenta atrás",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/uYxoJ6ilSjdG4CEBoMohHFyC0FX.jpg",
+    "posterError": "",
+    "sinopsis": "Unos obreros de la construcción encuentran una bomba de la Segunda Guerra Mundial sin explotar en pleno centro de Londres, lo que les obliga a evacuar la ciudad para salvar a la multitud de transeúntes inocentes que se encuentran en las inmediaciones. Unos ladrones oportunistas aprovecharán el caos para llevar a cabo un elaborado atraco.",
+    "generos": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "director": "David Mackenzie",
+    "reparto": [
+      "Aaron Taylor-Johnson",
+      "Theo James",
+      "Gugu Mbatha-Raw",
+      "Elham Ehsas",
+      "Sam Worthington",
+      "Shaun Mason",
+      "Nabil Elouahabi",
+      "Honor Swinton Byrne",
+      "Saffron Hocking"
+    ],
+    "duracion": "1h 37m",
+    "trailer": "fWlxhCNulhM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1242265",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1242265"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1294203",
     "tipo": "movie",
     "titulo": "Culpa mía: Londres",
@@ -742,6 +890,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1294203"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1156594",
+    "tipo": "movie",
+    "titulo": "Culpa nuestra",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6kmi6vmp6iOn4KzI7WfnVtAeJhU.jpg",
+    "posterError": "",
+    "sinopsis": "La boda de Jenna y Lion propicia el tan deseado reencuentro entre Noah y Nick tiempo después de su ruptura. La incapacidad de Nick para perdonar a Noah se alza como una barrera insalvable. Él, heredero de las empresas de su abuelo y ella, empezando su vida laboral, se resisten a alimentar una llama que aún sigue viva. Pero una vez que sus caminos se han vuelto a cruzar, ¿será el amor más fuerte que el rencor? Secuela de \"Culpa tuya\".",
+    "generos": [
+      "romance",
+      "drama"
+    ],
+    "director": "Domingo González",
+    "reparto": [
+      "Nicole Wallace",
+      "Gabriel Guevara",
+      "Gabriela Andrada",
+      "Marta Hazas",
+      "Goya Toledo",
+      "Iván Sánchez",
+      "Felipe Londoño",
+      "Fran Berenguer",
+      "Alex Béjar"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "g4rcFcbYGv8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1156594",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1156594"
       }
     ],
     "reproductor": "playlatin"
@@ -858,6 +1043,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1033148",
+    "tipo": "movie",
+    "titulo": "Die My Love",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/SPe4WWcpMgn6ughXDgQPz68v4F.jpg",
+    "posterError": "",
+    "sinopsis": "Intenso drama psicológico y comedia negra que sigue a Grace (Jennifer Lawrence), una joven madre y escritora que comienza a sufrir una profunda depresión posparto tras mudarse con su esposo Jackson (Robert Pattinson) a la zona rural de Montana, buscando una vida más tranquila. A medida que la salud mental de Grace se deteriora, su matrimonio se ve afectado, transitando territorios de psicosis, tensión y desesperación. La película explora con crudeza y complejidad temas de maternidad, salud mental y el impacto de la depresión en la pareja. Dirigida por Lynne Ramsay, el filme está basado en la novela de Ariana Harwicz y fue aclamado en el Festival de Cannes 2025, destacando las actuaciones poderosas de Lawrence y Pattinson, junto a un elenco que incluye a LaKeith Stanfield, Nick Nolte y Sissy Spacek. Con una narrativa inquietante y una atmósfera absorbente, \"Die My Love\" invita a una reflexión profunda sobre las luchas internas y el amor en medio del caos emocional.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Lynne Ramsay",
+    "reparto": [
+      "Jennifer Lawrence",
+      "Robert Pattinson",
+      "Sissy Spacek",
+      "LaKeith Stanfield",
+      "Nick Nolte",
+      "Gabrielle Rose",
+      "Clare Coulter",
+      "Sarah Lind",
+      "Luke Camilleri"
+    ],
+    "duracion": "1h 59m",
+    "trailer": "2jzXHW6Qe70",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1033148",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1033148"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1248832",
     "tipo": "movie",
     "titulo": "Digger",
@@ -890,6 +1111,45 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1248832"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1257406",
+    "tipo": "movie",
+    "titulo": "Dos fiscales",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/axsydvlnKnIGnpBENqRrnq5lzZB.jpg",
+    "posterError": "",
+    "sinopsis": "Unión Soviética, 1937. Miles de cartas de detenidos acusados ​​falsamente por el régimen son quemadas en una celda. Contra todo pronóstico, una de ellas llega a su destino: el escritorio del recién nombrado fiscal local, Alexander Kornev. Kornev hace todo lo posible por encontrar al prisionero, víctima de agentes corruptos de la policía secreta, la NKVD. Bolchevique íntegro y dedicado, el joven fiscal sospecha de algo ilícito. Su búsqueda de justicia lo llevará hasta la Fiscalía General de Moscú. En la época de las grandes purgas estalinistas, esta es la zambullida de un hombre en los pasillos de un régimen totalitario que no lleva dicho nombre.",
+    "generos": [
+      "drama",
+      "mystery",
+      "thriller",
+      "history"
+    ],
+    "director": "Sergei Loznitsa",
+    "reparto": [
+      "Aleksandr Kuznetsov",
+      "Aleksandr Filippenko",
+      "Anatoliy Belyy",
+      "Andris Keišs",
+      "Vytautas Kaniušonis",
+      "Valentin Novopolskij",
+      "Ivgeny Terletsky",
+      "Orests Paško",
+      "Valerijus Jevsejevas"
+    ],
+    "duracion": "1h 58m",
+    "trailer": "slLpoM7_GnM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1257406",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1257406"
       }
     ],
     "reproductor": "playlatin"
@@ -1191,6 +1451,81 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "957119",
+    "tipo": "movie",
+    "titulo": "El quarterback y yo",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6DJdWUrXWaekvLvKLdfZxGyBOZj.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando Dallas, una joven y ambiciosa bailarina que sueña con escapar de su pueblo, conoce al quarterback y estrella del equipo, las chispas saltan y la tensión aumenta. Decidida a conseguir una codiciada beca para estudiar danza en una prestigiosa escuela de baile, ella se centra en su futuro, mientras que él se enfrenta a sus propias incertidumbres tras la universidad. A pesar de su innegable química, sus ambiciones enfrentadas y la inminente separación les obligan a enfrentarse a la pregunta más difícil de todas: ¿puede sobrevivir el amor cuando el futuro parece decidido a separarlos?",
+    "generos": [
+      "comedy",
+      "romance"
+    ],
+    "director": "Justin Wu",
+    "reparto": [
+      "Siena Agudong",
+      "Noah Beck",
+      "Drew Ray Tanner",
+      "James Van Der Beek",
+      "Deborah Cox",
+      "Asia Lizardo",
+      "Jake Foy",
+      "Jason Fernandes",
+      "Kendall Cross"
+    ],
+    "duracion": "1h 39m",
+    "trailer": "KyH9u2GMIA4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/957119",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/957119"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1106289",
+    "tipo": "movie",
+    "titulo": "El último encargo",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lbpyI9nwzSVDjS7OnE0uC41UciP.jpg",
+    "posterError": "",
+    "sinopsis": "Una rutinaria recogida de dinero da un giro salvaje cuando dos incompatibles conductores de camión, Russell y Travis, son asaltados por despiadados criminales a las órdenes de la hábil mente maestra Zoe, cuyos planes van mucho más allá del cargamento de dinero en efectivo. Mientras el caos se desata a su alrededor, este improbable dúo tiene que enfrentarse en situaciones de alto riesgo, con personalidades que chocan continuamente y un muy mal día que no deja de empeorar.",
+    "generos": [
+      "action",
+      "comedy",
+      "crime"
+    ],
+    "director": "Tim Story",
+    "reparto": [
+      "Eddie Murphy",
+      "Pete Davidson",
+      "Keke Palmer",
+      "Eva Longoria",
+      "Jack Kesy",
+      "Ismael Cruz Cordova",
+      "Andrew Dice Clay",
+      "Marshawn Lynch",
+      "Joe Anoa'i"
+    ],
+    "duracion": "1h 34m",
+    "trailer": "iPucq9-L48w",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1106289",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1106289"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1022787",
     "tipo": "movie",
     "titulo": "Elio",
@@ -1339,6 +1674,45 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "668489",
+    "tipo": "movie",
+    "titulo": "Estragos",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tbsDLmo2Ej8YFM0HKcOGfNMTlyJ.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando un robo de drogas tiene consecuencias fatales, un policía lucha contra el submundo criminal de una ciudad corrupta para salvar al hijo de un político.",
+    "generos": [
+      "action",
+      "crime",
+      "thriller",
+      "drama"
+    ],
+    "director": "Gareth Evans",
+    "reparto": [
+      "Tom Hardy",
+      "Jessie Mei Li",
+      "Timothy Olyphant",
+      "Forest Whitaker",
+      "Justin Cornwell",
+      "Quelin Sepulveda",
+      "Luis Guzmán",
+      "Sunny Pang",
+      "Yeo Yann Yann"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "nAg2ntZAof4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/668489",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/668489"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1259102",
     "tipo": "movie",
     "titulo": "Eternity",
@@ -1372,6 +1746,34 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1259102"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1214522",
+    "tipo": "movie",
+    "titulo": "Every Little Thing",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/oTYWhcx5CNngnX1OKUp3RxwTTzQ.jpg",
+    "posterError": "",
+    "sinopsis": "Amid the glamour of Hollywood, Los Angeles, a woman finds herself on a transformative journey as she nurtures wounded hummingbirds, unraveling a visually captivating and magical tale of love, fragility, healing, and the delicate beauty in tiny acts of greatness.",
+    "generos": [
+      "documentary"
+    ],
+    "director": "Sally Aitken",
+    "reparto": [
+      "Terry Masear"
+    ],
+    "duracion": "1h 33m",
+    "trailer": "zYgVXMc15kw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1214522",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1214522"
       }
     ],
     "reproductor": "playlatin"
@@ -1858,6 +2260,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "604685",
+    "tipo": "movie",
+    "titulo": "Juego de ladrones 2: Pantera",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/cD5WrzWVjA5Q5rHNLoZ1DsZIOLR.jpg",
+    "posterError": "",
+    "sinopsis": "Big Nick está buscando en Europa a Donnie, quien está envuelto en el peligroso mundo de los ladrones de diamantes y la infame mafia Panther, mientras planean un atraco masivo al mayor intercambio de diamantes del mundo.",
+    "generos": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "director": "Christian Gudegast",
+    "reparto": [
+      "Gerard Butler",
+      "O'Shea Jackson Jr.",
+      "Evin Ahmad",
+      "Salvatore Esposito",
+      "Meadow Williams",
+      "Swen Temmel",
+      "Michael Bisping",
+      "Orli Shuka"
+    ],
+    "duracion": "2h 24m",
+    "trailer": "4wdanwm4cvA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/604685",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/604685"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "941109",
     "tipo": "movie",
     "titulo": "Juego sucio",
@@ -1967,6 +2406,81 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1234821"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1011477",
+    "tipo": "movie",
+    "titulo": "Karate Kid: Legends",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jP1OIX4KI7eFjxNpHyJff9VcBcP.jpg",
+    "posterError": "",
+    "sinopsis": "Tras una tragedia familiar, el prodigio del kung fu Li Fong se ve obligado a abandonar su hogar en Pekín y trasladarse a Nueva York con su madre. Li lucha por dejar atrás su pasado mientras intenta encajar con sus nuevos compañeros de clase y, aunque no quiere pelear, los problemas parecen encontrarle en todas partes. Cuando un nuevo amigo necesita su ayuda, Li se presenta a una competición de kárate, pero sus habilidades no son suficientes. El profesor de kung fu de Li, el Sr. Han, pide ayuda al Karate Kid original, Daniel LaRusso, y Li aprende una nueva forma de luchar, fusionando sus dos estilos en uno solo para el enfrentamiento definitivo de artes marciales. Nueva película de la saga \"Karate Kid\", conectada al universo de \"Cobra Kai\".",
+    "generos": [
+      "action",
+      "adventure",
+      "drama"
+    ],
+    "director": "Jonathan Entwistle",
+    "reparto": [
+      "Ben Wang",
+      "Jackie Chan",
+      "Joshua Jackson",
+      "Sadie Stanley",
+      "Ming-Na Wen",
+      "Wyatt Oleff",
+      "Aramis Knight",
+      "Ralph Macchio",
+      "Olivia Yang Avis"
+    ],
+    "duracion": "1h 34m",
+    "trailer": "rL0Ec_v4zVw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1011477",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1011477"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1288072",
+    "tipo": "movie",
+    "titulo": "Keeper",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2sr2n0mZ8cG4VeXG4EHoPBz9QuF.jpg",
+    "posterError": "",
+    "sinopsis": "Una pareja, para celebrar su aniversario, hace una escapada romántica de fin de semana a una cabaña aislada. Cuando Malcolm (Sutherland) regresa repentinamente a la ciudad, Liz (Maslany) se encuentra aislada y en presencia de un mal indescriptible que desvela los horripilantes secretos de la cabaña.",
+    "generos": [
+      "horror",
+      "mystery"
+    ],
+    "director": "Osgood Perkins",
+    "reparto": [
+      "Tatiana Maslany",
+      "Rossif Sutherland",
+      "Birkett Turton",
+      "Eden Weiss",
+      "Cassandra Ebner",
+      "Tess Degenstein",
+      "Erin Boyes",
+      "Gina Vultaggio",
+      "Claire Friesen"
+    ],
+    "duracion": "1h 39m",
+    "trailer": "Td4J0xJxmHQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1288072",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1288072"
       }
     ],
     "reproductor": "playlatin"
@@ -2151,6 +2665,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1422041"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1098006",
+    "tipo": "movie",
+    "titulo": "La fuente de la eterna juventud",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/9bhDUyOCrcwPLKbPyHM4uKOa65T.jpg",
+    "posterError": "",
+    "sinopsis": "Un genio cazatesoros reúne a un equipo para una misión que cambiará vidas. Pero para esquivar y superar los obstáculos que se encontrará, necesitará a alguien más listo que él: su distanciada hermana.",
+    "generos": [
+      "adventure",
+      "action"
+    ],
+    "director": "Guy Ritchie",
+    "reparto": [
+      "John Krasinski",
+      "Natalie Portman",
+      "Eiza González",
+      "Domhnall Gleeson",
+      "Arian Moayed",
+      "Laz Alonso",
+      "Carmen Ejogo",
+      "Stanley Tucci",
+      "Benjamin Chivers"
+    ],
+    "duracion": "2h 6m",
+    "trailer": "6NW6Qz915oA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1098006",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1098006"
       }
     ],
     "reproductor": "playlatin"
@@ -2644,6 +3195,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1071585",
+    "tipo": "movie",
+    "titulo": "M3GAN 2.0",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/zgsdwQ6XciR0IzgeRXyKzVhzVzP.jpg",
+    "posterError": "",
+    "sinopsis": "Con el futuro de la existencia humana en juego, Gemma se da cuenta de que la única opción es resucitar a M3GAN y darle unas cuantas mejoras, haciéndola más rápida, más fuerte y más letal.",
+    "generos": [
+      "action",
+      "science fiction",
+      "thriller"
+    ],
+    "director": "Gerard Johnstone",
+    "reparto": [
+      "Allison Williams",
+      "Amie Donald",
+      "Violet McGraw",
+      "Jenna Davis",
+      "Brian Jordan Alvarez",
+      "Jen Van Epps",
+      "Aristotle Athari",
+      "Ivanna Sakhno",
+      "Timm Sharp"
+    ],
+    "duracion": "",
+    "trailer": "QVqB6YtMZ6o",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1071585",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1071585"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1317288",
     "tipo": "movie",
     "titulo": "Marty Supreme",
@@ -2675,6 +3264,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1317288"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1136867",
+    "tipo": "movie",
+    "titulo": "Materialistas",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/u15ytqp6QmHymVVw1xxdodZ5N02.jpg",
+    "posterError": "",
+    "sinopsis": "Lucy es una joven casamentera de Nueva York que se encarga de unir solteros para encontrar la pareja perfecta. Sin embargo, su mundo se desestabiliza al encontrarse atrapada en un triángulo amoroso con Harry, un apuesto financiero multimillonario, y su exnovio John, un actor de poco éxito.",
+    "generos": [
+      "romance",
+      "drama"
+    ],
+    "director": "Celine Song",
+    "reparto": [
+      "Dakota Johnson",
+      "Chris Evans",
+      "Pedro Pascal",
+      "Zoë Winters",
+      "Marin Ireland",
+      "Dasha Nekrasova",
+      "Emmy Wheeler",
+      "Louisa Jacobson",
+      "Eddie Cahill"
+    ],
+    "duracion": "1h 56m",
+    "trailer": "NilkoW-qN3g",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1136867",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1136867"
       }
     ],
     "reproductor": "playlatin"
@@ -3094,6 +3720,46 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "774370",
+    "tipo": "movie",
+    "titulo": "Policán",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fYrX4Xn8hIaIBx5p1HRFJ3uG7uH.jpg",
+    "posterError": "",
+    "sinopsis": "Un perro y un agente de policía resultan heridos juntos en el trabajo. Una operación quirúrgica que les salva la vida cambia el curso de la historia cuando nace Policán. Mitad perro, mitad hombre, Policán ha jurado proteger y servir -siempre que no le distraigan las ardillas- mientras persigue tenazmente a su archienemigo: el supervillano felino Petey el Gato. Pero la rivalidad entre Policán y Petey se ve alterada por la llegada de un adorable gatito clon de Petey, Lil Petey, que cambia las reglas del juego para ambos.",
+    "generos": [
+      "family",
+      "comedy",
+      "adventure",
+      "animation",
+      "action"
+    ],
+    "director": "Peter Hastings",
+    "reparto": [
+      "Peter Hastings",
+      "Pete Davidson",
+      "Lil Rel Howery",
+      "Isla Fisher",
+      "Lucas Hopkins Calderon",
+      "Ricky Gervais",
+      "Poppy Liu",
+      "Stephen Root",
+      "Billy Boyd"
+    ],
+    "duracion": "1h 29m",
+    "trailer": "86o3-BJ8YqU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/774370",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/774370"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1242898",
     "tipo": "movie",
     "titulo": "Predator: Badlands",
@@ -3356,6 +4022,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1208348",
+    "tipo": "movie",
+    "titulo": "Rental Family (Familia de alquiler)",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tqNMl8WfOFSfxFgznVOH5Ekm84P.jpg",
+    "posterError": "",
+    "sinopsis": "Ambientada en el Tokio actual, sigue a un actor estadounidense que lucha por encontrar un propósito en la vida hasta que consigue un trabajo inusual: trabajar para una agencia japonesa de \"familias de alquiler\", interpretando papeles de suplente para desconocidos. A medida que se sumerge en el mundo de sus clientes, comienza a establecer vínculos genuinos que difuminan las líneas entre la actuación y la realidad. Al enfrentarse a las complejidades morales de su trabajo, redescubre el propósito, la pertenencia y la tranquila belleza de las relaciones humanas.",
+    "generos": [
+      "comedy",
+      "drama"
+    ],
+    "director": "Hikari",
+    "reparto": [
+      "Brendan Fraser",
+      "Takehiro Hira",
+      "Mari Yamamoto",
+      "Shannon Mahina Gorman",
+      "Akira Emoto",
+      "Paolo Andrea Di Pietro",
+      "Shinji Ozeki",
+      "Takao Kin",
+      "Risa Kameda"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "G0j6idKhxHc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1208348",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1208348"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1423191",
     "tipo": "movie",
     "titulo": "Resident Evil",
@@ -3464,6 +4167,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1242419"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1406657",
+    "tipo": "movie",
+    "titulo": "Scarlet",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/q02d53qC6VGL3Di53bAuIR13rYf.jpg",
+    "posterError": "",
+    "sinopsis": "Una princesa medieval experta en el manejo de la espada se embarca en una peligrosa misión para vengar la muerte de su padre. Tras fracasar en su misión y encontrarse gravemente herida en un 'Otromundo', conoce a un joven idealista de nuestro presente que no solo la ayuda a curarse, sino que le muestra la posibilidad de un futuro libre de amargura y rabia. Cuando se enfrenta de nuevo al asesino de su padre, Scarlet se enfrenta a su batalla más difícil: ¿podrá romper el ciclo del odio y encontrar un sentido a la vida más allá de la venganza?",
+    "generos": [
+      "animation",
+      "action",
+      "drama",
+      "science fiction"
+    ],
+    "director": "Mamoru Hosoda",
+    "reparto": [
+      "Mana Ashida",
+      "Masaki Okada",
+      "Yutaka Matsushige",
+      "Kotaro Yoshida",
+      "Koji Yakusho",
+      "Masachika Ichimura",
+      "Yuki Saito",
+      "Shōta Sometani"
+    ],
+    "duracion": "1h 52m",
+    "trailer": "C9BqAl26HqY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1406657",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1406657"
       }
     ],
     "reproductor": "playlatin"
