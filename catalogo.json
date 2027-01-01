@@ -65,6 +65,39 @@
     "players": []
   },
   {
+    "id": "980431",
+    "tipo": "movie",
+    "titulo": "Avatar Aang: El último maestro del aire",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ewGENT9DOkCk6ZqQxh2AZV1nviL.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando el Avatar Aang, el último maestro del aire del mundo, descubre un poder ancestral que podría salvar a su cultura de la extinción, él y sus amigos se lanzan a la búsqueda de ese poder antes de que caiga en malas manos.",
+    "generos": [
+      "animation",
+      "adventure",
+      "fantasy",
+      "action"
+    ],
+    "director": "Lauren Montgomery",
+    "reparto": [
+      "Eric Nam",
+      "Dave Bautista",
+      "Jessica Matten",
+      "Román Zaragoza",
+      "Steven Yeun",
+      "Dionne Quan",
+      "Dee Bradley Baker",
+      "Freida Pinto",
+      "Ke Huy Quan"
+    ],
+    "duracion": "1h 39m",
+    "trailer": "7b20GRFZBFE",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
     "id": "1083381",
     "tipo": "movie",
     "titulo": "Backrooms",
@@ -92,6 +125,38 @@
     ],
     "duracion": "1h 51m",
     "trailer": "y_WLmKKMhpQ",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1560520",
+    "tipo": "movie",
+    "titulo": "Batman: El ocaso del Caballero Oscuro - Primera parte",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fXvnylD29aoKx4ai3wBlHRXMSVp.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando el misterioso gigante conocido únicamente como Bane libera a toda la galería de villanos de Batman del Manicomio de Arkham, el Cruzado Encapuchado se ve llevado al límite de su resistencia física y mental.",
+    "generos": [
+      "animation",
+      "action",
+      "adventure",
+      "drama"
+    ],
+    "director": "Jeff Wamester",
+    "reparto": [
+      "Anson Mount",
+      "Michael Mando",
+      "Pablo Schreiber",
+      "Jeff Bennett",
+      "Luis Bermudez",
+      "Bruce Boxleitner",
+      "Jessica Camacho",
+      "Anthony Crivello"
+    ],
+    "duracion": "1h 19m",
+    "trailer": "9NApbwwm4aU",
     "temporadas": [],
     "url": "",
     "players": []
@@ -188,6 +253,39 @@
     "players": []
   },
   {
+    "id": "1204680",
+    "tipo": "movie",
+    "titulo": "Coyote vs. Acme",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/vWFz9spZFBkJvForuYrKK2ntOLB.jpg",
+    "posterError": "",
+    "sinopsis": "Después de que todos los productos fabricados por ACME Corporation le salgan mal a Wile E. Coyote, en su persecución del Correcaminos, contrata a un abogado humano igualmente desafortunado para demandar a la empresa. Cuando el abogado de Wile E. descubre que el intimidante jefe de su antiguo bufete es el director general de ACME, se une a Wile E. para ganar el juicio contra él.",
+    "generos": [
+      "comedy",
+      "adventure",
+      "family",
+      "animation"
+    ],
+    "director": "David Green",
+    "reparto": [
+      "Will Forte",
+      "Lana Condor",
+      "John Cena",
+      "Tone Bell",
+      "Martha Kelly",
+      "Luis Guzmán",
+      "P.J. Byrne",
+      "John Early",
+      "Nancy Linehan Charles"
+    ],
+    "duracion": "1h 43m",
+    "trailer": "WQRoa6l4bwI",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
     "id": "1248832",
     "tipo": "movie",
     "titulo": "Digger",
@@ -219,6 +317,36 @@
     "players": []
   },
   {
+    "id": "1559982",
+    "tipo": "movie",
+    "titulo": "Dulce Destino",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
+    "posterError": "",
+    "sinopsis": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Tasha Smith",
+    "reparto": [
+      "Taraji P. Henson",
+      "Joey Bada$$",
+      "Aunjanue Ellis-Taylor",
+      "Russell Hornsby",
+      "Tasha Smith",
+      "DeVon Franklin",
+      "Alexis Louder",
+      "Semaj Prather",
+      "Arischa Conner"
+    ],
+    "duracion": "1h 37m",
+    "trailer": "tLdpJLVaVRQ",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
     "id": "1170608",
     "tipo": "movie",
     "titulo": "Dune: Parte tres",
@@ -245,6 +373,37 @@
     ],
     "duracion": "2h 30m",
     "trailer": "qdfXYN5kMBY",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1391239",
+    "tipo": "movie",
+    "titulo": "El debut",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/heJUue5EBWExxsLs2q37RNent8f.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando Mona Friedman consigue un papel menor en un pequeño teatro comunitario, se transforma de una ama de casa tímida y discreta en una actriz entregada al método, dispuesta a todo para proteger la integridad artística de su papel secundario, incluso si eso implica librar una guerra contra el director autoritario de la obra.",
+    "generos": [
+      "music",
+      "comedy",
+      "drama"
+    ],
+    "director": "Jesse Eisenberg",
+    "reparto": [
+      "Julianne Moore",
+      "Paul Giamatti",
+      "Halle Bailey",
+      "Colton Ryan",
+      "Eldar Isgandarov",
+      "K. Todd Freeman",
+      "Susan Blommaert",
+      "Jesse Eisenberg"
+    ],
+    "duracion": "1h 45m",
+    "trailer": "9lRALqGElDk",
     "temporadas": [],
     "url": "",
     "players": []
@@ -311,6 +470,101 @@
     "players": []
   },
   {
+    "id": "1117898",
+    "tipo": "movie",
+    "titulo": "El gato con sombrero",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
+    "posterError": "",
+    "sinopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
+    "generos": [
+      "animation",
+      "fantasy",
+      "adventure",
+      "family",
+      "comedy"
+    ],
+    "director": "Erica Rivinoja",
+    "reparto": [
+      "Bill Hader",
+      "Xochitl Gomez",
+      "Tiago Martinez",
+      "Matt Berry",
+      "Quinta Brunson",
+      "Bowen Yang",
+      "Giancarlo Esposito",
+      "America Ferrera"
+    ],
+    "duracion": "1h 48m",
+    "trailer": "bRMu8S6FQ9c",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1288445",
+    "tipo": "movie",
+    "titulo": "El motín",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5zmLk7K4wHWG68OlniFzrNrZjJE.jpg",
+    "posterError": "",
+    "sinopsis": "Después de que su jefe, un industrial multimillonario, sea asesinado delante de él, Cole Reed se ve obligado a cargar con la culpa del crimen, lo que le obliga a huir mientras trabaja para descubrir una conspiración internacional.",
+    "generos": [
+      "action",
+      "thriller"
+    ],
+    "director": "Jean-François Richet",
+    "reparto": [
+      "Jason Statham",
+      "Annabelle Wallis",
+      "Roland Møller",
+      "Ramon Tikaram",
+      "Arnas Fedaravičius",
+      "Jason Wong",
+      "Adrian Lester",
+      "Chaneil Kular"
+    ],
+    "duracion": "1h 35m",
+    "trailer": "H7NbMxeWMvs",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1137888",
+    "tipo": "movie",
+    "titulo": "En busca del saco mágico",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
+    "generos": [
+      "family",
+      "comedy",
+      "action",
+      "fantasy"
+    ],
+    "director": "Adam Shankman",
+    "reparto": [
+      "Alan Ritchson",
+      "Arnold Schwarzenegger",
+      "Awkwafina",
+      "Michael Cyril Creighton",
+      "Liza Koshy",
+      "Kyle Mooney",
+      "Berkeley James",
+      "Jesmille Darbouze"
+    ],
+    "duracion": "1h 54m",
+    "trailer": "PEVkJHLq4rQ",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
     "id": "1263337",
     "tipo": "movie",
     "titulo": "En el corazón de la bestia",
@@ -364,6 +618,101 @@
     ],
     "duracion": "2h 6m",
     "trailer": "drVqSxPSa6w",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1437696",
+    "tipo": "movie",
+    "titulo": "Fatherland",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/3VUHs17dJF9gV3YL8W69odXlL6r.jpg",
+    "posterError": "",
+    "sinopsis": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
+    "generos": [
+      "drama",
+      "history"
+    ],
+    "director": "Paweł Pawlikowski",
+    "reparto": [
+      "Sandra Hüller",
+      "Hanns Zischler",
+      "August Diehl",
+      "Anna Madeley",
+      "Devid Striesow",
+      "David Menkin",
+      "Joachim Meyerhoff",
+      "Enno Trebs",
+      "Theo Trebs"
+    ],
+    "duracion": "1h 22m",
+    "trailer": "4pGI64qP0Bw",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1381071",
+    "tipo": "movie",
+    "titulo": "Godzilla Minus Zero",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/taoPyKQTXh0FSwO5rin8Djrt20C.jpg",
+    "posterError": "",
+    "sinopsis": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante.",
+    "generos": [
+      "science fiction",
+      "horror",
+      "action"
+    ],
+    "director": "Takashi Yamazaki",
+    "reparto": [
+      "Ryunosuke Kamiki",
+      "Minami Hamabe",
+      "Hidetaka Yoshioka",
+      "Min Tanaka",
+      "Masami Nagasawa",
+      "Yuki Yamada",
+      "Kuranosuke Sasaki",
+      "Sakura Ando"
+    ],
+    "duracion": "2h 15m",
+    "trailer": "kw0YhiqOPFg",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1538497",
+    "tipo": "movie",
+    "titulo": "Hechizo: Bienvenidos a Hexe",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+    "posterError": "",
+    "sinopsis": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+    "generos": [
+      "animation",
+      "adventure",
+      "fantasy",
+      "family",
+      "comedy"
+    ],
+    "director": "Jason Hand",
+    "reparto": [
+      "Hailee Steinfeld",
+      "Rashida Jones",
+      "Jodie Foster",
+      "Walton Goggins",
+      "Henry Winkler",
+      "Dan Stevens",
+      "Brett Gelman",
+      "Tracey Ullman"
+    ],
+    "duracion": "1h 43m",
+    "trailer": "wkr5TpxKOTw",
     "temporadas": [],
     "url": "",
     "players": []
@@ -558,6 +907,33 @@
     "players": []
   },
   {
+    "id": "950028",
+    "tipo": "movie",
+    "titulo": "La invitación",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/21JnfyCARiRkms9AZHtTXiZKbIj.jpg",
+    "posterError": "",
+    "sinopsis": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
+    "generos": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "director": "Olivia Wilde",
+    "reparto": [
+      "Olivia Wilde",
+      "Seth Rogen",
+      "Penélope Cruz",
+      "Edward Norton"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "OJ19I9q_hOQ",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
     "id": "1368337",
     "tipo": "movie",
     "titulo": "La Odisea",
@@ -585,6 +961,36 @@
     ],
     "duracion": "2h 53m",
     "trailer": "07DAunCV3Mw",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1400837",
+    "tipo": "movie",
+    "titulo": "La otra madre",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/USCOKXrHBCeeK96qXmS0NyDHYL.jpg",
+    "posterError": "",
+    "sinopsis": "Bela, una niña de ocho años que vive en un hogar con problemas matrimoniales, enfrenta a una entidad siniestra que sale de su armario. La presencia, a quien llama «otra mamá», se vuelve cada vez más amenazante para ella y su familia.",
+    "generos": [
+      "horror"
+    ],
+    "director": "Rob Savage",
+    "reparto": [
+      "Jessica Chastain",
+      "Jay Duplass",
+      "Arabella Olivia Clark",
+      "Dichen Lachman",
+      "Sean Kaufman",
+      "Adam Silver",
+      "Alec Secăreanu",
+      "Arian Moayed",
+      "Karen Allen"
+    ],
+    "duracion": "1h 33m",
+    "trailer": "ocV7K_B67lQ",
     "temporadas": [],
     "url": "",
     "players": []
@@ -898,6 +1304,37 @@
     "players": []
   },
   {
+    "id": "1234054",
+    "tipo": "movie",
+    "titulo": "Rafadan Tayfa: Gordion",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/rxmeK2viKGiLWachtO6tJ89hP08.jpg",
+    "posterError": "",
+    "sinopsis": "No tenemos una sinopsis en español. Ayúdamos a ampliar nuestra base de datos añadiendo una.",
+    "generos": [
+      "animation",
+      "family"
+    ],
+    "director": "İsmail Fidan",
+    "reparto": [
+      "Hakan Coşar",
+      "Yağmur Sergen",
+      "Levent Kol",
+      "Şirin Giobbi",
+      "Aysın Işımer",
+      "Emine Sergen Kazbek",
+      "İsmet Numanoğlu",
+      "Hakan Bozbey",
+      "Altay Çapan"
+    ],
+    "duracion": "",
+    "trailer": "d1-Zocd57h4",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
     "id": "656908",
     "tipo": "movie",
     "titulo": "Ramayana: El Nacimiento de una Leyenda",
@@ -958,6 +1395,36 @@
     ],
     "duracion": "",
     "trailer": "ZZzWGZgrsFY",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1584720",
+    "tipo": "movie",
+    "titulo": "Recep Ivedik 8 | Part 1: On Tab",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+    "posterError": "",
+    "sinopsis": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+    "generos": [
+      "comedy"
+    ],
+    "director": "Togan Gökbakar",
+    "reparto": [
+      "Şahan Gökbakar",
+      "Nurullah Çelebi",
+      "İrfan Kangı",
+      "Kerem Poyraz Kayaalp",
+      "Eray Türk",
+      "Bülent Özgen",
+      "Fatma Tezcan",
+      "Sonat Tokuç",
+      "Anıl Yıldız"
+    ],
+    "duracion": "1h 28m",
+    "trailer": "PKSmsOU31gQ",
     "temporadas": [],
     "url": "",
     "players": []
@@ -1088,6 +1555,94 @@
     "players": []
   },
   {
+    "id": "1658216",
+    "tipo": "movie",
+    "titulo": "Stepdaddy",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/oZxNblisKuDzSUW5g18FERjyJs9.jpg",
+    "posterError": "",
+    "sinopsis": "Emotions and intrigue run high in this titillating taboo family affair. Chloe and Nica are sisters who both find themselves in their own passionate love affairs with their stepdad Carl.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Christopher Novabos",
+    "reparto": [
+      "Astrid Lee",
+      "Christy Imperial",
+      "Jamilla Obispo",
+      "Marlon Marcia"
+    ],
+    "duracion": "1h 10m",
+    "trailer": "HKeFNJTKuws",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1153576",
+    "tipo": "movie",
+    "titulo": "Street Fighter",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2kdEEUkbkJe08kTDMCUbBrZ71Aw.jpg",
+    "posterError": "",
+    "sinopsis": "En 1993, los distanciados luchadores callejeros Ryu y Ken Masters se ven arrastrados de nuevo al combate cuando la misteriosa Chun-Li los recluta para el próximo Torneo World Warrior: un enfrentamiento brutal de puños, destino y furia. Sin embargo, tras esta gran batalla se esconde una conspiración mortal que los obliga a enfrentarse tanto entre sí como a los demonios de su pasado. Y si no lo logran... ¡será el fin de la partida!",
+    "generos": [
+      "action",
+      "fantasy"
+    ],
+    "director": "Kitao Sakurai",
+    "reparto": [
+      "Andrew Koji",
+      "Noah Centineo",
+      "Callina Liang",
+      "David Dastmalchian",
+      "Andrew Schulz",
+      "Cody Rhodes",
+      "Mel Jarnson",
+      "Joe Anoa'i",
+      "Eric André"
+    ],
+    "duracion": "",
+    "trailer": "-MJAfIMUQ5s",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1280738",
+    "tipo": "movie",
+    "titulo": "The Furious",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/zP19YO60jwEsfKd5Qf1UvA5uJu8.jpg",
+    "posterError": "",
+    "sinopsis": "Rainy, hija del experto en artes marciales Wang Wei, es secuestrada por una red de tráfico de menores. En un frenético intento de recuperarla, el padre se lanza a la guerra, enfrentándose a numerosos obstáculos mientras lucha contra criminales y policías corruptos. En el camino conoce a Navin, un periodista en busca de su esposa desaparecida. Ambos despliegan sus habilidades de combate mientras aprenden las virtudes de la confianza mutua.",
+    "generos": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "director": "Kenji Tanigaki",
+    "reparto": [
+      "Xie Miao",
+      "Joe Taslim",
+      "Yang Enyou",
+      "Yayan Ruhian",
+      "JeeJa Yanin",
+      "Brian Le",
+      "Joey Iwanaga",
+      "Sahajak Boonthanakit",
+      "Manatsanun Panlertwongskul"
+    ],
+    "duracion": "1h 53m",
+    "trailer": "QQCzKpFfQ98",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
     "id": "1084244",
     "tipo": "movie",
     "titulo": "Toy Story 5",
@@ -1115,6 +1670,36 @@
     ],
     "duracion": "1h 42m",
     "trailer": "c51ND9Hdbw0",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1515392",
+    "tipo": "movie",
+    "titulo": "Un mal día",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
+    "posterError": "",
+    "sinopsis": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
+    "generos": [
+      "comedy"
+    ],
+    "director": "Jake Szymanski",
+    "reparto": [
+      "Cameron Diaz",
+      "Rhenzy Feliz",
+      "Danielle Brooks",
+      "Jessica Belkin",
+      "Ed O'Neill",
+      "John Higgins",
+      "Emma Pearson",
+      "Ben Schwartz",
+      "Ayden Mayeri"
+    ],
+    "duracion": "1h 43m",
+    "trailer": "zHSYXDLH4io",
     "temporadas": [],
     "url": "",
     "players": []
@@ -1177,6 +1762,36 @@
     ],
     "duracion": "2h 45m",
     "trailer": "kZ2Nhqkx3-I",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1283515",
+    "tipo": "movie",
+    "titulo": "Verity. La sombra de un engaño",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5j1YUuamobLACkzlkzvWfNuzFNg.jpg",
+    "posterError": "",
+    "sinopsis": "Lowen Ashleigh es contratada como escritora fantasma por Jeremy Crawford para escribir las novelas de su esposa Verity, autora de bestsellers, impedida tras un accidente. Lowen descubre las inquietantes verdades de Verity mientras reside en casa de los Crawford para trabajar.",
+    "generos": [
+      "mystery",
+      "thriller"
+    ],
+    "director": "Michael Showalter",
+    "reparto": [
+      "Anne Hathaway",
+      "Dakota Johnson",
+      "Josh Hartnett",
+      "Ismael Cruz Cordova",
+      "Brady Wagner",
+      "K.K. Moggie",
+      "Iryna Dvorovenko",
+      "Michael Abbott Jr."
+    ],
+    "duracion": "1h 57m",
+    "trailer": "P-QWhkimt50",
     "temporadas": [],
     "url": "",
     "players": []
