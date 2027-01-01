@@ -294,6 +294,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1126166",
+    "tipo": "movie",
+    "titulo": "Amenaza en el aire",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8T6nkYb4W8BIeafmFffyfsRciTL.jpg",
+    "posterError": "",
+    "sinopsis": "En este claustrofóbico thriller, un piloto (Mark Wahlberg) transporta en su avioneta a una agente del servicio de MARSHALS de Estados Unidos (Michelle Dockery) que custodia a un testigo (Topher Grace) que va a testificar en un juicio contra la mafia. A medida que atraviesan las montañas de Alaska, las tensiones se disparan, ya que no todo el mundo a bordo es quien parece ser. Y a 3.000 metros de altura no hay escapatoria posible.",
+    "generos": [
+      "action",
+      "thriller"
+    ],
+    "director": "Mel Gibson",
+    "reparto": [
+      "Mark Wahlberg",
+      "Michelle Dockery",
+      "Topher Grace",
+      "Leah Remini",
+      "Maaz Ali",
+      "Paul Ben-Victor",
+      "Eilise Patton",
+      "Savanah Joeckel",
+      "Monib Abhat"
+    ],
+    "duracion": "1h 31m",
+    "trailer": "ojC9JBuccJA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1126166",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1126166"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1234731",
     "tipo": "movie",
     "titulo": "Anaconda",
@@ -409,6 +446,45 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "804370",
+    "tipo": "movie",
+    "titulo": "Arco",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/vCqsvMoCAZOiIiwDOTxzvaMrvcK.jpg",
+    "posterError": "",
+    "sinopsis": "En el año 2075, Iris, una niña de 10 años, ve caer del cielo a un misterioso niño con un traje de arcoíris. Es Arco. Iris lo acogerá y lo ayudará por todos los medios posibles a volver a su hogar.",
+    "generos": [
+      "animation",
+      "adventure",
+      "family",
+      "science fiction"
+    ],
+    "director": "Ugo Bienvenu",
+    "reparto": [
+      "Margot Ringard Oldra",
+      "Oscar Tresanini",
+      "Nathanaël Perrot",
+      "Alma Jodorowsky",
+      "Swann Arlaud",
+      "Vincent Macaigne",
+      "Louis Garrel",
+      "William Lebghil",
+      "Sophie Mas"
+    ],
+    "duracion": "1h 28m",
+    "trailer": "tLOvKw3S_YY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/804370",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/804370"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "83533",
     "tipo": "movie",
     "titulo": "Avatar: Fuego y ceniza",
@@ -480,6 +556,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1083381"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1245993",
+    "tipo": "movie",
+    "titulo": "Bala perdida",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/dpEGQKgOeDo9GmmKDnEWjTLTi4u.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando su vecino punki Russ le pide que cuide de su gato durante unos días, Hank Thompson se encuentra atrapado en medio de un variopinto grupo de gángsters amenazantes. Todos quieren algo de él; el problema es que él no sabe por qué. Mientras Hank intenta eludir sus cada vez más estrechas garras, tendrá que emplear toda su habilidad para mantenerse con vida el tiempo suficiente para averiguarlo…",
+    "generos": [
+      "crime",
+      "thriller",
+      "comedy"
+    ],
+    "director": "Darren Aronofsky",
+    "reparto": [
+      "Austin Butler",
+      "Regina King",
+      "Zoë Kravitz",
+      "Matt Smith",
+      "Liev Schreiber",
+      "Vincent D'Onofrio",
+      "Griffin Dunne",
+      "Nikita Kukushkin",
+      "Yuri Kolokolnikov"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "c3QkPYFOpEo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1245993",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1245993"
       }
     ],
     "reproductor": "playlatin"
@@ -1083,6 +1197,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "993710",
+    "tipo": "movie",
+    "titulo": "De vuelta a la acción",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mAvyQ2X3767LwXE2htvAd22ucd3.jpg",
+    "posterError": "",
+    "sinopsis": "Emily y Matt renunciaron hace años a ser espías de la CIA para formar una familia. Pero, cuando se descubre su tapadera, se ven arrastrados de nuevo al mundo del espionaje.",
+    "generos": [
+      "action",
+      "comedy"
+    ],
+    "director": "Seth Gordon",
+    "reparto": [
+      "Jamie Foxx",
+      "Cameron Diaz",
+      "McKenna Roberts",
+      "Rylan Jackson",
+      "Kyle Chandler",
+      "Glenn Close",
+      "Jamie Demetriou",
+      "Andrew Scott",
+      "Fola Evans-Akingbola"
+    ],
+    "duracion": "1h 54m",
+    "trailer": "MV2nYw6gL_w",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/993710",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/993710"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "574475",
     "tipo": "movie",
     "titulo": "Destino final: Lazos de sangre",
@@ -1267,6 +1418,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1379963",
+    "tipo": "movie",
+    "titulo": "Dímelo bajito",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/dvebFZgb6HczmYkOA43bGfSrvYl.jpg",
+    "posterError": "",
+    "sinopsis": "Kami cree que lo tiene todo controlado… Todo excepto el inesperado regreso de sus vecinos, los hermanos Di Bianco, después de 7 años. Thiago le robó su primer beso y Taylor fue su mejor amigo, pero ahora su vuelta pondrá el mundo de Kami del revés. ¿Podrán superar el pasado que les une? ¿O explotará todo en mil pedazos una vez más?",
+    "generos": [
+      "romance",
+      "drama"
+    ],
+    "director": "Denis Rovira van Boekholt",
+    "reparto": [
+      "Alícia Falcó",
+      "Fernando Lindez",
+      "Diego Vidales",
+      "Jan Buxaderas",
+      "Eve Ryan",
+      "Fernando Nagore",
+      "Patricia Vico",
+      "Celia Freijeiro",
+      "Francisco Reyes"
+    ],
+    "duracion": "1h 59m",
+    "trailer": "Sv0toH3K-II",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1379963",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1379963"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1257406",
     "tipo": "movie",
     "titulo": "Dos fiscales",
@@ -1375,6 +1563,80 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1170608"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "648878",
+    "tipo": "movie",
+    "titulo": "Eddington",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2uB5UFi0ZMpFglg0QhMAVKCf27X.jpg",
+    "posterError": "",
+    "sinopsis": "En mayo de 2020, la disputa entre el sheriff de un pequeño pueblo y su alcalde prende un auténtico polvorín al enfrentar a los vecinos de Eddington, Nuevo México.",
+    "generos": [
+      "western",
+      "comedy",
+      "crime"
+    ],
+    "director": "Ari Aster",
+    "reparto": [
+      "Joaquin Phoenix",
+      "Deirdre O'Connell",
+      "Emma Stone",
+      "Micheal Ward",
+      "Pedro Pascal",
+      "Cameron Mann",
+      "Matt Gomez Hidaka",
+      "Luke Grimes"
+    ],
+    "duracion": "2h 28m",
+    "trailer": "DlJWC3XG4HQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/648878",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/648878"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1042834",
+    "tipo": "movie",
+    "titulo": "Edén",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ljeWnqoxhW0CR2QEoIrWDRghSUk.jpg",
+    "posterError": "",
+    "sinopsis": "En 1932, un grupo de europeos busca una nueva vida en una isla deshabitada del archipiélago de las Galápagos. Ellos y quienes les siguen creen haber encontrado el paraíso, pero descubren que el infierno son los demás.",
+    "generos": [
+      "history",
+      "thriller"
+    ],
+    "director": "Ron Howard",
+    "reparto": [
+      "Sydney Sweeney",
+      "Daniel Brühl",
+      "Jude Law",
+      "Ana de Armas",
+      "Vanessa Kirby",
+      "Felix Kammerer",
+      "Toby Wallace",
+      "Jonathan Tittel",
+      "Ignacio Gasparini"
+    ],
+    "duracion": "2h 9m",
+    "trailer": "fhxvevn10eQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1042834",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1042834"
       }
     ],
     "reproductor": "playlatin"
@@ -1825,6 +2087,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "777443",
+    "tipo": "movie",
+    "titulo": "Estado eléctrico",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/swUvAF9d9WKWGQwVCPDu8Qi8ilZ.jpg",
+    "posterError": "",
+    "sinopsis": "Una adolescente huérfana emprende un viaje para encontrar a su hermano desaparecido junto con un misterioso robot, un cínico contrabandista y su ocurrente compañero.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Joe Russo",
+    "reparto": [
+      "Millie Bobby Brown",
+      "Chris Pratt",
+      "Ke Huy Quan",
+      "Jason Alexander",
+      "Woody Norman",
+      "Giancarlo Esposito",
+      "Stanley Tucci",
+      "Woody Harrelson"
+    ],
+    "duracion": "2h 5m",
+    "trailer": "KpN98z8Kf5E",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/777443",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/777443"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "668489",
     "tipo": "movie",
     "titulo": "Estragos",
@@ -2260,6 +2559,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1149504",
+    "tipo": "movie",
+    "titulo": "Honey Don't!",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fJm3kmd9NLZWypMas7g34oNFgbk.jpg",
+    "posterError": "",
+    "sinopsis": "Una comedia negra sobre Honey O'Donahue, una investigadora privada de un pueblo pequeño, que se adentra en una serie de extrañas muertes vinculadas a una misteriosa iglesia.",
+    "generos": [
+      "comedy",
+      "crime",
+      "thriller"
+    ],
+    "director": "Ethan Coen",
+    "reparto": [
+      "Margaret Qualley",
+      "Aubrey Plaza",
+      "Chris Evans",
+      "Lera Abova",
+      "Jacnier",
+      "Gabby Beans",
+      "Talia Ryder",
+      "Charlie Day",
+      "Kristen Connolly"
+    ],
+    "duracion": "1h 29m",
+    "trailer": "Jzr6pHIZAI0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1149504",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1149504"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1058424",
     "tipo": "movie",
     "titulo": "Hope",
@@ -2293,6 +2630,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1058424"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1387382",
+    "tipo": "movie",
+    "titulo": "Hunting Season",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lZZu0UEPtEeZ90fkX6i1pmEHOs8.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando una misteriosa joven aparece en la orilla de un río local, tanto la niña de doce años que la descubre como su sobreprotector padre cambian para siempre con la llegada de esta extraña a su hogar. Mientras, un despiadado capo de la droga no se detendrá ante nada para matarla de una vez por todas.",
+    "generos": [
+      "action",
+      "drama",
+      "thriller"
+    ],
+    "director": "Raja Collins",
+    "reparto": [
+      "Mel Gibson",
+      "Shelley Hennig",
+      "Jordi Mollà",
+      "Sofia Hublitz",
+      "A.J. Buckley",
+      "James DuMont",
+      "Rocky Myers",
+      "Oliver Trevena",
+      "Scarlet Rose Stallone"
+    ],
+    "duracion": "1h 40m",
+    "trailer": "O7vKuVadFmo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1387382",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1387382"
       }
     ],
     "reproductor": "playlatin"
@@ -3041,6 +3416,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1249213",
+    "tipo": "movie",
+    "titulo": "La cita",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5e2DJg3ZmplFdDoJ05EeXyEi1Hr.jpg",
+    "posterError": "",
+    "sinopsis": "Violet, una joven madre viuda que lleva años sin salir con nadie, tiene una cita con Henry, se siente aliviada al descubrir que este es mucho más encantador y apuesto de lo que esperaba. Pero la química se resquebraja cuando Violet empieza a mostrarse irritable al recibir una serie de mensajes anónimos en su móvil que acaban por aterrorizarla.",
+    "generos": [
+      "mystery",
+      "thriller"
+    ],
+    "director": "Christopher Landon",
+    "reparto": [
+      "Meghann Fahy",
+      "Brandon Sklenar",
+      "Reed Diamond",
+      "Violett Beane",
+      "Jeffery Self",
+      "Jacob Robinson",
+      "Gabrielle Ryan",
+      "Ed Weeks",
+      "Travis Nelson"
+    ],
+    "duracion": "1h 35m",
+    "trailer": "FfzX2FtPI6w",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1249213",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1249213"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1098006",
     "tipo": "movie",
     "titulo": "La fuente de la eterna juventud",
@@ -3334,6 +3746,113 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1620334"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "846422",
+    "tipo": "movie",
+    "titulo": "La vieja guardia 2",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6eGyuK8bHMAB34AIIQOL3wZw8sn.jpg",
+    "posterError": "",
+    "sinopsis": "Andy y su equipo de guerreros inmortales luchan con un propósito renovado y se enfrentan a un nuevo y poderoso enemigo que amenaza su misión de proteger a la humanidad.",
+    "generos": [
+      "action",
+      "fantasy"
+    ],
+    "director": "Victoria Mahoney",
+    "reparto": [
+      "Charlize Theron",
+      "KiKi Layne",
+      "Matthias Schoenaerts",
+      "Marwan Kenzari",
+      "Luca Marinelli",
+      "Veronica Ngô",
+      "Chiwetel Ejiofor",
+      "Uma Thurman"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "WMfEsJD9aVY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/846422",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/846422"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1480382",
+    "tipo": "movie",
+    "titulo": "La voz de Hind",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/wJl56vf5n1o2bFJtftxzAmcP6id.jpg",
+    "posterError": "",
+    "sinopsis": "Voluntarios de la Media Luna Roja reciben una llamada urgente de una niña de 6 años atrapada en un auto bajo fuego en Gaza. Mientras intentan mantenerla en línea, luchan contra el tiempo para enviar una ambulancia a rescatarla.",
+    "generos": [
+      "drama",
+      "history"
+    ],
+    "director": "Kaouther Ben Hania",
+    "reparto": [
+      "Hind Rajab",
+      "Motaz Malhees",
+      "Saja Kilani",
+      "Amer Hlehel",
+      "Clara Khoury",
+      "Nesbat Serhan",
+      "Ramy Brahem"
+    ],
+    "duracion": "1h 29m",
+    "trailer": "Fcg-OHDCKcY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1480382",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1480382"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1403735",
+    "tipo": "movie",
+    "titulo": "Laila",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/l4gsNxFPGpzbq0D6QK1a8vO1lBz.jpg",
+    "posterError": "",
+    "sinopsis": "Sonu Model, a renowned beautician from the old city, is forced to disguise himself as Laila, leading to a series of comedic, romantic, and action-packed events. Chaos ensues in this hilarious laugh riot",
+    "generos": [
+      "comedy",
+      "romance"
+    ],
+    "director": "Ram Narayan",
+    "reparto": [
+      "Vishwak Sen",
+      "Akanksha Sharma",
+      "Babloo Prithiveeraj",
+      "Abhimanyu Singh",
+      "Vineet Kumar",
+      "Kamakshi Bhaskarla",
+      "Surabhi Prabhavathi",
+      "Ravi Mariya"
+    ],
+    "duracion": "2h 14m",
+    "trailer": "FyhFBHpTh6Y",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1403735",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1403735"
       }
     ],
     "reproductor": "playlatin"
@@ -4055,6 +4574,80 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1148207",
+    "tipo": "movie",
+    "titulo": "New Fears Eve",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8BmSVQh4fDiWL1hnZZmxknci466.jpg",
+    "posterError": "",
+    "sinopsis": "Unbeknownst to the trio, their corporate obligation will soon become a fight for survival. When The Doctor targets them, the celebration descends into a blood-soaked nightmare. Trapped in Hooper Industries' towering building, Leslie, Brian, Moses, and their unsuspecting colleagues must confront a deranged killer intent on making this night unforgettable-for all the wrong reasons.",
+    "generos": [
+      "horror",
+      "comedy"
+    ],
+    "director": "P.J. Starks",
+    "reparto": [
+      "Lily-Claire Harvey",
+      "Matthew Tichenor",
+      "Turner Vaughn",
+      "Dave Sheridan",
+      "Felissa Rose",
+      "Hannah Fierman",
+      "Kevin Duffy",
+      "Jeffrey Reddick",
+      "Roni Jonah"
+    ],
+    "duracion": "1h 34m",
+    "trailer": "nRHzPglVBtU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1148207",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1148207"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1432474",
+    "tipo": "movie",
+    "titulo": "Nimrods: A Green Day Comedy",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/9DShRzKYULy6ENCNaAozPpogIF1.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando Tommy recibe una llamada en la que invitan a su banda a ser teloneros de Green Day en Nochevieja, no se da cuenta de que se trata de una elaborada broma de su hermano mayor, Wayne. Desesperado por creer que su vida está a punto de cambiar, Tommy roba el coche de Wayne y empieza a conducir con su banda desde Kansas City hasta Los Ángeles, decidido a llegar en tres días. Lo que sigue es un viaje por carretera desenfrenado y divertidísimo por Estados Unidos, inspirado en los primeros años de gira de Green Day en una furgoneta, mucho antes del lanzamiento de Dookie, el álbum que los catapultó a la fama.",
+    "generos": [
+      "comedy",
+      "music"
+    ],
+    "director": "Lee Kirk",
+    "reparto": [
+      "Mason Thames",
+      "Kylr Coffman",
+      "Ryan Foust",
+      "Jenna Fischer",
+      "Mckenna Grace",
+      "Angela Kinsey",
+      "Keen Ruffalo",
+      "Ignacio Diaz-Silverio",
+      "Billie Joe Armstrong"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "5mtbOhpqroo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1432474",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1432474"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "639988",
     "tipo": "movie",
     "titulo": "No hay otra opción",
@@ -4388,6 +4981,73 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/774370"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1125257",
+    "tipo": "movie",
+    "titulo": "Ponte en mi lugar de nuevo",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/sqp4urYCbmSRbMYRt4SSb7oRQGJ.jpg",
+    "posterError": "",
+    "sinopsis": "Años después de que Tess y Anna atravesaran una crisis de identidad, Anna ahora tiene una hija y una futura hijastra. Mientras enfrentan los innumerables desafíos que surgen cuando dos familias se fusionan, Tess y Anna descubren que el rayo puede caer dos veces.",
+    "generos": [
+      "comedy",
+      "fantasy",
+      "family"
+    ],
+    "director": "Nisha Ganatra",
+    "reparto": [
+      "Lindsay Lohan",
+      "Jamie Lee Curtis",
+      "Julia Butters",
+      "Sophia Hammons",
+      "Mark Harmon",
+      "Manny Jacinto",
+      "Maitreyi Ramakrishnan",
+      "Christina Vidal Mitchell"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "e1a7jeIWNqg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1125257",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1125257"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1462754",
+    "tipo": "movie",
+    "titulo": "Poughkeepsie Crispies",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/rn8PyL3K4g7rfSLN4vcfvrpkwhg.jpg",
+    "posterError": "",
+    "sinopsis": "He really likes Poughkeepsie Crispies. Maybe too much. A darkly funny, minimalist loop of repetition, ritual, and barely-hinged performance.",
+    "generos": [
+      "thriller",
+      "drama",
+      "comedy"
+    ],
+    "director": "E. Shields",
+    "reparto": [
+      "E. Shields"
+    ],
+    "duracion": "",
+    "trailer": "LDU9qCmwvtk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1462754",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1462754"
       }
     ],
     "reproductor": "playlatin"
@@ -4950,6 +5610,34 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1083433"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1714803",
+    "tipo": "movie",
+    "titulo": "Sex in Drag",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/3DZxTTZN6KAu34cUGBxZ0a4KFM.jpg",
+    "posterError": "",
+    "sinopsis": "An intimate, unfiltered portrait of Sherry Vine - a performer who’s spent her life straddling gender, sexuality, and the unforgiving streets of New York City. What begins as a bawdy tale of her first hookup in drag with a drug dealer evolves into a deeper meditation on what it means to be desired—not just as a spectacle, but as a person. In Sex in Drag, Sherry Vine reflects on her most formative sexcapades and how defying labels, navigating secrecy, and grappling with hetero norms have led her to a love life in the margins. With sharp wit and aching honesty, Sherry dismantles the binary thinking around sexuality and challenges the shame and rigidity that still cling to queer desire.",
+    "generos": [
+      "documentary"
+    ],
+    "director": "John Mark Hostetler",
+    "reparto": [
+      "Sherry Vine"
+    ],
+    "duracion": "",
+    "trailer": "",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1714803",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1714803"
       }
     ],
     "reproductor": "playlatin"
@@ -5622,6 +6310,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/950387"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1232546",
+    "tipo": "movie",
+    "titulo": "Until Dawn",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/exgfubqSbF4veI4uXFOdbV66gEf.jpg",
+    "posterError": "",
+    "sinopsis": "Un año después de la misteriosa desaparición de su hermana Melanie, Clover y sus amigas se dirigen al remoto valle donde desapareció en busca de respuestas. Mientras exploran un centro de visitantes abandonado, son acechadas por un asesino enmascarado que las mata una a una de forma horrible… para después despertar y encontrarse de nuevo al principio de la misma noche.",
+    "generos": [
+      "horror",
+      "mystery"
+    ],
+    "director": "David F. Sandberg",
+    "reparto": [
+      "Ella Rubin",
+      "Michael Cimino",
+      "Odessa A'zion",
+      "Ji-young Yoo",
+      "Belmont Cameli",
+      "Maia Mitchell",
+      "Peter Stormare",
+      "Tibor Szauerwein",
+      "Lotta Losten"
+    ],
+    "duracion": "1h 43m",
+    "trailer": "L_9Nhhl-h-g",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1232546",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1232546"
       }
     ],
     "reproductor": "playlatin"
