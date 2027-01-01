@@ -745,6 +745,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "640146",
+    "tipo": "movie",
+    "titulo": "Ant-Man y la Avispa: Quantumanía",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lKHy0ntGPdQeFwvNq8gK1D0anEr.jpg",
+    "posterError": "",
+    "sinopsis": "La pareja de superhéroes Scott Lang y Hope van Dyne regresa para continuar sus aventuras como Ant-Man y la Avispa. Los dos, junto a los padres de Hope, Hank Pym y Janet van Dyne y la hija de Scott, Cassie Lang, se dedican a explorar el Mundo Cuántico, interactuando con nuevas y extrañas criaturas y embarcándose en una aventura que les llevará más allá de los límites de lo que creían posible.",
+    "generos": [
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Peyton Reed",
+    "reparto": [
+      "Paul Rudd",
+      "Evangeline Lilly",
+      "Michael Douglas",
+      "Michelle Pfeiffer",
+      "Jonathan Majors",
+      "Kathryn Newton",
+      "Corey Stoll",
+      "Bill Murray"
+    ],
+    "duracion": "2h 5m",
+    "trailer": "Uzoud5nQWdU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/640146",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/640146"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1118031",
     "tipo": "movie",
     "titulo": "Apocalipsis Z: el principio del fin",
@@ -1306,6 +1343,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/541671"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "346698",
+    "tipo": "movie",
+    "titulo": "Barbie",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fNtqD4BTFj0Bgo9lyoAtmNFzxHN.jpg",
+    "posterError": "",
+    "sinopsis": "Barbie vive en Barbieland donde todo es ideal y lleno de música y color. Un buen día decide conocer el mundo real. Cuando el CEO de Mattel se entere, tratará de evitarlo a toda costa y devolver a Barbie a una caja.",
+    "generos": [
+      "comedy",
+      "adventure",
+      "fantasy"
+    ],
+    "director": "Greta Gerwig",
+    "reparto": [
+      "Margot Robbie",
+      "Ryan Gosling",
+      "America Ferrera",
+      "Ariana Greenblatt",
+      "Issa Rae",
+      "Kate McKinnon",
+      "Alexandra Shipp",
+      "Emma Mackey",
+      "Hari Nef"
+    ],
+    "duracion": "1h 54m",
+    "trailer": "KIssh5pZ42g",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/346698",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/346698"
       }
     ],
     "reproductor": "playlatin"
@@ -2134,6 +2209,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1010581",
+    "tipo": "movie",
+    "titulo": "Culpa mía",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gp31EwMH5D2bftOjscwkgTmoLAB.jpg",
+    "posterError": "",
+    "sinopsis": "Noah debe dejar su ciudad, novio y amigos para mudarse a la mansión de William Leister, el flamante y rico marido de su madre Rafaela. Por otro lado, con 17 años, orgullosa e independiente, Noah se resiste a vivir en una mansión rodeada de lujo. Allí conoce a Nick, su nuevo hermanastro, y el choque de sus fuertes personalidades se hace evidente desde el primer momento.",
+    "generos": [
+      "drama",
+      "romance",
+      "thriller"
+    ],
+    "director": "Domingo González",
+    "reparto": [
+      "Nicole Wallace",
+      "Gabriel Guevara",
+      "Marta Hazas",
+      "Iván Sánchez",
+      "Eva Ruiz",
+      "Víctor Varona",
+      "Fran Berenguer",
+      "Adriana Ubani",
+      "Ivan Massagué"
+    ],
+    "duracion": "1h 57m",
+    "trailer": "1SqMjrE0J6E",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1010581",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1010581"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1294203",
     "tipo": "movie",
     "titulo": "Culpa mía: Londres",
@@ -2622,6 +2735,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "976893",
+    "tipo": "movie",
+    "titulo": "Días perfectos",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/efnvsuEdkdwiWR7WyQ2QgcGt8mM.jpg",
+    "posterError": "",
+    "sinopsis": "Hirayama parece totalmente satisfecho con su sencilla vida de limpiador de retretes en Tokio. Fuera de su estructurada rutina diaria, disfruta de su pasión por la música y los libros. Le encantan los árboles y les hace fotos. Una serie de encuentros inesperados revelan poco a poco más de su pasado.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Wim Wenders",
+    "reparto": [
+      "Koji Yakusho",
+      "Tokio Emoto",
+      "Arisa Nakano",
+      "Aoi Yamada",
+      "Yumi Aso",
+      "Sayuri Ishikawa",
+      "Tomokazu Miura",
+      "Min Tanaka",
+      "Miyako Tanaka"
+    ],
+    "duracion": "2h 4m",
+    "trailer": "uBtRnSYx3LE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/976893",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/976893"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1033148",
     "tipo": "movie",
     "titulo": "Die My Love",
@@ -3062,6 +3211,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/858017"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1046090",
+    "tipo": "movie",
+    "titulo": "El cerdo, la serpiente y la paloma",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/aqfS8ZHWq9UY52XRZXVmwBHB2r8.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando descubre que solo es el tercer fugitivo más buscado de Taiwán, un ambicioso criminal decide eliminar del podio a los dos primeros.",
+    "generos": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "director": "Wong Ching-Po",
+    "reparto": [
+      "Ethan Juan",
+      "Gingle Wang Ching",
+      "Lee Lee-zen",
+      "Cherry Hsieh",
+      "Ben Yuen Foo-wah",
+      "Chen Yi-wen",
+      "Troy Liu Tzu-chuan",
+      "Peggy Tseng",
+      "Yu An-Shun"
+    ],
+    "duracion": "2h 14m",
+    "trailer": "tFyzEsPcyrg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1046090",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1046090"
       }
     ],
     "reproductor": "playlatin"
@@ -3662,6 +3849,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "976573",
+    "tipo": "movie",
+    "titulo": "Elemental",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/d79DeKDCgFOM23O8Dr6MELZVooY.jpg",
+    "posterError": "",
+    "sinopsis": "En una ciudad donde los residentes del fuego, el agua, la tierra y el aire viven juntos, una joven apasionada y un chico que se deja llevar por la corriente descubrirán algo elemental: cuánto tienen en común.",
+    "generos": [
+      "animation",
+      "comedy",
+      "family",
+      "romance"
+    ],
+    "director": "Peter Sohn",
+    "reparto": [
+      "Leah Lewis",
+      "Mamoudou Athie",
+      "Ronnie del Carmen",
+      "Shila Ommi",
+      "Wendi McLendon-Covey",
+      "Catherine O'Hara",
+      "Mason Wertheimer",
+      "Ronobir Lahiri"
+    ],
+    "duracion": "1h 42m",
+    "trailer": "NfQbR8LlAfI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/976573",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/976573"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1022787",
     "tipo": "movie",
     "titulo": "Elio",
@@ -4135,6 +4360,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "385687",
+    "tipo": "movie",
+    "titulo": "Fast & Furious X",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/3P9QvWVN02Etn4kYGC702WVoXEb.jpg",
+    "posterError": "",
+    "sinopsis": "Durante numerosas misiones más que imposibles, Dom Toretto y su familia han sido capaces de ser más listos, de tener más valor y de ir más rápido que cualquier enemigo que se cruzara con ellos. Pero ahora tendrán que enfrentarse al oponente más letal que jamás hayan conocido: Un terrible peligro que resurge del pasado, que se mueve por una sangrienta sed de venganza y que está dispuesto a destrozar a la familia y destruir para siempre todo lo que a Dom le importa.",
+    "generos": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "director": "Louis Leterrier",
+    "reparto": [
+      "Vin Diesel",
+      "Michelle Rodríguez",
+      "Tyrese Gibson",
+      "Ludacris",
+      "John Cena",
+      "Nathalie Emmanuel",
+      "Jordana Brewster",
+      "Sung Kang",
+      "Jason Momoa"
+    ],
+    "duracion": "2h 20m",
+    "trailer": "FDhvbIqTQwI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/385687",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/385687"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1228246",
     "tipo": "movie",
     "titulo": "Five Nights at Freddy's 2",
@@ -4166,6 +4429,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1228246"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "298618",
+    "tipo": "movie",
+    "titulo": "Flash",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gNbZNuZ2fBferjJspfmvnskODGc.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando su intento de salvar a su familia altera sin darse cuenta el futuro, Barry Allen queda atrapado en una realidad en la que el General Zod ha regresado y no hay superhéroes a quienes recurrir. Para salvar el mundo en el que se encuentra y regresar al futuro que conoce, la única esperanza de Barry es correr por su vida. Pero, ¿será suficiente hacer el sacrificio máximo para restablecer el universo?",
+    "generos": [
+      "action",
+      "science fiction",
+      "adventure"
+    ],
+    "director": "Andy Muschietti",
+    "reparto": [
+      "Ezra Miller",
+      "Sasha Calle",
+      "Michael Keaton",
+      "Michael Shannon",
+      "Ron Livingston",
+      "Maribel Verdú",
+      "Kiersey Clemons",
+      "Antje Traue"
+    ],
+    "duracion": "2h 24m",
+    "trailer": "gun18R-zXVU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/298618",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/298618"
       }
     ],
     "reproductor": "playlatin"
@@ -4350,6 +4650,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "940721",
+    "tipo": "movie",
+    "titulo": "Godzilla Minus One",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/t1OoZfb4cz6eANcvl31XwP7e6xU.jpg",
+    "posterError": "",
+    "sinopsis": "En el Japón de la posguerra, Godzilla trae una nueva devastación a un paisaje ya abrasado. Sin intervención militar ni ayuda gubernamental a la vista, los supervivientes deben unirse frente a la desesperación y luchar contra un horror implacable.",
+    "generos": [
+      "science fiction",
+      "horror",
+      "action"
+    ],
+    "director": "Takashi Yamazaki",
+    "reparto": [
+      "Ryunosuke Kamiki",
+      "Minami Hamabe",
+      "Yuki Yamada",
+      "Munetaka Aoki",
+      "Hidetaka Yoshioka",
+      "Sakura Ando",
+      "Kuranosuke Sasaki",
+      "Sae Nagatani"
+    ],
+    "duracion": "2h 5m",
+    "trailer": "c1UId9OrvN0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/940721",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/940721"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "823464",
     "tipo": "movie",
     "titulo": "Godzilla y Kong: El nuevo imperio",
@@ -4422,6 +4759,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/519182"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "447365",
+    "tipo": "movie",
+    "titulo": "Guardianes de la Galaxia: Volumen 3",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6GkKzdNosVAL7UGgwTtCHSxLQ67.jpg",
+    "posterError": "",
+    "sinopsis": "La querida banda de los Guardianes se instala en Knowhere. Pero sus vidas no tardan en verse alteradas por los ecos del turbulento pasado de Rocket. Peter Quill, aún conmocionado por la pérdida de Gamora, debe reunir a su equipo en una peligrosa misión para salvar la vida de Rocket, una misión que, si no se completa con éxito, podría muy posiblemente conducir al final de los Guardianes tal y como los conocemos.",
+    "generos": [
+      "science fiction",
+      "adventure",
+      "action"
+    ],
+    "director": "James Gunn",
+    "reparto": [
+      "Chris Pratt",
+      "Zoe Saldaña",
+      "Dave Bautista",
+      "Karen Gillan",
+      "Pom Klementieff",
+      "Vin Diesel",
+      "Bradley Cooper",
+      "Sean Gunn",
+      "Chukwudi Iwuji"
+    ],
+    "duracion": "2h 30m",
+    "trailer": "56TaHRa5Ow0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/447365",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/447365"
       }
     ],
     "reproductor": "playlatin"
@@ -5019,6 +5394,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/749170"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "603692",
+    "tipo": "movie",
+    "titulo": "John Wick 4",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mj2Z9HnRSIEk3n7yVPoOY4Uzzfh.jpg",
+    "posterError": "",
+    "sinopsis": "John Wick descubre un camino para derrotar a la Alta Mesa. Pero para poder ganar su libertad, Wick deberá enfrentarse a un nuevo rival con poderosas alianzas en todo el mundo, capaz de convertir a viejos amigos en enemigos.",
+    "generos": [
+      "action",
+      "thriller",
+      "crime"
+    ],
+    "director": "Chad Stahelski",
+    "reparto": [
+      "Keanu Reeves",
+      "Donnie Yen",
+      "Bill Skarsgård",
+      "Ian McShane",
+      "Laurence Fishburne",
+      "Lance Reddick",
+      "Clancy Brown",
+      "Hiroyuki Sanada",
+      "Rina Sawayama"
+    ],
+    "duracion": "2h 50m",
+    "trailer": "L0anWmmd8TI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/603692",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/603692"
       }
     ],
     "reproductor": "playlatin"
@@ -6290,6 +6703,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "842675",
+    "tipo": "movie",
+    "titulo": "La Tierra errante II",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/dCDAPDbySxYewfSzWGvQssy04sW.jpg",
+    "posterError": "",
+    "sinopsis": "Después de descubrir que el Sol se está apagando rápidamente, la humanidad emprende una búsqueda para evitar la extinción. En un intento desesperado por impulsar la Tierra hacia un nuevo sistema solar, se construyen enormes motores en la superficie terrestre. En una carrera a contrarreloj, se deja el destino de la humanidad en manos de aquellos lo suficientemente valientes como para aceptar la peligrosa misión.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Frant Gwo",
+    "reparto": [
+      "Wu Jing",
+      "Andy Lau Tak-wah",
+      "Li Xuejian",
+      "Sha Yi",
+      "Ning Li",
+      "Wang Zhi",
+      "Zhu Yanmanzi",
+      "Andy Friend",
+      "Wang Ruoxi"
+    ],
+    "duracion": "2h 54m",
+    "trailer": "E7Ry3G9kYvM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/842675",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/842675"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1137350",
     "tipo": "movie",
     "titulo": "La trama fenicia",
@@ -6957,6 +7408,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "695721",
+    "tipo": "movie",
+    "titulo": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
+    "posterError": "",
+    "sinopsis": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Francis Lawrence",
+    "reparto": [
+      "Tom Blyth",
+      "Rachel Zegler",
+      "Peter Dinklage",
+      "Jason Schwartzman",
+      "Hunter Schafer",
+      "Josh Rivera",
+      "Viola Davis",
+      "Fionnula Flanagan"
+    ],
+    "duracion": "2h 37m",
+    "trailer": "nai7ED8mCxw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/695721",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/695721"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1233413",
     "tipo": "movie",
     "titulo": "Los pecadores",
@@ -6990,6 +7478,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1233413"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "840430",
+    "tipo": "movie",
+    "titulo": "Los que se quedan",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/aZj21Kcmazecm6VDBn4bYU4evi3.jpg",
+    "posterError": "",
+    "sinopsis": "A nadie le gusta el profesor Paul Hunham (Giamatti), ni a sus alumnos, ni a sus compañeros, ni al director de la escuela secundaria donde trabaja, a todos les resulta exasperante su pomposidad y rigidez. Sin familia y sin ningún lugar a donde ir durante las vacaciones de Navidad de 1970, Paul se queda en la escuela para supervisar a los estudiantes que no han podido viajar a casa. Después de unos días, solo queda allí un estudiante: un problemático chico de 15 años llamado Angus, un buen estudiante cuyo mal comportamiento siempre amenaza con expulsarlo. Junto a Paul y Angus está la cocinera Mary (Randolph), una mujer afroamericana que atiende a hijos privilegiados y cuyo propio hijo perdió la vida recientemente en Vietnam. Estos tres náufragos tan diferentes formarán una improbable familia durante dos semanas muy nevadas en Nueva Inglaterra.",
+    "generos": [
+      "drama",
+      "comedy"
+    ],
+    "director": "Alexander Payne",
+    "reparto": [
+      "Paul Giamatti",
+      "Dominic Sessa",
+      "Da'Vine Joy Randolph",
+      "Carrie Preston",
+      "Brady Hepner",
+      "Ian Dolley",
+      "Jim Kaplan",
+      "Michael Provost"
+    ],
+    "duracion": "2h 13m",
+    "trailer": "8TNBCpiFTRI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/840430",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/840430"
       }
     ],
     "reproductor": "playlatin"
@@ -7477,6 +8001,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/575265"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "575264",
+    "tipo": "movie",
+    "titulo": "Misión: Imposible - Sentencia mortal parte uno",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/83sGKvCv2T2CulYbd40Aeduc7n2.jpg",
+    "posterError": "",
+    "sinopsis": "Ethan Hunt y la IMF emprenden la misión más peligrosa a la que nunca se han enfrentado: rastrear una nueva y aterradora arma que amenaza a toda la humanidad antes de que caiga en las manos de un enemigo todopoderoso y misterioso.",
+    "generos": [
+      "action",
+      "adventure",
+      "thriller"
+    ],
+    "director": "Christopher McQuarrie",
+    "reparto": [
+      "Tom Cruise",
+      "Hayley Atwell",
+      "Ving Rhames",
+      "Simon Pegg",
+      "Rebecca Ferguson",
+      "Vanessa Kirby",
+      "Esai Morales",
+      "Pom Klementieff",
+      "Henry Czerny"
+    ],
+    "duracion": "2h 43m",
+    "trailer": "kYOw02V976s",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/575264",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/575264"
       }
     ],
     "reproductor": "playlatin"
@@ -8041,6 +8603,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "872585",
+    "tipo": "movie",
+    "titulo": "Oppenheimer",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mJRUREPjTqqMEKwEiM2sdmIGngz.jpg",
+    "posterError": "",
+    "sinopsis": "Película sobre el físico J. Robert Oppenheimer y su papel como desarrollador de la bomba atómica. Basada en el libro 'American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer' de Kai Bird y Martin J. Sherwin.",
+    "generos": [
+      "drama",
+      "history",
+      "war"
+    ],
+    "director": "Christopher Nolan",
+    "reparto": [
+      "Cillian Murphy",
+      "Emily Blunt",
+      "Matt Damon",
+      "Robert Downey Jr.",
+      "Florence Pugh",
+      "Josh Hartnett",
+      "Casey Affleck",
+      "Rami Malek",
+      "Kenneth Branagh"
+    ],
+    "duracion": "3h 1m",
+    "trailer": "fSFoIyLKBSc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/872585",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/872585"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1098534",
     "tipo": "movie",
     "titulo": "Orwell: 2+2=5",
@@ -8368,6 +8968,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1363123"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "792307",
+    "tipo": "movie",
+    "titulo": "Pobres criaturas",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ht3TJvzIrL2vsNrLUnvGDTjRxQQ.jpg",
+    "posterError": "",
+    "sinopsis": "Bella Baxter es una joven revivida por el brillante y poco ortodoxo científico Dr. Godwin Baxter. Bajo la protección de Baxter, Bella está ansiosa por aprender. Hambrienta de la mundanidad que le falta, Bella se escapa con Duncan Wedderburn, un sofisticado y perverso abogado, en una aventura vertiginosa a través de los continentes. Libre de los prejuicios de su época, Bella se vuelve firme en su propósito de defender la igualdad y la liberación.",
+    "generos": [
+      "science fiction",
+      "romance",
+      "comedy"
+    ],
+    "director": "Yorgos Lánthimos",
+    "reparto": [
+      "Emma Stone",
+      "Mark Ruffalo",
+      "Willem Dafoe",
+      "Ramy Youssef",
+      "Christopher Abbott",
+      "Suzy Bemba",
+      "Jerrod Carmichael",
+      "Kathryn Hunter"
+    ],
+    "duracion": "2h 21m",
+    "trailer": "SsEojV8hZ9I",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/792307",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/792307"
       }
     ],
     "reproductor": "playlatin"
@@ -9590,6 +10227,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "569094",
+    "tipo": "movie",
+    "titulo": "Spider-Man: Cruzando el Multiverso",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/37WcNMgNOMxdhT87MFl7tq7FM1.jpg",
+    "posterError": "",
+    "sinopsis": "Miles Morales regresa en una nueva aventura a través del Multiverso, donde volverá a encontrarse con Gwen Stacy y conocerá a un extraordinario equipo formado por diferentes versiones de Spider-Man. Juntos deberán enfrentarse a una poderosa amenaza que pone en peligro todas las realidades. Sin embargo, las diferencias sobre cómo afrontar el peligro llevarán a Miles a cuestionar las decisiones de sus compañeros y a tomar su propio camino. Ante la difícil elección de proteger el Multiverso o salvar a las personas que más quiere, el joven héroe tendrá que demostrar su valentía y descubrir qué significa realmente ser Spider-Man.",
+    "generos": [
+      "animation",
+      "action",
+      "adventure",
+      "science fiction"
+    ],
+    "director": "Joaquim Dos Santos",
+    "reparto": [
+      "Shameik Moore",
+      "Hailee Steinfeld",
+      "Oscar Isaac",
+      "Brian Tyree Henry",
+      "Luna Lauren Vélez",
+      "Jake Johnson",
+      "Jason Schwartzman",
+      "Issa Rae"
+    ],
+    "duracion": "2h 20m",
+    "trailer": "0BJ9J5ZFMSI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/569094",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/569094"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1241983",
     "tipo": "movie",
     "titulo": "Sueños de trenes",
@@ -9621,6 +10296,45 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1241983"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "502356",
+    "tipo": "movie",
+    "titulo": "Super Mario Bros: La película",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5AIZhT8vwdut7ILImXk0bfRPbaX.jpg",
+    "posterError": "",
+    "sinopsis": "Mientras trabajan en una avería subterránea, los fontaneros de Brooklyn, Mario y su hermano Luigi, viajan por una misteriosa tubería hasta un nuevo mundo mágico. Pero, cuando los hermanos se separan, Mario deberá emprender una épica misión para encontrar a Luigi. Con la ayuda del champiñón local Toad y unas cuantas nociones de combate de la guerrera líder del Reino Champiñón, la princesa Peach, Mario descubre todo el poder que alberga en su interior.",
+    "generos": [
+      "family",
+      "comedy",
+      "adventure",
+      "fantasy",
+      "animation"
+    ],
+    "director": "Aaron Horvath",
+    "reparto": [
+      "Chris Pratt",
+      "Anya Taylor-Joy",
+      "Charlie Day",
+      "Jack Black",
+      "Keegan-Michael Key",
+      "Seth Rogen",
+      "Fred Armisen",
+      "Sebastian Maniscalco"
+    ],
+    "duracion": "1h 33m",
+    "trailer": "uSDMbe64zTg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/502356",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/502356"
       }
     ],
     "reproductor": "playlatin"
@@ -10434,705 +11148,6 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1290159"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1322273",
-    "tipo": "movie",
-    "titulo": "Una estrella en el cielo",
-    "anio": "2026",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/kAFSF181wewEIK3GwSiJp30RuyV.jpg",
-    "posterError": "",
-    "sinopsis": "Una joven de un pueblo remoto desafía a su entorno con su sueño de convertirse en astronauta y encuentra en un aliado inesperado el impulso que su viaje necesita.",
-    "generos": [
-      "drama",
-      "romance"
-    ],
-    "director": "Pavan Sadineni",
-    "reparto": [
-      "Dulquer Salmaan",
-      "Satvika Veeravalli",
-      "Shruti Haasan",
-      "Ruhani Sharma",
-      "Swasika",
-      "Murali Sharma",
-      "Gautham Menon",
-      "Nassar",
-      "Praveen"
-    ],
-    "duracion": "2h 39m",
-    "trailer": "qeKB7vEpcM8",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1322273",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1322273"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "950387",
-    "tipo": "movie",
-    "titulo": "Una película de Minecraft",
-    "anio": "2025",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/raEvs76My9i4kfAmUZ8PHnCbQhB.jpg",
-    "posterError": "",
-    "sinopsis": "Cuatro inadaptados se encuentran luchando con problemas ordinarios cuando de repente se ven arrastrados a través de un misterioso portal al Mundo Exterior: un extraño país de las maravillas cúbico que se nutre de la imaginación. Para volver a casa, tendrán que dominar este mundo mientras se embarcan en una búsqueda mágica con un inesperado experto artesano, Steve.",
-    "generos": [
-      "family",
-      "fantasy",
-      "comedy",
-      "adventure"
-    ],
-    "director": "Jared Hess",
-    "reparto": [
-      "Jason Momoa",
-      "Jack Black",
-      "Sebastian Eugene Hansen",
-      "Emma Myers",
-      "Danielle Brooks",
-      "Jennifer Coolidge",
-      "Rachel House",
-      "Allan Henry"
-    ],
-    "duracion": "1h 40m",
-    "trailer": "8znIQ02A20k",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/950387",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/950387"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1232546",
-    "tipo": "movie",
-    "titulo": "Until Dawn",
-    "anio": "2025",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/exgfubqSbF4veI4uXFOdbV66gEf.jpg",
-    "posterError": "",
-    "sinopsis": "Un año después de la misteriosa desaparición de su hermana Melanie, Clover y sus amigas se dirigen al remoto valle donde desapareció en busca de respuestas. Mientras exploran un centro de visitantes abandonado, son acechadas por un asesino enmascarado que las mata una a una de forma horrible… para después despertar y encontrarse de nuevo al principio de la misma noche.",
-    "generos": [
-      "horror",
-      "mystery"
-    ],
-    "director": "David F. Sandberg",
-    "reparto": [
-      "Ella Rubin",
-      "Michael Cimino",
-      "Odessa A'zion",
-      "Ji-young Yoo",
-      "Belmont Cameli",
-      "Maia Mitchell",
-      "Peter Stormare",
-      "Tibor Szauerwein",
-      "Lotta Losten"
-    ],
-    "duracion": "1h 43m",
-    "trailer": "L_9Nhhl-h-g",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1232546",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1232546"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1241982",
-    "tipo": "movie",
-    "titulo": "Vaiana 2",
-    "anio": "2024",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/bit1B5F7IQydiWqdwAAD8f9TkXs.jpg",
-    "posterError": "",
-    "sinopsis": "Tras recibir una inesperada llamada de sus antepasados, Vaiana debe viajar a los lejanos mares de Oceanía y adentrarse en peligrosas aguas perdidas para vivir una aventura sin precedentes.",
-    "generos": [
-      "adventure",
-      "animation",
-      "comedy",
-      "family",
-      "fantasy"
-    ],
-    "director": "Dana Ledoux Miller",
-    "reparto": [
-      "Auliʻi Cravalho",
-      "Dwayne Johnson",
-      "Hualālai Chung",
-      "Rose Matafeo",
-      "David Fane",
-      "Awhimai Fraser",
-      "Khaleesi Lambert-Tsuda",
-      "Temuera Morrison"
-    ],
-    "duracion": "1h 40m",
-    "trailer": "-WnFSVRnKuE",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1241982",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1241982"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1124566",
-    "tipo": "movie",
-    "titulo": "Valor sentimental",
-    "anio": "2025",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/s4a3hpTmws0mNLEn0BNBRiX5q3g.jpg",
-    "posterError": "",
-    "sinopsis": "Una exploración íntima y conmovedora de la familia, los recuerdos y el poder reconciliador del arte.",
-    "generos": [
-      "drama"
-    ],
-    "director": "Joachim Trier",
-    "reparto": [
-      "Renate Reinsve",
-      "Stellan Skarsgård",
-      "Inga Ibsdotter Lilleaas",
-      "Elle Fanning",
-      "Anders Danielsen Lie",
-      "Jesper Christensen",
-      "Lena Endre",
-      "Cory Michael Smith"
-    ],
-    "duracion": "2h 13m",
-    "trailer": "kN--pci82Rc",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1124566",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1124566"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1003596",
-    "tipo": "movie",
-    "titulo": "Vengadores: Doomsday",
-    "anio": "2026",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
-    "posterError": "",
-    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-    "generos": [
-      "science fiction",
-      "action",
-      "adventure"
-    ],
-    "director": "Joe Russo",
-    "reparto": [
-      "Robert Downey Jr.",
-      "Chris Evans",
-      "Chris Hemsworth",
-      "Pedro Pascal",
-      "Paul Rudd",
-      "Anthony Mackie",
-      "Florence Pugh",
-      "Vanessa Kirby"
-    ],
-    "duracion": "2h 45m",
-    "trailer": "kZ2Nhqkx3-I",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1003596",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1003596"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "912649",
-    "tipo": "movie",
-    "titulo": "Venom: El último baile",
-    "anio": "2024",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/deCHAeP0QeW2v08I5Cz0jKcNmJ7.jpg",
-    "posterError": "",
-    "sinopsis": "Eddie y Venom están a la fuga. Perseguidos por sus sendos mundos y cada vez más cercados, el dúo se ve abocado a tomar una decisión devastadora que hará que caiga el telón sobre el último baile de Venom y Eddie.",
-    "generos": [
-      "science fiction",
-      "action",
-      "adventure"
-    ],
-    "director": "Kelly Marcel",
-    "reparto": [
-      "Tom Hardy",
-      "Chiwetel Ejiofor",
-      "Juno Temple",
-      "Rhys Ifans",
-      "Stephen Graham",
-      "Peggy Lu",
-      "Clark Backo",
-      "Alanna Ubach",
-      "Cristo Fernández"
-    ],
-    "duracion": "1h 49m",
-    "trailer": "jcTP9BvoW1o",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/912649",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/912649"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1100099",
-    "tipo": "movie",
-    "titulo": "Vivir el momento",
-    "anio": "2024",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/RiE4GRCOgSS9OgDi4nUuEvgGyK.jpg",
-    "posterError": "",
-    "sinopsis": "Almut y Tobias se conocen en un encuentro inesperado que cambia sus vidas. A través de pasajes de su vida en común −se enamoran, construyen un hogar, forman una familia− se nos revela una difícil verdad que amenaza con sacudir sus cimientos. A medida que emprenden un camino que los límites del tiempo desafían, los protagonistas aprenderán a apreciar cada momento del inusual camino que ha tomado su historia de amor, que abarca una década.",
-    "generos": [
-      "romance",
-      "drama"
-    ],
-    "director": "John Crowley",
-    "reparto": [
-      "Andrew Garfield",
-      "Florence Pugh",
-      "Grace Delaney",
-      "Lee Braithwaite",
-      "Aoife Hinds",
-      "Adam James",
-      "Douglas Hodge",
-      "Amy Morgan",
-      "Niamh Cusack"
-    ],
-    "duracion": "1h 48m",
-    "trailer": "KEXnFIqkApk",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1100099",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1100099"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1241436",
-    "tipo": "movie",
-    "titulo": "Warfare: Tiempo de guerra",
-    "anio": "2025",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/fkVpNJugieKeTu7Se8uQRqRag2M.jpg",
-    "posterError": "",
-    "sinopsis": "Basada en las experiencias reales del ex marine Ray Mendoza (codirector y coguionista de la película) durante la guerra de Irak. Introduce al espectador en la experiencia de un pelotón de Navy SEALs estadounidenses. Concretamente en una misión de vigilancia que se tuerce en territorio insurgente. Una historia visceral y a pie de campo sobre la guerra moderna y la hermandad, contada como nunca antes: en tiempo real y basada en los recuerdos de quienes la vivieron.",
-    "generos": [
-      "war",
-      "action"
-    ],
-    "director": "Alex Garland",
-    "reparto": [
-      "D'Pharaoh Woon-A-Tai",
-      "Will Poulter",
-      "Cosmo Jarvis",
-      "Kit Connor",
-      "Finn Bennett",
-      "Taylor John Smith",
-      "Michael Gandolfini",
-      "Adain Bradley"
-    ],
-    "duracion": "1h 35m",
-    "trailer": "",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1241436",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1241436"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1078605",
-    "tipo": "movie",
-    "titulo": "Weapons",
-    "anio": "2025",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/nYqEQ3ltw0hHc1kBaNWr7Rb8WNZ.jpg",
-    "posterError": "",
-    "sinopsis": "Cuando todos los alumnos de una misma clase, salvo uno, desaparecen misteriosamente la misma noche y exactamente a la misma hora, la pequeña ciudad donde viven se pregunta quién o qué está detrás de su desaparición.",
-    "generos": [
-      "horror",
-      "mystery"
-    ],
-    "director": "Zach Cregger",
-    "reparto": [
-      "Julia Garner",
-      "Josh Brolin",
-      "Alden Ehrenreich",
-      "Austin Abrams",
-      "Benedict Wong",
-      "Amy Madigan",
-      "Cary Christopher",
-      "Toby Huss",
-      "Whitmer Thomas"
-    ],
-    "duracion": "2h 9m",
-    "trailer": "7slpWWzuE3s",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1078605",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1078605"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1494809",
-    "tipo": "movie",
-    "titulo": "Weeping Rocks",
-    "anio": "2025",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/hC2QioP4gONeWzEE4sGuP0ekMqN.jpg",
-    "posterError": "",
-    "sinopsis": "Weeping Rocks follows Art, an entomologist nearing the end of his life, who has spent over five decades walking the same ten trails counting butterflies. His eccentric practice has uncovered patterns of environmental decline that went unnoticed for years. As time reshapes the landscape and species fade, Art’s journey becomes a meditation on mortality, change, and the beauty of what remains.",
-    "generos": [
-      "documentary"
-    ],
-    "director": "Kārlis Bergs",
-    "reparto": [
-      "Art Shapiro"
-    ],
-    "duracion": "1h 28m",
-    "trailer": "AqfHTfz9grg",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1494809",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1494809"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "402431",
-    "tipo": "movie",
-    "titulo": "Wicked",
-    "anio": "2024",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/hDQXqvmmikekQ15uxhisBDwEA63.jpg",
-    "posterError": "",
-    "sinopsis": "Ambientada en la Tierra de Oz, mucho antes de la llegada de Dorothy Gale desde Kansas. Elphaba es una joven incomprendida por su inusual color verde que aún no ha descubierto su verdadero poder. Glinda es una popular joven marcada por sus privilegios y su ambición que aún no ha descubierto su verdadera pasión. Las dos se conocen como estudiantes de la Universidad Shiz, en la fantástica Tierra de Oz, y forjan una insólita pero profunda amistad. La trama abarca los acontecimientos del primer acto del musical de Broadway.",
-    "generos": [
-      "drama",
-      "romance",
-      "fantasy"
-    ],
-    "director": "Jon M. Chu",
-    "reparto": [
-      "Cynthia Erivo",
-      "Ariana Grande",
-      "Michelle Yeoh",
-      "Jonathan Bailey",
-      "Ethan Slater",
-      "Marissa Bode",
-      "Jeff Goldblum",
-      "Peter Dinklage",
-      "Andy Nyman"
-    ],
-    "duracion": "2h 42m",
-    "trailer": "JDSRDbFqc_E",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/402431",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/402431"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "967941",
-    "tipo": "movie",
-    "titulo": "Wicked Parte II",
-    "anio": "2025",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/xBfI3jboJ8zGXpoerp8Xk9ku9JN.jpg",
-    "posterError": "",
-    "sinopsis": "Mientras la multitud alza su clamor contra la Bruja Malvada, Glinda y Elphaba deberán unirse una vez más. Con su singular amistad convertida en el punto de inflexión de su futuro, tendrán que mirarse a los ojos con honestidad y compasión para afrontar su transformación personal y cambiar el destino de todo Oz.",
-    "generos": [
-      "fantasy",
-      "adventure",
-      "drama"
-    ],
-    "director": "Jon M. Chu",
-    "reparto": [
-      "Cynthia Erivo",
-      "Ariana Grande",
-      "Jeff Goldblum",
-      "Michelle Yeoh",
-      "Jonathan Bailey",
-      "Ethan Slater",
-      "Marissa Bode",
-      "Colman Domingo"
-    ],
-    "duracion": "2h 17m",
-    "trailer": "tSTlq8p9z28",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/967941",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/967941"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "791523",
-    "tipo": "movie",
-    "titulo": "Wildwood: El Bosque Salvaje",
-    "anio": "2026",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/hWiV0p5XEksIJxsnnXKyRc05y37.jpg",
-    "posterError": "",
-    "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
-    "generos": [
-      "animation",
-      "fantasy",
-      "adventure"
-    ],
-    "director": "Travis Knight",
-    "reparto": [
-      "Peyton Elizabeth Lee",
-      "Jacob Tremblay",
-      "Carey Mulligan",
-      "Mahershala Ali",
-      "Richard E. Grant",
-      "Angela Bassett",
-      "Awkwafina",
-      "Amandla Stenberg"
-    ],
-    "duracion": "2h 12m",
-    "trailer": "qWX1ba0f-Qg",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/791523",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/791523"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "877817",
-    "tipo": "movie",
-    "titulo": "Wolfs",
-    "anio": "2024",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/uNNVMzJg7NVqxRu8mDLEwIiQgDJ.jpg",
-    "posterError": "",
-    "sinopsis": "Dos “solucionadores” rivales cruzan sus caminos cuando los llaman a ambos para ayudar a ocultar el desliz de una importante funcionaria de Nueva York. Durante una noche muy intensa, deberán dejar de lado sus pequeñas rencillas -y sus egos- para terminar el trabajo.",
-    "generos": [
-      "crime",
-      "comedy"
-    ],
-    "director": "Jon Watts",
-    "reparto": [
-      "George Clooney",
-      "Brad Pitt",
-      "Austin Abrams",
-      "Amy Ryan",
-      "Poorna Jagannathan",
-      "Zlatko Burić",
-      "Richard Kind",
-      "Frances McDormand",
-      "Sergio Cota Jr."
-    ],
-    "duracion": "1h 48m",
-    "trailer": "Xan11okjnog",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/877817",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/877817"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1286656",
-    "tipo": "movie",
-    "titulo": "Yo soy Rocky",
-    "anio": "2026",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
-    "posterError": "",
-    "sinopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir Rocky, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
-    "generos": [
-      "drama",
-      "history"
-    ],
-    "director": "Peter Farrelly",
-    "reparto": [
-      "Anthony Ippolito",
-      "AnnaSophia Robb",
-      "P.J. Byrne",
-      "Toby Kebbell",
-      "Jay Duplass",
-      "Tracy Letts",
-      "Matt Dillon",
-      "Stephan James",
-      "Kiki Seto"
-    ],
-    "duracion": "2h 8m",
-    "trailer": "JtkPJREm_9o",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1286656",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1286656"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1489187",
-    "tipo": "movie",
-    "titulo": "You Drive Me Crazy",
-    "anio": "2025",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/fzGgBtW07PkUlXYMCmWvLyJLyD4.jpg",
-    "posterError": "",
-    "sinopsis": "Alisa moves into a spacious apartment in St. Petersburg, where the mirror starts to malfunction, showing the young lodger a parallel reality of the same apartment. Only it is not Alisa who lives in this parallel reality, but the party animal Ivan. Will the young people be able to recognize true love and will they be able to unite their worlds in order to meet in reality and simply touch each other?",
-    "generos": [
-      "comedy",
-      "romance",
-      "fantasy"
-    ],
-    "director": "Darya Lebedeva",
-    "reparto": [
-      "Mila Ershova",
-      "Yuri Nasonov",
-      "Anton Vasilyev",
-      "Anton Artemyev",
-      "Nadezhda Ivanova",
-      "Lyudmila Artemeva",
-      "Hilda Karmen",
-      "Mikhail Lokshin",
-      "Antonina Rybalovleva"
-    ],
-    "duracion": "1h 39m",
-    "trailer": "39T_q4gt7HE",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1489187",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1489187"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1232449",
-    "tipo": "movie",
-    "titulo": "Young Hearts",
-    "anio": "2024",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/3fTngLHmgVERMlVPeHUpyj9aUa8.jpg",
-    "posterError": "",
-    "sinopsis": "Elias se siente atraído por su nuevo vecino Alexander. Pronto se da cuenta de que está realmente enamorado por primera vez.",
-    "generos": [
-      "drama",
-      "romance"
-    ],
-    "director": "Anthony Schatteman",
-    "reparto": [
-      "Lou Goossens",
-      "Marius De Saeger",
-      "Geert Van Rampelberg",
-      "Emilie De Roo",
-      "Dirk van Dijck",
-      "Jul Goossens",
-      "Ezra van Dongen",
-      "Olivier Englebert",
-      "Olga De Saeger"
-    ],
-    "duracion": "1h 39m",
-    "trailer": "1aCTG9HplF8",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1232449",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1232449"
-      }
-    ],
-    "reproductor": "playlatin"
-  },
-  {
-    "id": "1084242",
-    "tipo": "movie",
-    "titulo": "Zootrópolis 2",
-    "anio": "2025",
-    "voto": "",
-    "poster": "https://media.themoviedb.org/t/p/w500/4fRdfQPjHiuDSkzaxFAV44k7Iem.jpg",
-    "posterError": "",
-    "sinopsis": "Después de resolver el caso más importante en la historia de Zootrópolis, los policías novatos Judy Hopps y Nick Wilde descubren que su asociación no es tan sólida como pensaban cuando el Jefe Bogo les ordena unirse al programa de consejería \"Compañeros en Crisis\". Pero no pasa mucho tiempo para que su asociación se ponga a prueba al máximo, cuando la llegada de Gary, la serpiente, pone la ciudad patas arriba.",
-    "generos": [
-      "adventure",
-      "animation",
-      "comedy",
-      "mystery",
-      "family"
-    ],
-    "director": "Jared Bush",
-    "reparto": [
-      "Ginnifer Goodwin",
-      "Jason Bateman",
-      "Ke Huy Quan",
-      "Fortune Feimster",
-      "Andy Samberg",
-      "David Strathairn",
-      "Idris Elba",
-      "Shakira"
-    ],
-    "duracion": "1h 47m",
-    "trailer": "IdF95AXgwv0",
-    "temporadas": [],
-    "url": "https://playlatinsrc.co/movie/1084242",
-    "players": [
-      {
-        "servidor": "playlatin",
-        "url": "https://playlatinsrc.co/movie/1084242"
       }
     ],
     "reproductor": "playlatin"
