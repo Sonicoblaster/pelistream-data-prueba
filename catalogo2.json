@@ -1,5 +1,485 @@
 [
   {
+    "id": "1114513",
+    "tipo": "movie",
+    "titulo": "No hables con extraños",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/4rFJZjGPZjeOg8LpdeXpWB7uzJ1.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando una familia estadounidense va invitada a pasar un fin de semana en la idílica finca campestre de una encantadora familia británica que conocieron en unas vacaciones, lo que comienza como una escapada de ensueño pronto se convierte en una retorcida pesadilla psicológica.",
+    "generos": [
+      "horror",
+      "thriller"
+    ],
+    "director": "James Watkins",
+    "reparto": [
+      "James McAvoy",
+      "Mackenzie Davis",
+      "Scoot McNairy",
+      "Aisling Franciosi",
+      "Alix West Lefler",
+      "Dan Hough",
+      "Kris Hitchen",
+      "Motaz Malhees"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "hq99V6sIcGA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1114513",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1114513"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "639988",
+    "tipo": "movie",
+    "titulo": "No hay otra opción",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/xJtG8d6NAGdA8iL0fZqrHweQBUd.jpg",
+    "posterError": "",
+    "sinopsis": "La historia sigue a un hombre de mediana edad llamado Man-su que se embarca decidido en una búsqueda de trabajo tras ser despedido inesperadamente de la compañía de papel en la que trabajó durante 25 años. \"Si no hay una vacante para mí, tendré que crear una para que me contraten. No hay otra opción\". Adaptación de la novela \"The Ax\" de Donald E. Westlake, que ya fue llevada al cine en la película \"Arcadia\", dirigida por Costa-Gavras en 2005.",
+    "generos": [
+      "comedy",
+      "crime",
+      "thriller"
+    ],
+    "director": "Park Chan-wook",
+    "reparto": [
+      "Lee Byung-hun",
+      "Son Ye-jin",
+      "Park Hee-soon",
+      "Lee Sung-min",
+      "Yeom Hye-ran",
+      "Cha Seung-won",
+      "Yoo Yeon-seok",
+      "Kim Hae-sook",
+      "Kim Woo-seung"
+    ],
+    "duracion": "2h 19m",
+    "trailer": "SK_DEabMNVg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/639988",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/639988"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "709631",
+    "tipo": "movie",
+    "titulo": "No tengas miedo",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/o0ndJZaa9ZFFfpnl1IejajXv0II.jpg",
+    "posterError": "",
+    "sinopsis": "Peter, de ocho años, está plagado de un misterioso y constante toque desde el interior de la pared de su habitación, uno que sus padres insisten está en su imaginación. A medida que el miedo de Peter se intensifica, él cree que sus padres podrían estar ocultando un secreto terrible y peligroso y cuestiona su confiabilidad.",
+    "generos": [
+      "horror"
+    ],
+    "director": "Samuel Bodin",
+    "reparto": [
+      "Lizzy Caplan",
+      "Antony Starr",
+      "Cleopatra Coleman",
+      "Woody Norman",
+      "Luke Busey",
+      "Aleksandra Dragova",
+      "Jay Rincon",
+      "Anton Kottas",
+      "Steffanie Sampson"
+    ],
+    "duracion": "1h 28m",
+    "trailer": "fYzUmuod-vk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/709631",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/709631"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "426063",
+    "tipo": "movie",
+    "titulo": "Nosferatu",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jivUhECegXI3OYtPVflWoIDtENt.jpg",
+    "posterError": "",
+    "sinopsis": "Historia gótica de obsesión entre una joven hechizada y el aterrador vampiro encaprichado de ella que causa un indescriptible terror a su paso.",
+    "generos": [
+      "horror",
+      "fantasy"
+    ],
+    "director": "Robert Eggers",
+    "reparto": [
+      "Lily-Rose Depp",
+      "Nicholas Hoult",
+      "Bill Skarsgård",
+      "Aaron Taylor-Johnson",
+      "Willem Dafoe",
+      "Emma Corrin",
+      "Ralph Ineson",
+      "Simon McBurney"
+    ],
+    "duracion": "2h 13m",
+    "trailer": "LJKtTecI6Vo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/426063",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/426063"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1195506",
+    "tipo": "movie",
+    "titulo": "Novocaine",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6YbTJhN5GJQOlZ1IyRiCyhKSiJE.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando la chica de sus sueños es secuestrada, Nate, un chico corriente, convierte su incapacidad para sentir dolor en una fuerza inesperada en su lucha por recuperarla.",
+    "generos": [
+      "action",
+      "comedy",
+      "thriller"
+    ],
+    "director": "Dan Berk",
+    "reparto": [
+      "Jack Quaid",
+      "Amber Midthunder",
+      "Ray Nicholson",
+      "Betty Gabriel",
+      "Matt Walsh",
+      "Jacob Batalon",
+      "Conrad Kemp",
+      "Evan Hengst",
+      "Craig Jackson"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "UXKL7ALRN6k",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1195506",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1195506"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1214931",
+    "tipo": "movie",
+    "titulo": "Núremberg",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/7OOQRx9SmkMC3UQfdzj4QsQHtA1.jpg",
+    "posterError": "",
+    "sinopsis": "Tras el fin de la II Guerra Mundial, con ocasión de los cruciales e inminentes juicios de Nuremberg contra el derrotado régimen Nazi, el psiquiatra estadounidense Douglas Kelley (Malek), encargado de determinar si los oficiales nazis prisioneros son aptos para ser juzgados por sus crímenes de guerra, se ve inmerso en una compleja batalla de ingenio dialéctico con Hermann Göring (Crowe), mano derecha de Hitler. Basada en el libro \"El nazi y el psiquiatra\", de Jack El-Hai.",
+    "generos": [
+      "history",
+      "drama"
+    ],
+    "director": "James Vanderbilt",
+    "reparto": [
+      "Rami Malek",
+      "Russell Crowe",
+      "Michael Shannon",
+      "Leo Woodall",
+      "John Slattery",
+      "Richard E. Grant",
+      "Mark O'Brien",
+      "Colin Hanks"
+    ],
+    "duracion": "2h 30m",
+    "trailer": "Wq0S6a3vFPM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1214931",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1214931"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1339713",
+    "tipo": "movie",
+    "titulo": "Obsession",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
+    "posterError": "",
+    "sinopsis": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
+    "generos": [
+      "horror",
+      "thriller"
+    ],
+    "director": "Curry Barker",
+    "reparto": [
+      "Michael Johnston",
+      "Inde Navarrette",
+      "Cooper Tomlinson",
+      "Megan Lawless",
+      "Andy Richter",
+      "Haley Fitzgerald",
+      "Darin Toonder",
+      "Anthony Pavone",
+      "Justice"
+    ],
+    "duracion": "1h 49m",
+    "trailer": "WbziExW1-i4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1339713",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1339713"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "739405",
+    "tipo": "movie",
+    "titulo": "Operación Fortune: El gran engaño",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/37zlKKOEJ2CqCYTF8rmCSPYo3Dv.jpg",
+    "posterError": "",
+    "sinopsis": "La historia de un agente que es reclutado por una alianza de inteligencia global para rastrear y detener la venta de nuevas tecnologías de armas mortales.",
+    "generos": [
+      "action",
+      "thriller"
+    ],
+    "director": "Guy Ritchie",
+    "reparto": [
+      "Jason Statham",
+      "Aubrey Plaza",
+      "Cary Elwes",
+      "Hugh Grant",
+      "Josh Hartnett",
+      "Bugzy Malone",
+      "Eddie Marsan",
+      "Peter Ferdinando",
+      "Nicholas Facey"
+    ],
+    "duracion": "1h 54m",
+    "trailer": "UdrxOsdakwo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/739405",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/739405"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "717930",
+    "tipo": "movie",
+    "titulo": "Operación Kandahar",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/qE2EsMv37IjXLjc6ixOU3LeRtZl.jpg",
+    "posterError": "",
+    "sinopsis": "Tras sabotear un reactor nuclear iraní, el agente de la CIA Tom Harris (Gerard Butler) descubre que su identidad ha sido revelada a los medios después de que un informante expusiera la implicación de la CIA en la destrucción del reactor. Harris dispone de sólo 30 horas para llegar al aeropuerto de Kandahar (Afganistán) y evitar su muerte y captura. Para conseguirlo, necesitará la ayuda de un traductor afgano llamado Mo (Navid Negahban) que desprecia la violencia y el derramamiento de sangre causado por el conflicto bélico. Perseguidos por peligrosas amenazas, entre las que se encuentra el despiadado asesino Kahil (Ali Fazal), Tom y Mo se verán obligados a unir fuerzas para llegar, de una pieza, a Kandahar.",
+    "generos": [
+      "action",
+      "thriller",
+      "war"
+    ],
+    "director": "Ric Roman Waugh",
+    "reparto": [
+      "Gerard Butler",
+      "Navid Negahban",
+      "Travis Fimmel",
+      "Ali Fazal",
+      "Bahador Foladi",
+      "Nina Toussaint-White",
+      "Mark Arnold",
+      "Corey Johnson",
+      "Hakeem Jomah"
+    ],
+    "duracion": "1h 59m",
+    "trailer": "W57zTuI6Wwo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/717930",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/717930"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1481600",
+    "tipo": "movie",
+    "titulo": "Operation Kabul",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+    "posterError": "",
+    "sinopsis": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
+    "generos": [
+      "action",
+      "history",
+      "drama",
+      "war"
+    ],
+    "director": "Zsombor Dyga",
+    "reparto": [
+      "Gábor Jászberényi",
+      "Blanka Mészáros",
+      "Tamás Borovics",
+      "Dávid Hajmási",
+      "Gusztáv Dietz",
+      "Nóra Trokán",
+      "Marton Mathe",
+      "Zsombor Ertl"
+    ],
+    "duracion": "1h 37m",
+    "trailer": "N7Gu6GUfazA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1481600",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1481600"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "872585",
+    "tipo": "movie",
+    "titulo": "Oppenheimer",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mJRUREPjTqqMEKwEiM2sdmIGngz.jpg",
+    "posterError": "",
+    "sinopsis": "Película sobre el físico J. Robert Oppenheimer y su papel como desarrollador de la bomba atómica. Basada en el libro 'American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer' de Kai Bird y Martin J. Sherwin.",
+    "generos": [
+      "drama",
+      "history",
+      "war"
+    ],
+    "director": "Christopher Nolan",
+    "reparto": [
+      "Cillian Murphy",
+      "Emily Blunt",
+      "Matt Damon",
+      "Robert Downey Jr.",
+      "Florence Pugh",
+      "Josh Hartnett",
+      "Casey Affleck",
+      "Rami Malek",
+      "Kenneth Branagh"
+    ],
+    "duracion": "3h 1m",
+    "trailer": "fSFoIyLKBSc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/872585",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/872585"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1098534",
+    "tipo": "movie",
+    "titulo": "Orwell: 2+2=5",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/uPmcGluW7QIYOBrr86uOxspBRfQ.jpg",
+    "posterError": "",
+    "sinopsis": "",
+    "generos": [
+      "documentary"
+    ],
+    "director": "Raoul Peck",
+    "reparto": [
+      "Damian Lewis",
+      "George Orwell",
+      "George W. Bush",
+      "Viktor Orbán",
+      "Colin Powell",
+      "Iósif Stalin",
+      "Malcolm X",
+      "Ernest Hemingway"
+    ],
+    "duracion": "1h 59m",
+    "trailer": "acKIDBKyx9c",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1098534",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1098534"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "804150",
+    "tipo": "movie",
+    "titulo": "Oso vicioso",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/yGCpehozPDlaczL4Fas1d01mfAH.jpg",
+    "posterError": "",
+    "sinopsis": "Inspirado en hechos reales ocurridos en Kentucky en 1985, donde un oso negro de 80 Kilos ingirió 40 Kilogramos de cocaína pura.",
+    "generos": [
+      "thriller",
+      "comedy",
+      "crime"
+    ],
+    "director": "Elizabeth Banks",
+    "reparto": [
+      "Keri Russell",
+      "Alden Ehrenreich",
+      "O'Shea Jackson Jr.",
+      "Ray Liotta",
+      "Isiah Whitlock Jr.",
+      "Brooklynn Prince",
+      "Christian Convery",
+      "Margo Martindale"
+    ],
+    "duracion": "1h 35m",
+    "trailer": "CvYGl5BESEI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/804150",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/804150"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "516729",
     "tipo": "movie",
     "titulo": "Paddington: Aventura en la selva",
@@ -105,6 +585,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/840705"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "864692",
+    "tipo": "movie",
+    "titulo": "Pathaan",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/7eHEN70MD6HfpBGYny8O2RxxYcD.jpg",
+    "posterError": "",
+    "sinopsis": "Un soldado atrapado por los enemigos y dado por muerto regresa para completar su misión, acompañado de viejos compañeros y enemigos.",
+    "generos": [
+      "action",
+      "adventure",
+      "thriller"
+    ],
+    "director": "Siddharth Anand",
+    "reparto": [
+      "Shah Rukh Khan",
+      "Deepika Padukone",
+      "John Abraham",
+      "Dimple Kapadia",
+      "Ashutosh Rana",
+      "Prakash Belawadi",
+      "Manish Wadhwa",
+      "Akash Bhatija",
+      "Shaji Choudhary"
+    ],
+    "duracion": "2h 26m",
+    "trailer": "yswBxKPFSvA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/864692",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/864692"
       }
     ],
     "reproductor": "playlatin"
@@ -1112,6 +1630,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "649609",
+    "tipo": "movie",
+    "titulo": "Renfield",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5dRS9I4zAxsUm3za9dg1nFDDwoO.jpg",
+    "posterError": "",
+    "sinopsis": "En este moderno y monstruoso relato sobre el fiel ayudante de Drácula, Renfield se ve obligado a procurarle víctimas a su amo y hacer todo aquello que este le ordene, por inmoral que sea. Pero ahora, tras siglos de servidumbre, Renfield está listo para descubrir si hay vida lejos de la alargada sombra del Príncipe de las Tinieblas. ¿El problema? Que no sabe cómo romper esa relación de dependencia.",
+    "generos": [
+      "comedy",
+      "fantasy",
+      "horror"
+    ],
+    "director": "Chris McKay",
+    "reparto": [
+      "Nicholas Hoult",
+      "Nicolas Cage",
+      "Awkwafina",
+      "Ben Schwartz",
+      "Shohreh Aghdashloo",
+      "Brandon Scott Jones",
+      "Adrian Martinez",
+      "Camille Chen",
+      "Bess Rous"
+    ],
+    "duracion": "1h 33m",
+    "trailer": "wafH1UjK85U",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/649609",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/649609"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1208348",
     "tipo": "movie",
     "titulo": "Rental Family (Familia de alquiler)",
@@ -1144,6 +1700,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1208348"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "866463",
+    "tipo": "movie",
+    "titulo": "Reptiles",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/1x0d4S5rWsnzXHEI7ddThaQeLmQ.jpg",
+    "posterError": "",
+    "sinopsis": "Un intrépido detective descubre una compleja red de engaños mientras indaga en la verdad que se esconde tras el brutal asesinato de una joven agente inmobiliaria.",
+    "generos": [
+      "crime",
+      "mystery",
+      "thriller",
+      "drama"
+    ],
+    "director": "Grant Singer",
+    "reparto": [
+      "Benicio del Toro",
+      "Justin Timberlake",
+      "Alicia Silverstone",
+      "Michael Pitt",
+      "Ato Essandoh",
+      "Domenick Lombardozzi",
+      "Karl Glusman",
+      "Matilda Lutz"
+    ],
+    "duracion": "2h 16m",
+    "trailer": "KS1cNkZ9o1U",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/866463",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/866463"
       }
     ],
     "reproductor": "playlatin"
@@ -1219,6 +1813,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/878608"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "762430",
+    "tipo": "movie",
+    "titulo": "Retribution",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/sf8bmlofyWyRaaaWC9gR79It8qO.jpg",
+    "posterError": "",
+    "sinopsis": "Un ejecutivo de un banco recibe, mientras conduce a sus hijos a la escuela, una amenaza de bomba dentro de su auto, el cual explotará si se detienen o salen del vehículo antes de conseguir una elevada suma de dinero. Remake de la película española de 2015 \"El Desconocido\".",
+    "generos": [
+      "thriller",
+      "action",
+      "adventure"
+    ],
+    "director": "Nimród Antal",
+    "reparto": [
+      "Liam Neeson",
+      "Lilly Aspell",
+      "Jack Champion",
+      "Matthew Modine",
+      "Noma Dumezweni",
+      "Embeth Davidtz",
+      "Arian Moayed",
+      "Emily Kusche",
+      "Luca Márkus"
+    ],
+    "duracion": "1h 31m",
+    "trailer": "c9km_qQfBiA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/762430",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/762430"
       }
     ],
     "reproductor": "playlatin"
@@ -3238,6 +3870,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1089654",
+    "tipo": "movie",
+    "titulo": "Treinta mil millas de Chang'an",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/iAy5mLr2hG4PpUex7VUR7yzXmWb.jpg",
+    "posterError": "",
+    "sinopsis": "A few years after the Anshi Rebellion, Tang dynasty military commander Gao Shi suffers a defeat in a battle threatening Chang'an. Trapped in the besieged city, he recalls his lifelong friendship with the acclaimed poet Li Bai.",
+    "generos": [
+      "animation",
+      "history"
+    ],
+    "director": "Xie Junwei",
+    "reparto": [
+      "Yang Tianxiang",
+      "Ling Zhenhe",
+      "Junquan Wu",
+      "Xuan Xiaoming",
+      "Lu Lifeng",
+      "Sun Lulu",
+      "Liu Xiaoyu",
+      "Lu Xiran",
+      "Li Shimeng"
+    ],
+    "duracion": "2h 48m",
+    "trailer": "ecDlMymLt6E",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1089654",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1089654"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "901362",
     "tipo": "movie",
     "titulo": "Trolls 3: Todos juntos",
@@ -3871,6 +4540,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/912649"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "912908",
+    "tipo": "movie",
+    "titulo": "Vida perra",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bLEvem4noAw83zoLRaSyeQEYQ2o.jpg",
+    "posterError": "",
+    "sinopsis": "Dicen que el perro es el mejor amigo del hombre, pero ¿qué pasa cuando el humano en cuestión es un malnacido? En tal caso, puede que se merezca sufrir una dulce y perruna venganza. Reggie, un border terrier ingenuo y optimista hasta la médula, acaba abandonado en las despiadadas calles de la ciudad por su despreciable dueño, Doug, totalmente convencido de que todo ha sido un malentendido y que su adorado compañero de vida nunca se desentendería así de él.",
+    "generos": [
+      "comedy",
+      "adventure"
+    ],
+    "director": "Josh Greenbaum",
+    "reparto": [
+      "Will Ferrell",
+      "Jamie Foxx",
+      "Isla Fisher",
+      "Randall Park",
+      "Will Forte",
+      "Brett Gelman",
+      "Rob Riggle",
+      "Josh Gad",
+      "Sofía Vergara"
+    ],
+    "duracion": "1h 33m",
+    "trailer": "DpqtCHaGE9I",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/912908",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/912908"
       }
     ],
     "reproductor": "playlatin"
