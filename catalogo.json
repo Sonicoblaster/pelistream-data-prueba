@@ -258,6 +258,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1284460",
+    "tipo": "movie",
+    "titulo": "Alpha",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/9kPxIXNWUBO5ff98XVVUMecuPlM.jpg",
+    "posterError": "",
+    "sinopsis": "Alpha, de 13 años, es una adolescente con problemas que vive sola con su madre. Su mundo se derrumba el día que llega a casa de la escuela con un tatuaje en el brazo.",
+    "generos": [
+      "horror",
+      "drama",
+      "science fiction"
+    ],
+    "director": "Julia Ducournau",
+    "reparto": [
+      "Mélissa Boros",
+      "Tahar Rahim",
+      "Golshifteh Farahani",
+      "Emma Mackey",
+      "Finnegan Oldfield",
+      "Louai El Amrousy",
+      "Ambrine Trigo Ouaked",
+      "Zohra Benbetka",
+      "Fadila Belkebla"
+    ],
+    "duracion": "2h 8m",
+    "trailer": "QzGz6ExwbDg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1284460",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1284460"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1087891",
     "tipo": "movie",
     "titulo": "Amateur",
@@ -480,6 +518,80 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/804370"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1422227",
+    "tipo": "movie",
+    "titulo": "Aşk Sadece Bir An",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/rwiMs8Lr6FAjvXEiQzTJyxLqZee.jpg",
+    "posterError": "",
+    "sinopsis": "A young man and woman from very different backgrounds fall in love but their relationship faces obstacles from his troubled past and her overprotective parents.",
+    "generos": [
+      "romance",
+      "drama"
+    ],
+    "director": "Mustafa Kotan",
+    "reparto": [
+      "Emirhan Çakal",
+      "Nilsu Berfin Aktaş",
+      "Tuba Ünsal",
+      "Tuana Naz Tiryaki",
+      "Emre Kınay",
+      "Burcu Kara",
+      "Gonca Vuslateri",
+      "Teoman",
+      "Nazlı Yağcı"
+    ],
+    "duracion": "1h 52m",
+    "trailer": "OQhW9ctODLo",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1422227",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1422227"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1466115",
+    "tipo": "movie",
+    "titulo": "Aunque nuestro amor se desvanezca esta noche",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lawtchSE4FQch7kNTA5OiMTZ4F3.jpg",
+    "posterError": "",
+    "sinopsis": "Una alumna de instituto despierta cada día sin recuerdos del día anterior. Al empezar a salir con un compañero tímido, su historia de amor se renueva con cada amanecer.",
+    "generos": [
+      "romance",
+      "drama"
+    ],
+    "director": "Kim Hye-young",
+    "reparto": [
+      "Choo Young-woo",
+      "Shin Sia",
+      "Cho Yu-jung",
+      "Jin Ho-eun",
+      "Cho Han-chul",
+      "Lee Gyeong-hwa",
+      "Ryu Sun-gyu",
+      "Moon Jeong-hyeon",
+      "Park Jae-hyeon"
+    ],
+    "duracion": "1h 46m",
+    "trailer": "rjAs9Ks-3V0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1466115",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1466115"
       }
     ],
     "reproductor": "playlatin"
@@ -780,6 +892,82 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/991494"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1272149",
+    "tipo": "movie",
+    "titulo": "Bridget Jones: Loca por él",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/9K4xBef7N7YZTnke23FiNTHBGNU.jpg",
+    "posterError": "",
+    "sinopsis": "Bridget está sola después de enviudar hace cuatro años y se encuentra en una especie de limbo emocional mientras cuida a los niños con la ayuda de sus mejores amigos y de un antiguo amante, Daniel Cleaver. Presionada por su familia urbana, Bridget se siente obligada a interesarse por la vida y el amor.",
+    "generos": [
+      "romance",
+      "comedy",
+      "drama"
+    ],
+    "director": "Michael Morris",
+    "reparto": [
+      "Renée Zellweger",
+      "Chiwetel Ejiofor",
+      "Leo Woodall",
+      "Hugh Grant",
+      "Jim Broadbent",
+      "Gemma Jones",
+      "Colin Firth",
+      "Sarah Solemani",
+      "Josette Simon"
+    ],
+    "duracion": "2h 4m",
+    "trailer": "o6F5Mnm9sNM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1272149",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1272149"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1296404",
+    "tipo": "movie",
+    "titulo": "Buenas noticias",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/zER9LQ7bWpuMRxtVeZ4toDc7PnM.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando unos secuestradores toman un avión japonés y exigen volar a Pionyang, un enigmático estratega idea un disparatado plan para desviar el vuelo a Seúl.",
+    "generos": [
+      "thriller",
+      "comedy",
+      "history"
+    ],
+    "director": "Byun Sung-hyun",
+    "reparto": [
+      "Sul Kyung-gu",
+      "Hong Kyung",
+      "Ryoo Seung-bum",
+      "Takayuki Yamada",
+      "Kippei Shiina",
+      "Kim Seung-oh",
+      "Show Kasamatsu",
+      "Nairu Yamamoto",
+      "Jeon Do-yeon"
+    ],
+    "duracion": "2h 16m",
+    "trailer": "YkyzNk-UJ4o",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1296404",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1296404"
       }
     ],
     "reproductor": "playlatin"
@@ -1345,6 +1533,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1127110",
+    "tipo": "movie",
+    "titulo": "Diablo",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/uFQduVyYIinJy3eLjozgfl6Xtcn.jpg",
+    "posterError": "",
+    "sinopsis": "Kris Chaney (Adkins), tras salir de la cárcel, se embarca en una peligrosa misión para cumplir una vieja promesa, pero se encuentra en peligro cuando secuestra a Elisa, la hija de un poderoso gángster. Su padre, Vincent, hace un llamamiento a todo el submundo criminal para traerla de vuelta con vida. El Corvo (Zaror), un asesino psicópata, se une a la caza no por el dinero, sino por su propia venganza contra la familia de Vincent. Kris deberá eludir tanto al poderoso padre de Elisa como a un despiadado asesino empeñado en vengarse para vivir lo suficiente como para contarle a Elisa toda la historia que le ha sido ocultada.",
+    "generos": [
+      "action",
+      "thriller",
+      "crime"
+    ],
+    "director": "Ernesto Díaz Espinoza",
+    "reparto": [
+      "Scott Adkins",
+      "Marko Zaror",
+      "Alanna de la Rossa",
+      "Lucho Velasco",
+      "Diana Hoyos",
+      "María del Rosario",
+      "Jason Gurvitz",
+      "Jaime Correa",
+      "Hedras Urrego"
+    ],
+    "duracion": "1h 31m",
+    "trailer": "CG-LZ82KSLM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1127110",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1127110"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1033148",
     "tipo": "movie",
     "titulo": "Die My Love",
@@ -1789,6 +2015,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1491902",
+    "tipo": "movie",
+    "titulo": "El especialista",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ubnXDotXftQh8cCOm2vkuKrnovn.jpg",
+    "posterError": "",
+    "sinopsis": "Tras escapar por los pelos de un atentado mortal contra su vida, un despiadado asesino a sueldo traiciona a su banda en un esfuerzo por encontrar el perdón, pero acaba convirtiéndose él mismo en un objetivo.",
+    "generos": [
+      "action",
+      "thriller"
+    ],
+    "director": "Wych Kaosayananda",
+    "reparto": [
+      "Jack Kesy",
+      "Peter Weller",
+      "Tristin Mays",
+      "Kane Kosugi",
+      "Steve Bastoni",
+      "Tofan Pirani",
+      "Bear Williams",
+      "Elliott Allison",
+      "Carlo Natale"
+    ],
+    "duracion": "1h 28m",
+    "trailer": "ttIWwPJUGDI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1491902",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1491902"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1101383",
     "tipo": "movie",
     "titulo": "El final de Oak Street",
@@ -1859,6 +2122,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/982843"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "986097",
+    "tipo": "movie",
+    "titulo": "El mejor",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/uXE0bHBNY3TL932JhiQJscxnJya.jpg",
+    "posterError": "",
+    "sinopsis": "Cameron Cade es un quarterback en ciernes que ha dedicado su vida al fútbol americano. En vísperas del campeonato anual de fútbol americano profesional, Cam es atacado por un hincha y sufre un traumatismo cerebral que podría poner fin a su carrera. Justo cuando todo parece perdido, Cam recibe un salvavidas cuando su héroe, Isaiah White, un legendario quarterback se ofrece a entrenar a Cam. Pero a medida que el entrenamiento de Cam se acelera, el carisma de Isaiah comienza a cuajar en algo más oscuro, enviando a su protegido a un agujero desorientador que puede costarle más de lo que jamás esperó.",
+    "generos": [
+      "horror",
+      "mystery",
+      "thriller"
+    ],
+    "director": "Justin Tipping",
+    "reparto": [
+      "Tyriq Withers",
+      "Marlon Wayans",
+      "Julia Fox",
+      "Tim Heidecker",
+      "Jim Jefferies",
+      "Maurice Greene",
+      "Indira G. Wilson",
+      "Geron McKinley",
+      "Heather Lynn Harris"
+    ],
+    "duracion": "1h 36m",
+    "trailer": "ffxhxo7zRQ8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/986097",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/986097"
       }
     ],
     "reproductor": "playlatin"
@@ -2936,6 +3237,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1539104",
+    "tipo": "movie",
+    "titulo": "JUJUTSU KAISEN: Ejecución",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/a4QuZ6oW71zCpwVW08u3fHBxc6E.jpg",
+    "posterError": "",
+    "sinopsis": "Durante Halloween en Shibuya, un misterioso velo atrapa a la multitud dentro del distrito. Como consecuencia, diez colonias japonesas se convierten en zonas dominadas por maldiciones.",
+    "generos": [
+      "animation",
+      "action",
+      "fantasy"
+    ],
+    "director": "Shota Goshozono",
+    "reparto": [
+      "Junya Enoki",
+      "Megumi Ogata",
+      "Koji Yusa",
+      "Daisuke Namikawa",
+      "Yuma Uchida",
+      "Asami Seto",
+      "Kenjiro Tsuda",
+      "Subaru Kimura"
+    ],
+    "duracion": "1h 28m",
+    "trailer": "HtaLUoc_sUY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1539104",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1539104"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1260649",
     "tipo": "movie",
     "titulo": "Jumanji: Mundo abierto",
@@ -3751,6 +4089,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "842924",
+    "tipo": "movie",
+    "titulo": "La vida de Chuck",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6AlCVmiM7k6HsJIKWaIiJ75wcLe.jpg",
+    "posterError": "",
+    "sinopsis": "Inspirado en un relato de Stephen King, narra tres episodios vinculados al personaje Charles Krantz, siguiendo un orden inverso: desde su fallecimiento a los 39 años debido a un tumor cerebral, hasta su niñez en una casa que se creía embrujada.",
+    "generos": [
+      "drama",
+      "fantasy"
+    ],
+    "director": "Mike Flanagan",
+    "reparto": [
+      "Tom Hiddleston",
+      "Benjamin Pajak",
+      "Nick Offerman",
+      "Chiwetel Ejiofor",
+      "Karen Gillan",
+      "Mia Sara",
+      "Mark Hamill",
+      "Annalise Basso"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "s9obguLzHdw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/842924",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/842924"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "846422",
     "tipo": "movie",
     "titulo": "La vieja guardia 2",
@@ -4497,6 +4871,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1304434",
+    "tipo": "movie",
+    "titulo": "Nadie",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mCa8Pb4L0X56gxV1sIQkLJ2RKz0.jpg",
+    "posterError": "",
+    "sinopsis": "El pequeño demonio cerdo decidió abandonar la Montaña Langlang y formar un equipo de base con el demonio sapo, el demonio comadreja y el demonio gorila, para emprender el viaje hacia el oeste.",
+    "generos": [
+      "animation",
+      "adventure",
+      "fantasy",
+      "comedy"
+    ],
+    "director": "Yu Shui",
+    "reparto": [
+      "Chen Ziping",
+      "Lu Yang",
+      "Dong Wenliang",
+      "Liu Cong",
+      "Lin Qiang",
+      "Zhang Wentian",
+      "Li Meng",
+      "Chen Zhe"
+    ],
+    "duracion": "1h 58m",
+    "trailer": "XmpXSsyqPjI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1304434",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1304434"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1007734",
     "tipo": "movie",
     "titulo": "Nadie 2",
@@ -4870,6 +5282,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1159206",
+    "tipo": "movie",
+    "titulo": "Padre, madre, hermana, hermano",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/iLwZuafLq8WmM9xJjS2T9YXZvc.jpg",
+    "posterError": "",
+    "sinopsis": "Tres historias separadas sobre relaciones distantes entre hijos adultos y sus padres. Cada una de las tres partes tiene lugar en la actualidad, y en un país diferente. \"El Padre\" está ambientado en el noreste de Estados Unidos, \"La Madre\" en Dublín, Irlanda y \"La Hermana Hermano\" en París (Francia). La película es una serie de estudios de personajes, tranquilos, observacionales y sin prejuicios. Una comedia, pero entretejida con hilos de melancolía.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Jim Jarmusch",
+    "reparto": [
+      "Tom Waits",
+      "Adam Driver",
+      "Mayim Bialik",
+      "Charlotte Rampling",
+      "Cate Blanchett",
+      "Vicky Krieps",
+      "Sarah Greene",
+      "Lillah Indya Moore",
+      "Luka Sabbat"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "qWHvDZ_xxgI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1159206",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1159206"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1291608",
     "tipo": "movie",
     "titulo": "Patriotismo",
@@ -4908,6 +5356,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1287141",
+    "tipo": "movie",
+    "titulo": "Pillion",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/Aq74ZdHg3kGvjEUyZP68rOTUzep.jpg",
+    "posterError": "",
+    "sinopsis": "Colin, un hombre introvertido, se queda prendado de Ray, el carismático y atractivo líder de una banda de moteros que le toma como sumiso, dinamitando su rutina y cambiándole la vida.",
+    "generos": [
+      "romance",
+      "drama",
+      "comedy"
+    ],
+    "director": "Harry Lighton",
+    "reparto": [
+      "Harry Melling",
+      "Alexander Skarsgård",
+      "Lesley Sharp",
+      "Douglas Hodge",
+      "Jake Shears",
+      "Mat Hill",
+      "Nick Figgis",
+      "Zoe Engerer",
+      "Jake Sharp"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "KPx0vkkCamE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1287141",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1287141"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "936108",
     "tipo": "movie",
     "titulo": "Pitufos",
@@ -4941,6 +5427,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/936108"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1363123",
+    "tipo": "movie",
+    "titulo": "Plan en familia 2",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/sxoN17pPyL6SiqD8F6DXmTPILwJ.jpg",
+    "posterError": "",
+    "sinopsis": "Dan ha dejado atrás su pasado como asesino y lo único que quiere esta Navidad es pasar tiempo de calidad con sus hijos. Pero, al ver que su hija tiene otros planes, organiza un viaje familiar a Londres... y los pone a todos en la mira de un enemigo inesperado.",
+    "generos": [
+      "action",
+      "comedy"
+    ],
+    "director": "Simon Cellan Jones",
+    "reparto": [
+      "Mark Wahlberg",
+      "Michelle Monaghan",
+      "Kit Harington",
+      "Zoe Colletti",
+      "Van Crosby",
+      "Theodore Lindsey",
+      "Peter Lindsey",
+      "Reda Elazouar"
+    ],
+    "duracion": "1h 46m",
+    "trailer": "dqolYtJGuf4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1363123",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1363123"
       }
     ],
     "reproductor": "playlatin"
@@ -5755,6 +6277,45 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1119090",
+    "tipo": "movie",
+    "titulo": "Soy Frankelda",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bp7TxHXrUlTfCIiA0z2pdkX9X56.jpg",
+    "posterError": "",
+    "sinopsis": "Frankelda, una decidida escritora mexicana del siglo XIX, viaja a su subconsciente para enfrentarse a los monstruos sobre los que ha escrito. Guiada por un príncipe atormentado, deberá restablecer el equilibrio entre ficción y realidad antes de que sea demasiado tarde.",
+    "generos": [
+      "animation",
+      "fantasy",
+      "horror",
+      "adventure",
+      "family"
+    ],
+    "director": "Arturo Ambriz",
+    "reparto": [
+      "Mireya Mendoza",
+      "Arturo Mercado Jr.",
+      "Luis Leonardo Suarez",
+      "Gaby Cárdenas",
+      "Beto Castillo",
+      "Magda Giner",
+      "Carlos Segundo",
+      "Idzi Dutkiewicz"
+    ],
+    "duracion": "1h 44m",
+    "trailer": "diRwnGRr-Ko",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1119090",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1119090"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "969681",
     "tipo": "movie",
     "titulo": "Spider-Man: Brand New Day",
@@ -5865,6 +6426,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1263256",
+    "tipo": "movie",
+    "titulo": "Terminagolf 2",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/utIg6Vghn65A7rz8tH9ItHUuCzU.jpg",
+    "posterError": "",
+    "sinopsis": "Happy, ya retirado del golf profesional, regresa al circuito no por gloria sino para financiar la escuela de danza de su hija, Viena.",
+    "generos": [
+      "comedy"
+    ],
+    "director": "Kyle Newacheck",
+    "reparto": [
+      "Adam Sandler",
+      "Julie Bowen",
+      "Christopher McDonald",
+      "Benny Safdie",
+      "Ben Stiller",
+      "Bad Bunny",
+      "John Daly",
+      "Dennis Dugan",
+      "Haley Joel Osment"
+    ],
+    "duracion": "1h 58m",
+    "trailer": "5UdZWEp9ghI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1263256",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1263256"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1124620",
     "tipo": "movie",
     "titulo": "The Monkey",
@@ -5940,6 +6537,41 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1580198",
+    "tipo": "movie",
+    "titulo": "There Was Dog Sirko",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lnfPWVBOrrWvtZ5BFd1Bt8KTuex.jpg",
+    "posterError": "",
+    "sinopsis": "The story of a family that accidentally finds itself caught up in a farcical series of Christmas adventures together with a dog named Sirko and a wolf pack.",
+    "generos": [
+      "comedy"
+    ],
+    "director": "Vasyl Baidak",
+    "reparto": [
+      "Oleksii Zavgorodnii",
+      "Kateryna Pavlenko",
+      "Dasha Kubik",
+      "Volodymyr Dantes",
+      "Misha Pravylnyi",
+      "Vitalii Kozlovskyi",
+      "Danielle Zayushkina",
+      "Іван Люленов"
+    ],
+    "duracion": "",
+    "trailer": "",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1580198",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1580198"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "986056",
     "tipo": "movie",
     "titulo": "Thunderbolts*",
@@ -5972,6 +6604,45 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/986056"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "324544",
+    "tipo": "movie",
+    "titulo": "Tierras perdidas",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/sLDxndoqFWwJEq7iEdYQBzPjUDQ.jpg",
+    "posterError": "",
+    "sinopsis": "Basada en el relato de George R. R. Martin. Una reina (Amara Okereke), desesperada por encontrar la felicidad en el amor, envía a la poderosa bruja Gray Alys (Milla Jovovich) a las Tierras Perdidas, en busca de un poder mágico que permite a una persona transformarse en un hombre lobo. Con el misterioso cazador Boyce (Dave Bautista), que la apoya en la lucha contra criaturas oscuras y despiadadas, Gray deambula por un mundo inquietante y peligroso. Pero solo ella sabe que, cada deseo que se concede, tiene consecuencias inimaginables.",
+    "generos": [
+      "action",
+      "adventure",
+      "fantasy",
+      "horror"
+    ],
+    "director": "Paul W. S. Anderson",
+    "reparto": [
+      "Milla Jovovich",
+      "Dave Bautista",
+      "Arly Jover",
+      "Amara Okereke",
+      "Fraser James",
+      "Simon Lööf",
+      "Deirdre Mullins",
+      "Sebastian Stankiewicz",
+      "Tue Lunding"
+    ],
+    "duracion": "1h 41m",
+    "trailer": "CMyrp5Vk3mU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/324544",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/324544"
       }
     ],
     "reproductor": "playlatin"
@@ -6085,6 +6756,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/533533"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1356670",
+    "tipo": "movie",
+    "titulo": "Turno de guardia",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/okuH6MbmpjdBE5CvuI26hLXM5AT.jpg",
+    "posterError": "",
+    "sinopsis": "La enfermera Floria ejerce su profesión con pasión y rigor. Incluso en medio del caos escucha siempre a sus pacientes y acude de inmediato a las urgencias… O casi siempre, porque la realidad cotidiana resulta a menudo imprevisible. Ese día falta una compañera en una planta completa y con demasiados pacientes, por lo que a medida que avanza el turno, Floria se enfrenta cada vez más a una lucha desesperada contra el tiempo.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Petra Biondina Volpe",
+    "reparto": [
+      "Leonie Benesch",
+      "Alireza Bayram",
+      "Jürg Plüss",
+      "Jasmin Mattei",
+      "Lale Yavaş",
+      "Andreas Beutler",
+      "Urs Bihler",
+      "Sonja Riesen",
+      "Ali Kandas"
+    ],
+    "duracion": "1h 32m",
+    "trailer": "rWdQQPrWhdE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1356670",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1356670"
       }
     ],
     "reproductor": "playlatin"
@@ -6492,6 +7199,34 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1078605"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1494809",
+    "tipo": "movie",
+    "titulo": "Weeping Rocks",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/hC2QioP4gONeWzEE4sGuP0ekMqN.jpg",
+    "posterError": "",
+    "sinopsis": "Weeping Rocks follows Art, an entomologist nearing the end of his life, who has spent over five decades walking the same ten trails counting butterflies. His eccentric practice has uncovered patterns of environmental decline that went unnoticed for years. As time reshapes the landscape and species fade, Art’s journey becomes a meditation on mortality, change, and the beauty of what remains.",
+    "generos": [
+      "documentary"
+    ],
+    "director": "Kārlis Bergs",
+    "reparto": [
+      "Art Shapiro"
+    ],
+    "duracion": "1h 28m",
+    "trailer": "AqfHTfz9grg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1494809",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1494809"
       }
     ],
     "reproductor": "playlatin"
