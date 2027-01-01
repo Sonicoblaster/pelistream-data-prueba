@@ -77,6 +77,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "83533",
+    "tipo": "movie",
+    "titulo": "Avatar: Fuego y ceniza",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/iMjnP3eEbigNbjJy5uvcLtQXap1.jpg",
+    "posterError": "",
+    "sinopsis": "Jake Sully y Neytiri enfrentan una nueva amenaza en Pandora: los Ash People, una tribu Na'vi violenta y sedienta de poder, liderada por la implacable Varang. Tras la devastadora guerra contra la RDA y la pérdida de su hijo mayor, la familia de Jake deberá luchar por su supervivencia y el futuro de Pandora en un conflicto que llevará a los personajes a sus límites emocionales y físicos. Con nuevos y antiguos aliados, esta épica visual y emocional redefine el destino de un mundo al borde del abismo.",
+    "generos": [
+      "science fiction",
+      "adventure",
+      "fantasy"
+    ],
+    "director": "James Cameron",
+    "reparto": [
+      "Sam Worthington",
+      "Zoe Saldaña",
+      "Sigourney Weaver",
+      "Stephen Lang",
+      "Oona Chaplin",
+      "Jack Champion",
+      "Kate Winslet",
+      "Cliff Curtis",
+      "Joel David Moore"
+    ],
+    "duracion": "3h 18m",
+    "trailer": "bf38f_JINyw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/83533",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/83533"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1083381",
     "tipo": "movie",
     "titulo": "Backrooms",
@@ -151,6 +189,81 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "822119",
+    "tipo": "movie",
+    "titulo": "Capitán América: Brave New World",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/j7QbUVvN9qY4ygqDKgWA9dnuEo0.jpg",
+    "posterError": "",
+    "sinopsis": "Tras reunirse con el recién elegido presidente de los EE. UU., Thaddeus Ross, Sam se encuentra en medio de un incidente internacional. Debe descubrir el motivo que se esconde tras un perverso complot global, antes de que su verdadero artífice enfurezca al mundo entero.",
+    "generos": [
+      "action",
+      "thriller",
+      "science fiction"
+    ],
+    "director": "Julius Onah",
+    "reparto": [
+      "Anthony Mackie",
+      "Harrison Ford",
+      "Danny Ramirez",
+      "Shira Haas",
+      "Tim Blake Nelson",
+      "Carl Lumbly",
+      "Giancarlo Esposito",
+      "Liv Tyler"
+    ],
+    "duracion": "1h 59m",
+    "trailer": "S1rK531kI_8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/822119",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/822119"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1218925",
+    "tipo": "movie",
+    "titulo": "Chainsaw Man - La película: El arco de Reze",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
+    "posterError": "",
+    "sinopsis": "Denji trabajaba como cazador de demonios para la yakuza, tratando de saldar la deuda que había heredado de sus padres, pero la yakuza lo traicionó y lo mató. Antes de perder el conocimiento, Pochita, el perro-demonio motosierra de Denji, hizo un trato con él y le salvó la vida. Así se fusionaron, creando al imparable Chainsaw Man. Ahora, en medio de una brutal guerra entre demonios, cazadores y enemigos secretos, una misteriosa chica llamada Reze irrumpe en su mundo y Denji se enfrenta a su batalla más mortífera, impulsado por el amor, en un mundo donde la supervivencia no conoce reglas.",
+    "generos": [
+      "animation",
+      "action",
+      "romance",
+      "fantasy"
+    ],
+    "director": "Tatsuya Yoshihara",
+    "reparto": [
+      "Kikunosuke Toya",
+      "Shiori Izawa",
+      "Tomori Kusunoki",
+      "Reina Ueda",
+      "Shogo Sakata",
+      "Fairouz Ai",
+      "Karin Takahashi",
+      "Natsuki Hanae"
+    ],
+    "duracion": "1h 40m",
+    "trailer": "SBmVtr3_pu4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1218925",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1218925"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1400940",
     "tipo": "movie",
     "titulo": "Clayface",
@@ -219,6 +332,45 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1585239"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1087192",
+    "tipo": "movie",
+    "titulo": "Cómo entrenar a tu dragón",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
+    "posterError": "",
+    "sinopsis": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
+    "generos": [
+      "fantasy",
+      "family",
+      "action",
+      "adventure"
+    ],
+    "director": "Dean DeBlois",
+    "reparto": [
+      "Mason Thames",
+      "Nico Parker",
+      "Gerard Butler",
+      "Nick Frost",
+      "Gabriel Howell",
+      "Julian Dennison",
+      "Bronwyn James",
+      "Harry Trevaldwyn",
+      "Murray McArthur"
+    ],
+    "duracion": "2h 5m",
+    "trailer": "EQZ2goKveoQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1087192",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1087192"
       }
     ],
     "reproductor": "playlatin"
@@ -441,6 +593,120 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1419406",
+    "tipo": "movie",
+    "titulo": "Escuadrón letal",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ftBCLqEhDvgKRcux0fk5TriVhMD.jpg",
+    "posterError": "",
+    "sinopsis": "Unos astutos y traicioneros ladrones desafian a la Policía Judicial de Macao. La Policía, que se encontraba en una dura batalla, invita de nuevo al experto en rastreo Huang De Zhong, retirado desde hace muchos años, a unir fuerzas con la joven élite del Departamento de Investigación Criminal de la Policía Judicial. Bajo la colisión de las técnicas tradicionales de rastreo y la alta tecnología, la policía y los criminales luchan con ingenio y valentía, y se lanzan a un duelo entre el bien y el mal parecido al juego del gato y el ratón.",
+    "generos": [
+      "action",
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "director": "Larry Yang Zi",
+    "reparto": [
+      "Jackie Chan",
+      "Zhang Zifeng",
+      "Tony Leung Ka-fai",
+      "Ci Sha",
+      "JUN",
+      "Zhou Zhengjie",
+      "Wang Ziyi",
+      "Lang Yueting",
+      "Lin Qiunan"
+    ],
+    "duracion": "2h 22m",
+    "trailer": "dDuzTlur3NU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1419406",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1419406"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "911430",
+    "tipo": "movie",
+    "titulo": "F1 la película",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/xq3AcnU8FF4GoBTMf2Y9pqBqdfu.jpg",
+    "posterError": "",
+    "sinopsis": "El mítico piloto Sonny Hayes vuelve de su retiro, persuadido para liderar un equipo de Fórmula 1 en apuros y guiar a su joven promesa, en busca de una nueva oportunidad de éxito.",
+    "generos": [
+      "action",
+      "drama"
+    ],
+    "director": "Joseph Kosinski",
+    "reparto": [
+      "Brad Pitt",
+      "Damson Idris",
+      "Javier Bardem",
+      "Kerry Condon",
+      "Tobias Menzies",
+      "Kim Bodnia",
+      "Sarah Niles",
+      "Will Merrick",
+      "Joseph Balderrama"
+    ],
+    "duracion": "2h 35m",
+    "trailer": "BuZFpr_l9G4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/911430",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/911430"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1311031",
+    "tipo": "movie",
+    "titulo": "Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lYnhd124Fi3vVYlh6qmItxpGZXd.jpg",
+    "posterError": "",
+    "sinopsis": "El Cuerpo de Cazadores de Demonios se enfrenta a los Doce Kizuki restantes antes de enfrentarse a Muzan en el Castillo del Infinito para derrotarlo de una vez por todas.",
+    "generos": [
+      "animation",
+      "action",
+      "fantasy",
+      "drama"
+    ],
+    "director": "Haruo Sotozaki",
+    "reparto": [
+      "Natsuki Hanae",
+      "Takahiro Sakurai",
+      "Akira Ishida",
+      "Hiro Shimono",
+      "Yoshimasa Hosoya",
+      "Saori Hayami",
+      "Mamoru Miyano",
+      "Reina Ueda"
+    ],
+    "duracion": "2h 35m",
+    "trailer": "2VBpXfRma9c",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1311031",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1311031"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1058424",
     "tipo": "movie",
     "titulo": "Hope",
@@ -629,6 +895,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1368166",
+    "tipo": "movie",
+    "titulo": "La asistenta",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tMEu0gniT4zfcyDF5KMjof0DMog.jpg",
+    "posterError": "",
+    "sinopsis": "Una joven (Sydney Sweeney), con un pasado complicado comienza a trabajar como asistenta en la lujosa casa de los Winchester. A medida que se adentra en la vida de la familia, descubrirá secretos oscuros que pondrán en peligro su seguridad, pero quizá ya sea demasiado tarde... Adaptación de la novela de Freida McFadden.",
+    "generos": [
+      "mystery",
+      "thriller"
+    ],
+    "director": "Paul Feig",
+    "reparto": [
+      "Sydney Sweeney",
+      "Amanda Seyfried",
+      "Brandon Sklenar",
+      "Michele Morrone",
+      "Indiana Elle",
+      "Sarah Cooper",
+      "Elizabeth Perkins",
+      "Amanda Joy Erickson"
+    ],
+    "duracion": "2h 11m",
+    "trailer": "IMrebLqjVVQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1368166",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1368166"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1422041",
     "tipo": "movie",
     "titulo": "La bola negra",
@@ -661,6 +963,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1422041"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "755898",
+    "tipo": "movie",
+    "titulo": "La guerra de los mundos",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fjgSlNGECNgVeMJaOdDAXmGh7ZM.jpg",
+    "posterError": "",
+    "sinopsis": "Will Radford, un destacado analista de ciberseguridad, pasa sus días rastreando posibles amenazas a la seguridad nacional a través de un programa de vigilancia masiva. Un ataque de una entidad desconocida le lleva a cuestionarse si el gobierno le está ocultando algo a él... y al resto del mundo.",
+    "generos": [
+      "science fiction",
+      "thriller"
+    ],
+    "director": "Rich Lee",
+    "reparto": [
+      "Ice Cube",
+      "Eva Longoria",
+      "Clark Gregg",
+      "Iman Benson",
+      "Henry Hunter Hall",
+      "Devon Bostick",
+      "Andrea Savage",
+      "Nicole Pulliam"
+    ],
+    "duracion": "1h 30m",
+    "trailer": "d9erkpdh5o0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/755898",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/755898"
       }
     ],
     "reproductor": "playlatin"
@@ -741,6 +1079,45 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "803796",
+    "tipo": "movie",
+    "titulo": "Las guerreras k-pop",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6EQMqEmdG5HoGe2zT1WwWUMvVhv.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando no están llenando estadios, las superestrellas del K-pop Rumi, Mira y Zoey usan sus poderes secretos para proteger a sus fans de una amenaza sobrenatural.",
+    "generos": [
+      "fantasy",
+      "music",
+      "comedy",
+      "animation"
+    ],
+    "director": "Maggie Kang",
+    "reparto": [
+      "Arden Cho",
+      "May Hong",
+      "Ji-young Yoo",
+      "Ahn Hyo Seop",
+      "Kim Yun-jin",
+      "Ken Jeong",
+      "Lee Byung-hun",
+      "Daniel Dae Kim",
+      "Joel Kim Booster"
+    ],
+    "duracion": "1h 35m",
+    "trailer": "UQfYUYyhw1c",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/803796",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/803796"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1457866",
     "tipo": "movie",
     "titulo": "Las nuevas desventuras de Cliff Booth",
@@ -814,6 +1191,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "617126",
+    "tipo": "movie",
+    "titulo": "Los Cuatro Fantásticos: Primeros pasos",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ckfiXWGEMWrUP53cc6QyHijLlhl.jpg",
+    "posterError": "",
+    "sinopsis": "Con un mundo retrofuturista inspirado en los años 60 como telón de fondo, la Primera Familia de Marvel deberá hacer frente a su mayor desafío hasta la fecha. Obligados a buscar el equilibrio entre su papel de héroes y sus fuertes vínculos familiares, tendrán que defender la Tierra de un hambriento dios espacial llamado Galactus y su intrigante heraldo, Estela Plateada.",
+    "generos": [
+      "science fiction",
+      "adventure",
+      "action"
+    ],
+    "director": "Matt Shakman",
+    "reparto": [
+      "Pedro Pascal",
+      "Vanessa Kirby",
+      "Ebon Moss-Bachrach",
+      "Joseph Quinn",
+      "Ralph Ineson",
+      "Julia Garner",
+      "Paul Walter Hauser",
+      "Natasha Lyonne"
+    ],
+    "duracion": "1h 55m",
+    "trailer": "7K3e0xVBDQ8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/617126",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/617126"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1300968",
     "tipo": "movie",
     "titulo": "Los juegos del hambre: Amanecer en la cosecha",
@@ -846,6 +1260,80 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1300968"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1233413",
+    "tipo": "movie",
+    "titulo": "Los pecadores",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/zdClwqpYQXBSCGGDMdtvsuggwec.jpg",
+    "posterError": "",
+    "sinopsis": "Tratando de dejar atrás sus problemáticas vidas, dos hermanos gemelos regresan a su pueblo natal para empezar de nuevo, solo para descubrir que un mal aún mayor les espera para darles la bienvenida.",
+    "generos": [
+      "horror",
+      "action",
+      "thriller"
+    ],
+    "director": "Ryan Coogler",
+    "reparto": [
+      "Michael B. Jordan",
+      "Hailee Steinfeld",
+      "Miles Caton",
+      "Jack O'Connell",
+      "Wunmi Mosaku",
+      "Jayme Lawson",
+      "Omar Benson Miller",
+      "Delroy Lindo",
+      "Li Jun Li"
+    ],
+    "duracion": "2h 18m",
+    "trailer": "wAxwRnRvGXc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1233413",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1233413"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1317288",
+    "tipo": "movie",
+    "titulo": "Marty Supreme",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mijSU0Rws3tBBbhdE5udxPSaZvF.jpg",
+    "posterError": "",
+    "sinopsis": "Biopic de Marty Reisman, un buscavidas convertido en campeón de ping pong, desde que empezó a jugar por apuestas en Manhattan hasta ganar 22 títulos importantes y convertirse en el más veterano en ganar una competición nacional de deportes de raqueta, con 67 años.",
+    "generos": [
+      "drama",
+      "thriller"
+    ],
+    "director": "Josh Safdie",
+    "reparto": [
+      "Timothée Chalamet",
+      "Gwyneth Paltrow",
+      "Odessa A'zion",
+      "Kevin O'Leary",
+      "Tyler, The Creator",
+      "Fran Drescher",
+      "Abel Ferrara",
+      "Emory Cohen"
+    ],
+    "duracion": "2h 30m",
+    "trailer": "wNQjwR5cCiM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1317288",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1317288"
       }
     ],
     "reproductor": "playlatin"
@@ -888,6 +1376,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "575265",
+    "tipo": "movie",
+    "titulo": "Misión: Imposible - Sentencia final",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mKK7cVNg4mQmKl0Qry9fvr5AqP7.jpg",
+    "posterError": "",
+    "sinopsis": "El agente Ethan Hunt continúa su misión de impedir que Gabriel controle el tecnológicamente omnipotente programa de IA conocido como La Entidad.",
+    "generos": [
+      "action",
+      "thriller",
+      "adventure"
+    ],
+    "director": "Christopher McQuarrie",
+    "reparto": [
+      "Tom Cruise",
+      "Hayley Atwell",
+      "Ving Rhames",
+      "Simon Pegg",
+      "Esai Morales",
+      "Pom Klementieff",
+      "Henry Czerny",
+      "Holt McCallany",
+      "Janet McTeer"
+    ],
+    "duracion": "2h 49m",
+    "trailer": "Zk8gDi2ef9Y",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/575265",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/575265"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1579433",
     "tipo": "movie",
     "titulo": "Misiones cruzadas 2",
@@ -925,6 +1451,45 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "980477",
+    "tipo": "movie",
+    "titulo": "Ne Zha 2",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jz5sGlPGf0cWZ0uJPDc8cSjjFcZ.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando los cuerpos de los dos amigos, Aobing y Nezha, están a punto de ser destruidos, se les permite que sus almas sigan existiendo. Su maestro, Taiyi Zhenren, restaura sus cuerpos con la ayuda de una flor de loto. Después de esto, Nezha parte en busca de enfrentar al Rey Dragón del Mar del Este, Ao Guang.",
+    "generos": [
+      "animation",
+      "action",
+      "fantasy",
+      "adventure"
+    ],
+    "director": "Jiao Zi",
+    "reparto": [
+      "Lu Yanting",
+      "Joseph",
+      "Han Mo",
+      "Chen Hao",
+      "Lu Qi",
+      "Zhang Jiaming",
+      "Yang Wei",
+      "Wang Deshun",
+      "Yu Chen"
+    ],
+    "duracion": "2h 24m",
+    "trailer": "DcPlH91KqDc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/980477",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/980477"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1339713",
     "tipo": "movie",
     "titulo": "Obsession",
@@ -957,6 +1522,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1339713"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1481600",
+    "tipo": "movie",
+    "titulo": "Operation Kabul",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+    "posterError": "",
+    "sinopsis": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
+    "generos": [
+      "action",
+      "history",
+      "drama",
+      "war"
+    ],
+    "director": "Zsombor Dyga",
+    "reparto": [
+      "Gábor Jászberényi",
+      "Blanka Mészáros",
+      "Tamás Borovics",
+      "Dávid Hajmási",
+      "Gusztáv Dietz",
+      "Nóra Trokán",
+      "Marton Mathe",
+      "Zsombor Ertl"
+    ],
+    "duracion": "1h 37m",
+    "trailer": "N7Gu6GUfazA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1481600",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1481600"
       }
     ],
     "reproductor": "playlatin"
@@ -1298,6 +1901,80 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1061474",
+    "tipo": "movie",
+    "titulo": "Superman",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/fvUJb08yatV2b3NUSwuYdQKYoFd.jpg",
+    "posterError": "",
+    "sinopsis": "En un mundo que ha perdido la fe en la bondad, Superman lucha por reconciliar su herencia kryptoniana con los valores humanos que moldearon su carácter. Criado en la Tierra, representa la verdad, la justicia y el estilo americano, pero debe enfrentarse a un mundo cínico que cuestiona sus ideales. Entre el deber de proteger a la humanidad y la búsqueda de su identidad, Superman demuestra que la esperanza y la bondad nunca pasan de moda, incluso en los tiempos más oscuros, inspirando a otros a creer en un futuro mejor.",
+    "generos": [
+      "science fiction",
+      "adventure",
+      "action"
+    ],
+    "director": "James Gunn",
+    "reparto": [
+      "David Corenswet",
+      "Rachel Brosnahan",
+      "Nicholas Hoult",
+      "Edi Gathegi",
+      "Nathan Fillion",
+      "Isabela Merced",
+      "María Gabriela de Faría",
+      "Skyler Gisondo"
+    ],
+    "duracion": "2h 10m",
+    "trailer": "JCl5ohdEtv8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1061474",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1061474"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "986056",
+    "tipo": "movie",
+    "titulo": "Thunderbolts*",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/yDWU8YyFkPnlVY627QXPvct8bz9.jpg",
+    "posterError": "",
+    "sinopsis": "Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados deben embarcarse en una peligrosa misión que les obligará a enfrentarse a los recovecos más oscuros de su pasado.",
+    "generos": [
+      "action",
+      "science fiction",
+      "adventure"
+    ],
+    "director": "Jake Schreier",
+    "reparto": [
+      "Florence Pugh",
+      "Sebastian Stan",
+      "Julia Louis-Dreyfus",
+      "Lewis Pullman",
+      "David Harbour",
+      "Wyatt Russell",
+      "Hannah John-Kamen",
+      "Olga Kurylenko"
+    ],
+    "duracion": "2h 7m",
+    "trailer": "yAlYcQiBuJ0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/986056",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/986056"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1084244",
     "tipo": "movie",
     "titulo": "Toy Story 5",
@@ -1331,6 +2008,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1084244"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1054867",
+    "tipo": "movie",
+    "titulo": "Una batalla tras otra",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/iZ1499F6hYxDxiqioy8oSUaxipG.jpg",
+    "posterError": "",
+    "sinopsis": "Un ex revolucionario, tras años apartado de la lucha, se ve obligado a volver a la acción para enfrentar a viejos enemigos en un ambiente cargado de tensión política, racismo y violencia militar... Adaptación modernizada de la novela 'Vineland', de Thomas Pynchon (1990), sobre los movimientos radicales de los años sesenta.",
+    "generos": [
+      "thriller",
+      "crime",
+      "comedy"
+    ],
+    "director": "Paul Thomas Anderson",
+    "reparto": [
+      "Leonardo DiCaprio",
+      "Sean Penn",
+      "Chase Infiniti",
+      "Benicio del Toro",
+      "Regina Hall",
+      "Teyana Taylor",
+      "Wood Harris",
+      "Tony Goldwyn",
+      "D.W. Moffett"
+    ],
+    "duracion": "2h 42m",
+    "trailer": "b2SSjY1cN7k",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1054867",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1054867"
       }
     ],
     "reproductor": "playlatin"
@@ -1479,6 +2194,45 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1286656"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1084242",
+    "tipo": "movie",
+    "titulo": "Zootrópolis 2",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/4fRdfQPjHiuDSkzaxFAV44k7Iem.jpg",
+    "posterError": "",
+    "sinopsis": "Después de resolver el caso más importante en la historia de Zootrópolis, los policías novatos Judy Hopps y Nick Wilde descubren que su asociación no es tan sólida como pensaban cuando el Jefe Bogo les ordena unirse al programa de consejería \"Compañeros en Crisis\". Pero no pasa mucho tiempo para que su asociación se ponga a prueba al máximo, cuando la llegada de Gary, la serpiente, pone la ciudad patas arriba.",
+    "generos": [
+      "adventure",
+      "animation",
+      "comedy",
+      "mystery",
+      "family"
+    ],
+    "director": "Jared Bush",
+    "reparto": [
+      "Ginnifer Goodwin",
+      "Jason Bateman",
+      "Ke Huy Quan",
+      "Fortune Feimster",
+      "Andy Samberg",
+      "David Strathairn",
+      "Idris Elba",
+      "Shakira"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "IdF95AXgwv0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1084242",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1084242"
       }
     ],
     "reproductor": "playlatin"
