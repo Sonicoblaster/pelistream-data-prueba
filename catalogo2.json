@@ -1,5 +1,715 @@
 [
   {
+    "id": "926393",
+    "tipo": "movie",
+    "titulo": "The Equalizer 3",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/eJKmexmCLwuxOxlAURSMnBVkfmY.jpg",
+    "posterError": "",
+    "sinopsis": "Desde que renunció a su vida como asesino del gobierno, Robert McCall ha luchado para reconciliarse con las cosas horribles que ha hecho en el pasado y encuentra un extraño consuelo en hacer justicia en nombre de los oprimidos. Mientras se encuentra en su casa en el sur de Italia, descubre que sus nuevos amigos están bajo el control de los jefes del crimen local. A medida que los acontecimientos comienzan a complicarse, McCall entiende lo que tiene que hacer, convertirse en el protector de sus amigos enfrentándose a la temida mafia.",
+    "generos": [
+      "action",
+      "thriller",
+      "crime"
+    ],
+    "director": "Antoine Fuqua",
+    "reparto": [
+      "Denzel Washington",
+      "Dakota Fanning",
+      "Eugenio Mastrandrea",
+      "David Denman",
+      "Gaia Scodellaro",
+      "Remo Girone",
+      "Andrea Scarduzio",
+      "Andrea Dodero"
+    ],
+    "duracion": "1h 49m",
+    "trailer": "aHX8awq8vNA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/926393",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/926393"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "609681",
+    "tipo": "movie",
+    "titulo": "The Marvels",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/vpuuFM032yiX8tox4L84Wl9MGjG.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando sus obligaciones la envían a un agujero de gusano vinculado a un revolucionario kree, los poderes de Carol Danvers, la capitana Marvel, se entremezclan con los de Kamala Khan, también conocida como la Sra. Marvel y la sobrina de Carol, ahora astronauta de S.A.B.E.R., Monica Rambeau. Juntas, deberán salvar el universo como \"The Marvels\".",
+    "generos": [
+      "science fiction",
+      "adventure",
+      "action"
+    ],
+    "director": "Nia DaCosta",
+    "reparto": [
+      "Brie Larson",
+      "Teyonah Parris",
+      "Iman Vellani",
+      "Samuel L. Jackson",
+      "Zawe Ashton",
+      "Gary Lewis",
+      "Park Seo-joon",
+      "Zenobia Shroff",
+      "Mohan Kapur"
+    ],
+    "duracion": "1h 45m",
+    "trailer": "-Cfg_JGU46Y",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/609681",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/609681"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1124620",
+    "tipo": "movie",
+    "titulo": "The Monkey",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/eEhZyX9s15RRjDZ358GNNQRBMWs.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando dos hermanos gemelos encuentran un misterioso mono de cuerda, una serie de muertes atroces separan a su familia. Veinticinco años después, el mono comienza una nueva matanza que obliga a los hermanos a enfrentarse al juguete maldito.",
+    "generos": [
+      "horror",
+      "comedy"
+    ],
+    "director": "Osgood Perkins",
+    "reparto": [
+      "Theo James",
+      "Tatiana Maslany",
+      "Christian Convery",
+      "Colin O'Brien",
+      "Adam Scott",
+      "Elijah Wood",
+      "Rohan Campbell",
+      "Sarah Levy",
+      "Osgood Perkins"
+    ],
+    "duracion": "1h 37m",
+    "trailer": "EOEZi80MtWw",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1124620",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1124620"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "798645",
+    "tipo": "movie",
+    "titulo": "The Running Man",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/5WYxFamHLqroV0TilEw0RqBPzqG.jpg",
+    "posterError": "",
+    "sinopsis": "En una América distópica en el año 2025, Ben Richards participa en el violento reality show \"The Running Man\" con el fin de ganar suficiente dinero para revivir a su hija gravemente enferma.",
+    "generos": [
+      "action",
+      "thriller",
+      "science fiction"
+    ],
+    "director": "Edgar Wright",
+    "reparto": [
+      "Glen Powell",
+      "Colman Domingo",
+      "Lee Pace",
+      "Josh Brolin",
+      "William H. Macy",
+      "Michael Cera",
+      "Emilia Jones",
+      "Daniel Ezra",
+      "Jayme Lawson"
+    ],
+    "duracion": "2h 16m",
+    "trailer": "8QSuBE5vyng",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/798645",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/798645"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1580198",
+    "tipo": "movie",
+    "titulo": "There Was Dog Sirko",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/lnfPWVBOrrWvtZ5BFd1Bt8KTuex.jpg",
+    "posterError": "",
+    "sinopsis": "The story of a family that accidentally finds itself caught up in a farcical series of Christmas adventures together with a dog named Sirko and a wolf pack.",
+    "generos": [
+      "comedy"
+    ],
+    "director": "Vasyl Baidak",
+    "reparto": [
+      "Oleksii Zavgorodnii",
+      "Kateryna Pavlenko",
+      "Dasha Kubik",
+      "Volodymyr Dantes",
+      "Misha Pravylnyi",
+      "Vitalii Kozlovskyi",
+      "Danielle Zayushkina",
+      "Іван Люленов"
+    ],
+    "duracion": "",
+    "trailer": "",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1580198",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1580198"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "986056",
+    "tipo": "movie",
+    "titulo": "Thunderbolts*",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/yDWU8YyFkPnlVY627QXPvct8bz9.jpg",
+    "posterError": "",
+    "sinopsis": "Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados deben embarcarse en una peligrosa misión que les obligará a enfrentarse a los recovecos más oscuros de su pasado.",
+    "generos": [
+      "action",
+      "science fiction",
+      "adventure"
+    ],
+    "director": "Jake Schreier",
+    "reparto": [
+      "Florence Pugh",
+      "Sebastian Stan",
+      "Julia Louis-Dreyfus",
+      "Lewis Pullman",
+      "David Harbour",
+      "Wyatt Russell",
+      "Hannah John-Kamen",
+      "Olga Kurylenko"
+    ],
+    "duracion": "2h 7m",
+    "trailer": "yAlYcQiBuJ0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/986056",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/986056"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "324544",
+    "tipo": "movie",
+    "titulo": "Tierras perdidas",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/sLDxndoqFWwJEq7iEdYQBzPjUDQ.jpg",
+    "posterError": "",
+    "sinopsis": "Basada en el relato de George R. R. Martin. Una reina (Amara Okereke), desesperada por encontrar la felicidad en el amor, envía a la poderosa bruja Gray Alys (Milla Jovovich) a las Tierras Perdidas, en busca de un poder mágico que permite a una persona transformarse en un hombre lobo. Con el misterioso cazador Boyce (Dave Bautista), que la apoya en la lucha contra criaturas oscuras y despiadadas, Gray deambula por un mundo inquietante y peligroso. Pero solo ella sabe que, cada deseo que se concede, tiene consecuencias inimaginables.",
+    "generos": [
+      "action",
+      "adventure",
+      "fantasy",
+      "horror"
+    ],
+    "director": "Paul W. S. Anderson",
+    "reparto": [
+      "Milla Jovovich",
+      "Dave Bautista",
+      "Arly Jover",
+      "Amara Okereke",
+      "Fraser James",
+      "Simon Lööf",
+      "Deirdre Mullins",
+      "Sebastian Stankiewicz",
+      "Tue Lunding"
+    ],
+    "duracion": "1h 41m",
+    "trailer": "CMyrp5Vk3mU",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/324544",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/324544"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1242011",
+    "tipo": "movie",
+    "titulo": "Together",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pp2ho64ah9W9jCCIHavXUCuqISr.jpg",
+    "posterError": "",
+    "sinopsis": "Una pareja con problemas en su relación se muda al campo, donde descubren una cueva con una fuerza sobrenatural. Al beber agua de la cueva, comienzan a experimentar transformaciones físicas y emocionales que reflejan su codependencia.",
+    "generos": [
+      "horror",
+      "romance"
+    ],
+    "director": "Michael Shanks",
+    "reparto": [
+      "Dave Franco",
+      "Alison Brie",
+      "Damon Herriman",
+      "Mia Morrissey",
+      "Karl Richmond",
+      "Jack Kenny",
+      "Francesca Waters",
+      "Aljin Abella",
+      "Sarah Lang"
+    ],
+    "duracion": "1h 42m",
+    "trailer": "6IPy6h8vrko",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1242011",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1242011"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1084244",
+    "tipo": "movie",
+    "titulo": "Toy Story 5",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
+    "posterError": "",
+    "sinopsis": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
+    "generos": [
+      "animation",
+      "family",
+      "comedy",
+      "adventure"
+    ],
+    "director": "Andrew Stanton",
+    "reparto": [
+      "Joan Cusack",
+      "Tom Hanks",
+      "Tim Allen",
+      "Conan O'Brien",
+      "Scarlett Spears",
+      "Greta Lee",
+      "Shelby Rabara",
+      "Mykal-Michelle Harris"
+    ],
+    "duracion": "1h 42m",
+    "trailer": "c51ND9Hdbw0",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1084244",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1084244"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "698687",
+    "tipo": "movie",
+    "titulo": "Transformers One",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/1jzVCZxBmgvpGILuEU8icfX77Io.jpg",
+    "posterError": "",
+    "sinopsis": "La historia jamás contada del origen de Optimus Prime y Megatron y de cómo pasaron de ser hermanos de armas que cambiaron el destino de Cybertron para siempre, a convertirse en enemigos acérrimos.",
+    "generos": [
+      "animation",
+      "science fiction",
+      "adventure",
+      "family"
+    ],
+    "director": "Josh Cooley",
+    "reparto": [
+      "Chris Hemsworth",
+      "Brian Tyree Henry",
+      "Scarlett Johansson",
+      "Keegan-Michael Key",
+      "Jon Hamm",
+      "Steve Buscemi",
+      "Laurence Fishburne",
+      "Vanessa Liguori"
+    ],
+    "duracion": "1h 44m",
+    "trailer": "tc65fp8aGS8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/698687",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/698687"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "667538",
+    "tipo": "movie",
+    "titulo": "Transformers: El despertar de las bestias",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/peIB7KBBrqW0JsCLQBt9ChEtZ7m.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando surge una nueva amenaza capaz de destruir todo el planeta, Optimus Prime y los Autobots deben unirse a una poderosa facción conocida como los Maximals. Con el destino de la humanidad en juego, los humanos Noah y Elena harán lo que sea necesario para ayudar a los Transformers mientras se involucran en la batalla final para salvar la Tierra.",
+    "generos": [
+      "science fiction",
+      "adventure",
+      "action"
+    ],
+    "director": "Steven Caple Jr.",
+    "reparto": [
+      "Anthony Ramos",
+      "Dominique Fishback",
+      "Peter Cullen",
+      "Ron Perlman",
+      "Peter Dinklage",
+      "Michelle Yeoh",
+      "Pete Davidson",
+      "Liza Koshy"
+    ],
+    "duracion": "2h 7m",
+    "trailer": "lLVmLJdRZJQ",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/667538",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/667538"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "533533",
+    "tipo": "movie",
+    "titulo": "Tron: Ares",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/qShQABLVRMZKnv5mWOPXWniBeB3.jpg",
+    "posterError": "",
+    "sinopsis": "La historia de Ares, un programa muy sofisticado que se envía desde el mundo digital al mundo real en una misión peligrosa y que va a representar el primer encuentro de la humanidad con seres creados por la IA.",
+    "generos": [
+      "science fiction",
+      "adventure",
+      "action"
+    ],
+    "director": "Joachim Rønning",
+    "reparto": [
+      "Jared Leto",
+      "Greta Lee",
+      "Evan Peters",
+      "Gillian Anderson",
+      "Jodie Turner-Smith",
+      "Jeff Bridges",
+      "Hasan Minhaj",
+      "Arturo Castro",
+      "Cameron Monaghan"
+    ],
+    "duracion": "1h 59m",
+    "trailer": "lacE5UJap8g",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/533533",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/533533"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1356670",
+    "tipo": "movie",
+    "titulo": "Turno de guardia",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/okuH6MbmpjdBE5CvuI26hLXM5AT.jpg",
+    "posterError": "",
+    "sinopsis": "La enfermera Floria ejerce su profesión con pasión y rigor. Incluso en medio del caos escucha siempre a sus pacientes y acude de inmediato a las urgencias… O casi siempre, porque la realidad cotidiana resulta a menudo imprevisible. Ese día falta una compañera en una planta completa y con demasiados pacientes, por lo que a medida que avanza el turno, Floria se enfrenta cada vez más a una lucha desesperada contra el tiempo.",
+    "generos": [
+      "drama"
+    ],
+    "director": "Petra Biondina Volpe",
+    "reparto": [
+      "Leonie Benesch",
+      "Alireza Bayram",
+      "Jürg Plüss",
+      "Jasmin Mattei",
+      "Lale Yavaş",
+      "Andreas Beutler",
+      "Urs Bihler",
+      "Sonja Riesen",
+      "Ali Kandas"
+    ],
+    "duracion": "1h 32m",
+    "trailer": "rWdQQPrWhdE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1356670",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1356670"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "718821",
+    "tipo": "movie",
+    "titulo": "Twisters",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/50xgtaDR0xJkLSVghdTGUeMoPHP.jpg",
+    "posterError": "",
+    "sinopsis": "Kate Carter, una ex cazadora de tormentas perseguida por un devastador encuentro con un tornado, es llamada por su amigo Javi de regreso a las llanuras para probar un nuevo e innovador sistema de seguimiento. Allí, se cruza con el encantador e imprudente ídolo de las redes sociales Tyler Owens y su estridente equipo. A medida que la temporada de tormentas se intensifica, se desatan fenómenos terroríficos nunca vistos, y Kate, Tyler y sus equipos competidores se encuentran directamente en el camino de múltiples sistemas de tormentas que convergen sobre Oklahoma en lo que será una lucha por sobrevivir.",
+    "generos": [
+      "action",
+      "thriller"
+    ],
+    "director": "Lee Isaac Chung",
+    "reparto": [
+      "Daisy Edgar-Jones",
+      "Glen Powell",
+      "Anthony Ramos",
+      "Brandon Perea",
+      "Maura Tierney",
+      "Harry Hadden-Paton",
+      "Sasha Lane",
+      "Daryl McCormack",
+      "Kiernan Shipka"
+    ],
+    "duracion": "2h 3m",
+    "trailer": "gUBCmS1H8O4",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/718821",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/718821"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1241921",
+    "tipo": "movie",
+    "titulo": "Un gran viaje atrevido y maravilloso",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/7Ja9exbCZBl3TEHRTWPESHoiln0.jpg",
+    "posterError": "",
+    "sinopsis": "Sarah y David son dos solteros que se conocen en la boda de un amigo común y, pronto, por un sorprendente giro del destino, se embarcan en Un gran viaje atrevido y maravilloso, una aventura divertida, fantástica y arrolladora en la que reviven juntos momentos importantes de sus respectivos pasados, descubriendo cómo han llegado a donde están.",
+    "generos": [
+      "romance",
+      "fantasy",
+      "drama"
+    ],
+    "director": "Kogonada",
+    "reparto": [
+      "Colin Farrell",
+      "Margot Robbie",
+      "Kevin Kline",
+      "Phoebe Waller-Bridge",
+      "Lily Rabe",
+      "Hamish Linklater",
+      "Jodie Turner-Smith",
+      "Chloe East",
+      "Jennifer Grant"
+    ],
+    "duracion": "1h 49m",
+    "trailer": "EGcsvjDUlfY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1241921",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1241921"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "762441",
+    "tipo": "movie",
+    "titulo": "Un lugar tranquilo: Día uno",
+    "anio": "2024",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/6efQJ7pu9GPketUDBAhJtgZLkvD.jpg",
+    "posterError": "",
+    "sinopsis": "Una mujer llamada Sam trata de sobrevivir a una invasión en la ciudad de Nueva York por criaturas alienígenas sedientas de sangre con oídos ultrasónicos. Tercera entrega de la saga y precuela de las dos anteriores.",
+    "generos": [
+      "horror",
+      "science fiction",
+      "thriller"
+    ],
+    "director": "Michael Sarnoski",
+    "reparto": [
+      "Lupita Nyong'o",
+      "Joseph Quinn",
+      "Alex Wolff",
+      "Djimon Hounsou",
+      "Eliane Umuhire",
+      "Takunda Khumalo",
+      "Alfie Todd",
+      "Avy-Berry Worrall",
+      "Ronnie Le Drew"
+    ],
+    "duracion": "1h 40m",
+    "trailer": "G0HL9dFjm5E",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/762441",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/762441"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1456349",
+    "tipo": "movie",
+    "titulo": "Un simple accidente",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
+    "posterError": "",
+    "sinopsis": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
+    "generos": [
+      "mystery",
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "director": "Jafar Panahi",
+    "reparto": [
+      "Vahid Mobasseri",
+      "Mariam Afshari",
+      "Ebrahim Azizi",
+      "Hadis Pakbaten",
+      "Majid Panahi",
+      "Mohamad Ali Elyasmehr",
+      "George Hashemzadeh",
+      "Delmaz Najafi",
+      "Afsaneh Najm Abadi"
+    ],
+    "duracion": "1h 45m",
+    "trailer": "S6DC8c3FM4M",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1456349",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1456349"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1054867",
+    "tipo": "movie",
+    "titulo": "Una batalla tras otra",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/iZ1499F6hYxDxiqioy8oSUaxipG.jpg",
+    "posterError": "",
+    "sinopsis": "Un ex revolucionario, tras años apartado de la lucha, se ve obligado a volver a la acción para enfrentar a viejos enemigos en un ambiente cargado de tensión política, racismo y violencia militar... Adaptación modernizada de la novela 'Vineland', de Thomas Pynchon (1990), sobre los movimientos radicales de los años sesenta.",
+    "generos": [
+      "thriller",
+      "crime",
+      "comedy"
+    ],
+    "director": "Paul Thomas Anderson",
+    "reparto": [
+      "Leonardo DiCaprio",
+      "Sean Penn",
+      "Chase Infiniti",
+      "Benicio del Toro",
+      "Regina Hall",
+      "Teyana Taylor",
+      "Wood Harris",
+      "Tony Goldwyn",
+      "D.W. Moffett"
+    ],
+    "duracion": "2h 42m",
+    "trailer": "b2SSjY1cN7k",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1054867",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1054867"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1290159",
+    "tipo": "movie",
+    "titulo": "Una casa llena de dinamita",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8d2laiDzpmjxYT1XDzjdoim7AAS.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando un misil de origen no identificado es lanzado desde mitad del océano Pacífico en dirección a Estados Unidos, la Casa Blanca comienza una carrera contrarreloj para determinar quién es el responsable y cómo actuar en respuesta.",
+    "generos": [
+      "thriller"
+    ],
+    "director": "Kathryn Bigelow",
+    "reparto": [
+      "Idris Elba",
+      "Rebecca Ferguson",
+      "Gabriel Basso",
+      "Jared Harris",
+      "Tracy Letts",
+      "Anthony Ramos",
+      "Moses Ingram",
+      "Jonah Hauer-King"
+    ],
+    "duracion": "1h 52m",
+    "trailer": "_wpw2QHJNco",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1290159",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1290159"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1322273",
     "tipo": "movie",
     "titulo": "Una estrella en el cielo",
@@ -256,6 +966,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/912649"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "666277",
+    "tipo": "movie",
+    "titulo": "Vidas pasadas",
+    "anio": "2023",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jWrJrLMD7SZoxc65KSYej6QOw12.jpg",
+    "posterError": "",
+    "sinopsis": "La familia de Nora emigra a Canadá cuando ella tiene 10 años. Pierde el contacto con su amor de la infancia. Muchos años después, cuando Nora está estudiando teatro en Nueva York, se reencuentra con él online.",
+    "generos": [
+      "drama",
+      "romance"
+    ],
+    "director": "Celine Song",
+    "reparto": [
+      "Greta Lee",
+      "Teo Yoo",
+      "John Magaro",
+      "Moon Seung-ah",
+      "Leem Seung-min",
+      "Yoon Ji-hye",
+      "Choi Won-young",
+      "An Min-young",
+      "Seo Yeon-woo"
+    ],
+    "duracion": "1h 46m",
+    "trailer": "tINUmaEN-8M",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/666277",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/666277"
       }
     ],
     "reproductor": "playlatin"
