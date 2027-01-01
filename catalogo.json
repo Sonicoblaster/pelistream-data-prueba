@@ -1,5 +1,80 @@
 [
   {
+    "id": "1100988",
+    "tipo": "movie",
+    "titulo": "28 años después",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/rlqdMZRPK8IELWcI5cJXLoA18XW.jpg",
+    "posterError": "",
+    "sinopsis": "Casi 30 años después de que el virus de la rabia asolara Inglaterra el joven Spike y su padre abandonan la seguridad de su fortaleza en una remota isla donde viven protegidos de los infectados, y emprenden un peligroso viaje de iniciación.",
+    "generos": [
+      "horror",
+      "thriller",
+      "science fiction"
+    ],
+    "director": "Danny Boyle",
+    "reparto": [
+      "Aaron Taylor-Johnson",
+      "Alfie Williams",
+      "Ralph Fiennes",
+      "Jodie Comer",
+      "Jack O'Connell",
+      "Chi Lewis-Parry",
+      "Edvin Ryding",
+      "Christopher Fulford"
+    ],
+    "duracion": "1h 55m",
+    "trailer": "rTwMM-71PM8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1100988",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1100988"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1197306",
+    "tipo": "movie",
+    "titulo": "A Working Man",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/eLBWBW4hariYCgTS5BL1tpMAYiG.jpg",
+    "posterError": "",
+    "sinopsis": "Levon Cade dejó atrás una condecorada carrera militar en las operaciones encubiertas para vivir una vida sencilla trabajando en la construcción. Pero cuando la hija de su jefe, que para él es como de la familia, es secuestrada por traficantes de personas, su búsqueda para traerla a casa descubre un mundo de corrupción mucho mayor de lo que jamás podría haber imaginado.",
+    "generos": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "director": "David Ayer",
+    "reparto": [
+      "Jason Statham",
+      "Jason Flemyng",
+      "Merab Ninidze",
+      "Maximilian Osinski",
+      "Cokey Falkow",
+      "Michael Peña",
+      "David Harbour",
+      "Noemi Gonzalez",
+      "Arianna Rivas"
+    ],
+    "duracion": "1h 56m",
+    "trailer": "gGOXUdcE6hk",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1197306",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1197306"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1400336",
     "tipo": "movie",
     "titulo": "Ahora los suegros son ellos",
@@ -32,6 +107,42 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1400336"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "425274",
+    "tipo": "movie",
+    "titulo": "Ahora me ves 3",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/Aspr0HcItNVbgLC8cV0ZAO0EBcc.jpg",
+    "posterError": "",
+    "sinopsis": "Los Cuatro Jinetes regresan junto a una nueva generación de ilusionistas en una extraordinaria aventura que contiene giros asombrosos, sorpresas alucinantes y trucos de magia nunca vistos en la gran pantalla.",
+    "generos": [
+      "crime",
+      "thriller"
+    ],
+    "director": "Ruben Fleischer",
+    "reparto": [
+      "Jesse Eisenberg",
+      "Dominic Sessa",
+      "Ariana Greenblatt",
+      "Justice Smith",
+      "Rosamund Pike",
+      "Woody Harrelson",
+      "Dave Franco",
+      "Isla Fisher"
+    ],
+    "duracion": "1h 52m",
+    "trailer": "mv3aMnsqfsE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/425274",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/425274"
       }
     ],
     "reproductor": "playlatin"
@@ -153,6 +264,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "541671",
+    "tipo": "movie",
+    "titulo": "Ballerina",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gQCrYmvCK7JCLXjCGTMRF5Lzr5c.jpg",
+    "posterError": "",
+    "sinopsis": "Eve Macarro es una asesina entrenada por la Ruska Roma desde su infancia, la misma organización criminal encargada del adiestramiento de John Wick. En esta violenta historia de venganza, Eve intentará por todos los medios averiguar quién está detrás del asesinato de su padre. En su lucha por conocer la verdad, tendrá que atenerse a las normas de la Alta Mesa y, por supuesto, a las del Hotel Continental, donde descubrirá que existen secretos ocultos sobre su pasado.",
+    "generos": [
+      "action",
+      "thriller",
+      "crime"
+    ],
+    "director": "Len Wiseman",
+    "reparto": [
+      "Ana de Armas",
+      "Keanu Reeves",
+      "Ian McShane",
+      "Anjelica Huston",
+      "Gabriel Byrne",
+      "Catalina Sandino Moreno",
+      "Ava McCarthy",
+      "Juliet Doherty",
+      "Norman Reedus"
+    ],
+    "duracion": "2h 5m",
+    "trailer": "iS6CdinpJew",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/541671",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/541671"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1301248",
     "tipo": "movie",
     "titulo": "Between 2 Families",
@@ -184,6 +333,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1301248"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "701387",
+    "tipo": "movie",
+    "titulo": "Bugonia",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gaplD9IEUxez3GeX16SkgLXQJEb.jpg",
+    "posterError": "",
+    "sinopsis": "Dos jóvenes obsesionados con las conspiraciones secuestran a la directora ejecutiva de una reconocida empresa porque están convencidos de que es un alienígena decidido a destruir la Tierra.",
+    "generos": [
+      "science fiction",
+      "thriller",
+      "comedy"
+    ],
+    "director": "Yorgos Lánthimos",
+    "reparto": [
+      "Emma Stone",
+      "Jesse Plemons",
+      "Aidan Delbis",
+      "Stavros Halkias",
+      "Alicia Silverstone",
+      "J. Carmen Galindez Barrera",
+      "Marc T. Lewis",
+      "Vanessa Eng"
+    ],
+    "duracion": "1h 58m",
+    "trailer": "lkNafx61EWc",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/701387",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/701387"
       }
     ],
     "reproductor": "playlatin"
@@ -376,6 +562,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "574475",
+    "tipo": "movie",
+    "titulo": "Destino final: Lazos de sangre",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/frNkbclQpexf3aUzZrnixF3t5Hw.jpg",
+    "posterError": "",
+    "sinopsis": "Acosada por una violenta pesadilla recurrente, la estudiante universitaria Stefanie se dirige a casa para localizar a la única persona que podría ser capaz de romper el ciclo y salvar a su familia de la espeluznante muerte que inevitablemente les espera a todos.",
+    "generos": [
+      "horror",
+      "mystery"
+    ],
+    "director": "Adam Stein",
+    "reparto": [
+      "Kaitlyn Santa Juana",
+      "Teo Briones",
+      "Rya Kihlstedt",
+      "Richard Harmon",
+      "Owen Patrick Joyner",
+      "Anna Lore",
+      "Alex Zahara",
+      "April Telek",
+      "Tinpo Lee"
+    ],
+    "duracion": "1h 50m",
+    "trailer": "qwBuCNZDhPg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/574475",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/574475"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1248832",
     "tipo": "movie",
     "titulo": "Digger",
@@ -445,6 +668,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1170608"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "950396",
+    "tipo": "movie",
+    "titulo": "El abismo secreto",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bJToUFSmdyDR1qx2hmjXFJld5vK.jpg",
+    "posterError": "",
+    "sinopsis": "Mandan a dos operativos de élite a vigilar lados opuestos de un misterioso abismo y allí intiman desde la distancia, pero deberán aunar fuerzas para sobrevivir al mal que esconde el abismo.",
+    "generos": [
+      "romance",
+      "science fiction",
+      "thriller"
+    ],
+    "director": "Scott Derrickson",
+    "reparto": [
+      "Miles Teller",
+      "Anya Taylor-Joy",
+      "Sigourney Weaver",
+      "Ṣọpẹ́ Dìrísù",
+      "William Houston",
+      "Kobna Holdbrook-Smith",
+      "James Marlowe",
+      "Julianna Kurokawa"
+    ],
+    "duracion": "2h 7m",
+    "trailer": "VuzKAeHGuMI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/950396",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/950396"
       }
     ],
     "reproductor": "playlatin"
@@ -632,6 +892,42 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "1038392",
+    "tipo": "movie",
+    "titulo": "Expediente Warren: El último rito",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/vrfti9ycF4mlA5WuIyfgCf1LJQG.jpg",
+    "posterError": "",
+    "sinopsis": "Los investigadores de lo paranormal Ed y Lorraine Warren se enfrentan a un último caso aterrador en el que están implicadas entidades misteriosas a las que deben enfrentarse.",
+    "generos": [
+      "horror"
+    ],
+    "director": "Michael Chaves",
+    "reparto": [
+      "Patrick Wilson",
+      "Vera Farmiga",
+      "Mia Tomlinson",
+      "Ben Hardy",
+      "Rebecca Calder",
+      "Tilly Walker",
+      "Elliot Cowan",
+      "Shannon Kook",
+      "Steve Coulter"
+    ],
+    "duracion": "2h 16m",
+    "trailer": "CtFXWuYKnp8",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1038392",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1038392"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "911430",
     "tipo": "movie",
     "titulo": "F1 la película",
@@ -664,6 +960,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/911430"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1062722",
+    "tipo": "movie",
+    "titulo": "Frankenstein",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/hTj8x0ElKldJyAjTYvaqxkQNxxN.jpg",
+    "posterError": "",
+    "sinopsis": "Un científico brillante y obsesivo, Victor Frankenstein, en su ambición por desafiar a la muerte, da vida a una criatura ensamblada con partes de cadáveres. Pese a tratarse de una proeza científica, Frankenstein considera que la criatura carece de inteligencia y la rechaza. Dolida, esta se rebela contra su creador.",
+    "generos": [
+      "drama",
+      "fantasy",
+      "horror"
+    ],
+    "director": "Guillermo del Toro",
+    "reparto": [
+      "Oscar Isaac",
+      "Jacob Elordi",
+      "Christoph Waltz",
+      "Mia Goth",
+      "Felix Kammerer",
+      "Charles Dance",
+      "David Bradley",
+      "Lars Mikkelsen"
+    ],
+    "duracion": "2h 30m",
+    "trailer": "EnN6DL2Z7vA",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1062722",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1062722"
       }
     ],
     "reproductor": "playlatin"
@@ -707,6 +1040,43 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "858024",
+    "tipo": "movie",
+    "titulo": "Hamnet",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/qXF968t2LfHZJ8Zrq2NgMGNomnE.jpg",
+    "posterError": "",
+    "sinopsis": "Descubre la poderosa historia de amor que inspiró la creación de Hamlet, la intemporal obra maestra de Shakespeare. La historia de Agnes, la esposa de William Shakespeare, en su lucha por superar la tragedia familiar que irrumpe en su vida. Una historia con el telón de fondo de la creación de una de las más conocidas e importantes obras de Shakespeare, 'Hamlet'.",
+    "generos": [
+      "drama",
+      "romance"
+    ],
+    "director": "Chloé Zhao",
+    "reparto": [
+      "Jessie Buckley",
+      "Paul Mescal",
+      "Emily Watson",
+      "Joe Alwyn",
+      "Jacobi Jupe",
+      "Noah Jupe",
+      "Olivia Lynes",
+      "Justine Mitchell",
+      "David Wilmot"
+    ],
+    "duracion": "2h 5m",
+    "trailer": "k3DhnEZpD08",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/858024",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/858024"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1058424",
     "tipo": "movie",
     "titulo": "Hope",
@@ -740,6 +1110,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1058424"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1317149",
+    "tipo": "movie",
+    "titulo": "Incontrolable (I Swear)",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/zKv4nZRFg84yuBtnaY8MdNf67Zr.jpg",
+    "posterError": "",
+    "sinopsis": "La historia real de John Davidson. Diagnosticado con Tourette a los 15 años, señalado como loco por sus compañeros, luchó con una condición que pocos habían presenciado. Ya adulto, hizo campaña en favor del síndrome de Tourette .",
+    "generos": [
+      "drama",
+      "history"
+    ],
+    "director": "Kirk Jones",
+    "reparto": [
+      "Robert Aramayo",
+      "Maxine Peake",
+      "Peter Mullan",
+      "Shirley Henderson",
+      "Scott Ellis Watson",
+      "David Carlyle",
+      "Francesco Piacentini-Smith",
+      "Somerled Campbell",
+      "Michael Dylan"
+    ],
+    "duracion": "",
+    "trailer": "0GpFrpgrIvI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1317149",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1317149"
       }
     ],
     "reproductor": "playlatin"
@@ -853,6 +1260,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1260649"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1234821",
+    "tipo": "movie",
+    "titulo": "Jurassic World: El renacer",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/2sbGd7kDhMicDkT097FR9a2JyGU.jpg",
+    "posterError": "",
+    "sinopsis": "Cinco años después de los eventos de \"Dominion\", la ecología del planeta ha demostrado ser insoportable para los dinosaurios, donde los pocos que quedan viven aislados en las regiones ecuatoriales. Zora Bennett es contratada para dirigir a un equipo de especialistas cuyo objetivo es conseguir el material genético de las tres criaturas más grandes, las cuales tienen en su ADN la clave para fabricar un medicamento que aportará grandes beneficios a la humanidad. Pero la operación se cruzará con una familia cuyo barco volcó y todos acabarán en una isla prohibida ocupada por dinosaurios de numerosas especies, donde tendrán que hacer lo imposible para sobrevivir.",
+    "generos": [
+      "science fiction",
+      "adventure",
+      "action"
+    ],
+    "director": "Gareth Edwards",
+    "reparto": [
+      "Scarlett Johansson",
+      "Mahershala Ali",
+      "Jonathan Bailey",
+      "Rupert Friend",
+      "Manuel García-Rulfo",
+      "Luna Blaise",
+      "David Iacono",
+      "Audrina Miranda"
+    ],
+    "duracion": "2h 13m",
+    "trailer": "N91J2N3uLgY",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1234821",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1234821"
       }
     ],
     "reproductor": "playlatin"
@@ -1376,6 +1820,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "696506",
+    "tipo": "movie",
+    "titulo": "Mickey 17",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/iOKu6Hf5atv3DuXBS0jBF3OYYdu.jpg",
+    "posterError": "",
+    "sinopsis": "Mickey 17, un miembro de la tripulación 'expendable' (prescindible) enviado a un planeta helado para colonizarlo, se niega a dejar que su clon de reemplazo, Mickey 18, tome su lugar... Adaptación del libro original de Edward Ashton.",
+    "generos": [
+      "science fiction",
+      "comedy",
+      "adventure"
+    ],
+    "director": "Bong Joon-ho",
+    "reparto": [
+      "Robert Pattinson",
+      "Naomi Ackie",
+      "Steven Yeun",
+      "Mark Ruffalo",
+      "Toni Collette",
+      "Anamaria Vartolomei",
+      "Daniel Henshall",
+      "Patsy Ferran",
+      "Steve Park"
+    ],
+    "duracion": "2h 17m",
+    "trailer": "g41RuHSCFjE",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/696506",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/696506"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "575265",
     "tipo": "movie",
     "titulo": "Misión: Imposible - Sentencia final",
@@ -1490,6 +1972,80 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "639988",
+    "tipo": "movie",
+    "titulo": "No hay otra opción",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/xJtG8d6NAGdA8iL0fZqrHweQBUd.jpg",
+    "posterError": "",
+    "sinopsis": "La historia sigue a un hombre de mediana edad llamado Man-su que se embarca decidido en una búsqueda de trabajo tras ser despedido inesperadamente de la compañía de papel en la que trabajó durante 25 años. \"Si no hay una vacante para mí, tendré que crear una para que me contraten. No hay otra opción\". Adaptación de la novela \"The Ax\" de Donald E. Westlake, que ya fue llevada al cine en la película \"Arcadia\", dirigida por Costa-Gavras en 2005.",
+    "generos": [
+      "comedy",
+      "crime",
+      "thriller"
+    ],
+    "director": "Park Chan-wook",
+    "reparto": [
+      "Lee Byung-hun",
+      "Son Ye-jin",
+      "Park Hee-soon",
+      "Lee Sung-min",
+      "Yeom Hye-ran",
+      "Cha Seung-won",
+      "Yoo Yeon-seok",
+      "Kim Hae-sook",
+      "Kim Woo-seung"
+    ],
+    "duracion": "2h 19m",
+    "trailer": "SK_DEabMNVg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/639988",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/639988"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1214931",
+    "tipo": "movie",
+    "titulo": "Núremberg",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/7OOQRx9SmkMC3UQfdzj4QsQHtA1.jpg",
+    "posterError": "",
+    "sinopsis": "Tras el fin de la II Guerra Mundial, con ocasión de los cruciales e inminentes juicios de Nuremberg contra el derrotado régimen Nazi, el psiquiatra estadounidense Douglas Kelley (Malek), encargado de determinar si los oficiales nazis prisioneros son aptos para ser juzgados por sus crímenes de guerra, se ve inmerso en una compleja batalla de ingenio dialéctico con Hermann Göring (Crowe), mano derecha de Hitler. Basada en el libro \"El nazi y el psiquiatra\", de Jack El-Hai.",
+    "generos": [
+      "history",
+      "drama"
+    ],
+    "director": "James Vanderbilt",
+    "reparto": [
+      "Rami Malek",
+      "Russell Crowe",
+      "Michael Shannon",
+      "Leo Woodall",
+      "John Slattery",
+      "Richard E. Grant",
+      "Mark O'Brien",
+      "Colin Hanks"
+    ],
+    "duracion": "2h 30m",
+    "trailer": "Wq0S6a3vFPM",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1214931",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1214931"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1339713",
     "tipo": "movie",
     "titulo": "Obsession",
@@ -1560,6 +2116,81 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1481600"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1291608",
+    "tipo": "movie",
+    "titulo": "Patriotismo",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kOLkpkS2T4HAdA6J7uq4eipNTup.jpg",
+    "posterError": "",
+    "sinopsis": "A principios de los 2000, un operativo encubierto se infiltra en el submundo de Karachi para desmantelar una violenta red criminal.",
+    "generos": [
+      "action",
+      "crime",
+      "thriller"
+    ],
+    "director": "Aditya Dhar",
+    "reparto": [
+      "Ranveer Singh",
+      "Akshaye Khanna",
+      "R. Madhavan",
+      "Arjun Rampal",
+      "Sanjay Dutt",
+      "Sara Arjun",
+      "Rakesh Bedi",
+      "Danish Pandor",
+      "Gaurav Gera"
+    ],
+    "duracion": "3h 34m",
+    "trailer": "o--C7AH5SuI",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1291608",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1291608"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1242898",
+    "tipo": "movie",
+    "titulo": "Predator: Badlands",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/8nCEJ5hFJt0h8FhXafHGhEhT8d7.jpg",
+    "posterError": "",
+    "sinopsis": "Un joven Predator rechazado por su clan encuentra un aliado inesperado en Thia y emprende un peligroso viaje en busca del adversario definitivo.",
+    "generos": [
+      "action",
+      "science fiction",
+      "adventure"
+    ],
+    "director": "Dan Trachtenberg",
+    "reparto": [
+      "Elle Fanning",
+      "Dimitrius Schuster-Koloamatangi",
+      "Ravi Narayan",
+      "Michael Homick",
+      "Stefan Grube",
+      "Reuben De Jong",
+      "Cameron Brown",
+      "Alison Wright"
+    ],
+    "duracion": "1h 47m",
+    "trailer": "PWyWDrP5n-M",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1242898",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1242898"
       }
     ],
     "reproductor": "playlatin"
@@ -1670,6 +2301,44 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1765072"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "812583",
+    "tipo": "movie",
+    "titulo": "Puñales por la espalda III. De entre los muertos",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/trGWfaYTkzkalkosXfxidpLum50.jpg",
+    "posterError": "",
+    "sinopsis": "El detective Benoit Blanc se une a un joven y honesto sacerdote para investigar un crimen totalmente imposible en la iglesia de un pequeño pueblo con una oscura historia.",
+    "generos": [
+      "thriller",
+      "mystery",
+      "comedy"
+    ],
+    "director": "Rian Johnson",
+    "reparto": [
+      "Daniel Craig",
+      "Josh O'Connor",
+      "Glenn Close",
+      "Josh Brolin",
+      "Mila Kunis",
+      "Jeremy Renner",
+      "Kerry Washington",
+      "Andrew Scott",
+      "Cailee Spaeny"
+    ],
+    "duracion": "2h 25m",
+    "trailer": "ek_1vaeoimg",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/812583",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/812583"
       }
     ],
     "reproductor": "playlatin"
@@ -2088,6 +2757,44 @@
     "reproductor": "playlatin"
   },
   {
+    "id": "950387",
+    "tipo": "movie",
+    "titulo": "Una película de Minecraft",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/raEvs76My9i4kfAmUZ8PHnCbQhB.jpg",
+    "posterError": "",
+    "sinopsis": "Cuatro inadaptados se encuentran luchando con problemas ordinarios cuando de repente se ven arrastrados a través de un misterioso portal al Mundo Exterior: un extraño país de las maravillas cúbico que se nutre de la imaginación. Para volver a casa, tendrán que dominar este mundo mientras se embarcan en una búsqueda mágica con un inesperado experto artesano, Steve.",
+    "generos": [
+      "family",
+      "fantasy",
+      "comedy",
+      "adventure"
+    ],
+    "director": "Jared Hess",
+    "reparto": [
+      "Jason Momoa",
+      "Jack Black",
+      "Sebastian Eugene Hansen",
+      "Emma Myers",
+      "Danielle Brooks",
+      "Jennifer Coolidge",
+      "Rachel House",
+      "Allan Henry"
+    ],
+    "duracion": "1h 40m",
+    "trailer": "8znIQ02A20k",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/950387",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/950387"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
     "id": "1003596",
     "tipo": "movie",
     "titulo": "Vengadores: Doomsday",
@@ -2120,6 +2827,43 @@
       {
         "servidor": "playlatin",
         "url": "https://playlatinsrc.co/movie/1003596"
+      }
+    ],
+    "reproductor": "playlatin"
+  },
+  {
+    "id": "1078605",
+    "tipo": "movie",
+    "titulo": "Weapons",
+    "anio": "2025",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/nYqEQ3ltw0hHc1kBaNWr7Rb8WNZ.jpg",
+    "posterError": "",
+    "sinopsis": "Cuando todos los alumnos de una misma clase, salvo uno, desaparecen misteriosamente la misma noche y exactamente a la misma hora, la pequeña ciudad donde viven se pregunta quién o qué está detrás de su desaparición.",
+    "generos": [
+      "horror",
+      "mystery"
+    ],
+    "director": "Zach Cregger",
+    "reparto": [
+      "Julia Garner",
+      "Josh Brolin",
+      "Alden Ehrenreich",
+      "Austin Abrams",
+      "Benedict Wong",
+      "Amy Madigan",
+      "Cary Christopher",
+      "Toby Huss",
+      "Whitmer Thomas"
+    ],
+    "duracion": "2h 9m",
+    "trailer": "7slpWWzuE3s",
+    "temporadas": [],
+    "url": "https://playlatinsrc.co/movie/1078605",
+    "players": [
+      {
+        "servidor": "playlatin",
+        "url": "https://playlatinsrc.co/movie/1078605"
       }
     ],
     "reproductor": "playlatin"
