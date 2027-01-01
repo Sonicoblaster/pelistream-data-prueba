@@ -1,1 +1,627 @@
-
+[
+  {
+    "id": "1400336",
+    "tipo": "movie",
+    "titulo": "Ahora los suegros son ellos",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+    "posterError": "",
+    "sinopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+    "generos": [
+      "comedy",
+      "romance"
+    ],
+    "director": "John Hamburg",
+    "reparto": [
+      "Ben Stiller",
+      "Ariana Grande",
+      "Robert De Niro",
+      "Skyler Gisondo",
+      "Teri Polo",
+      "Beanie Feldstein",
+      "Eduardo Franco",
+      "Owen Wilson",
+      "Blythe Danner"
+    ],
+    "duracion": "1h 45m",
+    "trailer": "j0MROuSV-pA",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1248832",
+    "tipo": "movie",
+    "titulo": "Digger",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/1Z3PTyFsZrx1EYjZVK225I3o4sC.jpg",
+    "posterError": "",
+    "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
+    "generos": [
+      "comedy",
+      "drama"
+    ],
+    "director": "Alejandro González Iñárritu",
+    "reparto": [
+      "Tom Cruise",
+      "Riz Ahmed",
+      "John Goodman",
+      "Sandra Hüller",
+      "Michael Stuhlbarg",
+      "Jesse Plemons",
+      "Robert John Burke",
+      "Emma D'Arcy",
+      "Burn Gorman"
+    ],
+    "duracion": "2h 9m",
+    "trailer": "4jNrucYsh4A",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1170608",
+    "tipo": "movie",
+    "titulo": "Dune: Parte tres",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+    "posterError": "",
+    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+    "generos": [
+      "science fiction",
+      "drama",
+      "action"
+    ],
+    "director": "Denis Villeneuve",
+    "reparto": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Jason Momoa",
+      "Florence Pugh",
+      "Anya Taylor-Joy",
+      "Robert Pattinson",
+      "Dave Whitehead",
+      "Ida Brooke"
+    ],
+    "duracion": "2h 30m",
+    "trailer": "qdfXYN5kMBY",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1623160",
+    "tipo": "movie",
+    "titulo": "En nombre de otro",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+    "posterError": "",
+    "sinopsis": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
+    "generos": [
+      "mystery",
+      "thriller",
+      "crime"
+    ],
+    "director": "Oriol Paulo",
+    "reparto": [
+      "Eduard Fernández",
+      "Mario Casas",
+      "Blanca Suárez",
+      "Nicolás Francella",
+      "Alexandra Jiménez",
+      "Blanca Parés",
+      "Javier Beltrán",
+      "Ana Wagener"
+    ],
+    "duracion": "2h 6m",
+    "trailer": "drVqSxPSa6w",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1318314",
+    "tipo": "movie",
+    "titulo": "Irandu Vaanam",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
+    "posterError": "",
+    "sinopsis": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+    "generos": [
+      "romance",
+      "drama",
+      "fantasy"
+    ],
+    "director": "Ram Kumar",
+    "reparto": [
+      "Vishnu Vishal",
+      "Mamitha Baiju",
+      "Munishkanth",
+      "Vetri",
+      "Yazar Arafath",
+      "Nanjiyamma",
+      "Kaali Venkat",
+      "Haritha Mutharasan",
+      "Gayathri Krishnan"
+    ],
+    "duracion": "2h 39m",
+    "trailer": "elf-RA_WuOM",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1260649",
+    "tipo": "movie",
+    "titulo": "Jumanji: Mundo abierto",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+    "posterError": "",
+    "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+    "generos": [
+      "adventure",
+      "comedy",
+      "fantasy",
+      "action"
+    ],
+    "director": "Jake Kasdan",
+    "reparto": [
+      "Dwayne Johnson",
+      "Kevin Hart",
+      "Jack Black",
+      "Karen Gillan",
+      "Alex Wolff",
+      "Morgan Turner",
+      "Madison Iseman",
+      "Ser'Darius Blain"
+    ],
+    "duracion": "2h 1m",
+    "trailer": "ynYeK7nVE3U",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1145110",
+    "tipo": "movie",
+    "titulo": "King",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+    "posterError": "",
+    "sinopsis": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
+    "generos": [
+      "action",
+      "thriller"
+    ],
+    "director": "Siddharth Anand",
+    "reparto": [
+      "Shah Rukh Khan",
+      "Suhana Khan",
+      "Deepika Padukone",
+      "Anil Kapoor",
+      "Jackie Shroff",
+      "Abhishek Bachchan",
+      "Rani Mukerji",
+      "Jaideep Ahlawat",
+      "Raghav Juyal"
+    ],
+    "duracion": "3h 17m",
+    "trailer": "6AEju7_sZxg",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1368337",
+    "tipo": "movie",
+    "titulo": "La Odisea",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
+    "posterError": "",
+    "sinopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+    "generos": [
+      "adventure",
+      "action",
+      "fantasy"
+    ],
+    "director": "Christopher Nolan",
+    "reparto": [
+      "Matt Damon",
+      "Tom Holland",
+      "Anne Hathaway",
+      "Robert Pattinson",
+      "Himesh Patel",
+      "Charlize Theron",
+      "John Leguizamo",
+      "Travis Scott",
+      "Corey Hawkins"
+    ],
+    "duracion": "2h 53m",
+    "trailer": "07DAunCV3Mw",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1620334",
+    "tipo": "movie",
+    "titulo": "La venganza",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tZUeXzgnQFtB8aeU87gEspDdQbb.jpg",
+    "posterError": "",
+    "sinopsis": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
+    "generos": [
+      "comedy",
+      "thriller",
+      "crime"
+    ],
+    "director": "Kalina Alabrudzińska",
+    "reparto": [
+      "Vanessa Aleksander",
+      "Izabela Kuna",
+      "Michał Żebrowski",
+      "Stanisław Linowski",
+      "Zuzanna Lit",
+      "Dawid Ptak",
+      "Zbigniew Zamachowski",
+      "Filip Gurłacz"
+    ],
+    "duracion": "1h 36m",
+    "trailer": "",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1457866",
+    "tipo": "movie",
+    "titulo": "Las nuevas desventuras de Cliff Booth",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
+    "posterError": "",
+    "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+    "generos": [
+      "comedy",
+      "crime"
+    ],
+    "director": "David Fincher",
+    "reparto": [
+      "Brad Pitt",
+      "Elizabeth Debicki",
+      "Scott Caan",
+      "Yahya Abdul-Mateen II",
+      "Carla Gugino",
+      "Peter Weller",
+      "Matt Groove",
+      "JB Tadena",
+      "Corey Fogelmanis"
+    ],
+    "duracion": "2h 21m",
+    "trailer": "aYjPrtkjizs",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1421903",
+    "tipo": "movie",
+    "titulo": "Licantropo",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
+    "posterError": "",
+    "sinopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
+    "generos": [
+      "horror"
+    ],
+    "director": "Robert Eggers",
+    "reparto": [
+      "Aaron Taylor-Johnson",
+      "Willem Dafoe",
+      "Lily-Rose Depp",
+      "Vidal Arzoni",
+      "Ralph Ineson",
+      "Jack Morris",
+      "Ned Dennehy",
+      "Bodhi Rae Breathnach",
+      "Hector Byker"
+    ],
+    "duracion": "",
+    "trailer": "m7oRH0jExvI",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1300968",
+    "tipo": "movie",
+    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
+    "posterError": "",
+    "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Francis Lawrence",
+    "reparto": [
+      "Joseph Zada",
+      "Jesse Plemons",
+      "Mckenna Grace",
+      "Ralph Fiennes",
+      "Glenn Close",
+      "Whitney Peak",
+      "Elle Fanning",
+      "Kieran Culkin"
+    ],
+    "duracion": "2h 39m",
+    "trailer": "bwZzXTUcaQo",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1339713",
+    "tipo": "movie",
+    "titulo": "Obsession",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
+    "posterError": "",
+    "sinopsis": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
+    "generos": [
+      "horror",
+      "thriller"
+    ],
+    "director": "Curry Barker",
+    "reparto": [
+      "Michael Johnston",
+      "Inde Navarrette",
+      "Cooper Tomlinson",
+      "Megan Lawless",
+      "Andy Richter",
+      "Haley Fitzgerald",
+      "Darin Toonder",
+      "Anthony Pavone",
+      "Justice"
+    ],
+    "duracion": "1h 49m",
+    "trailer": "WbziExW1-i4",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "687163",
+    "tipo": "movie",
+    "titulo": "Proyecto Salvación",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+    "posterError": "",
+    "sinopsis": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+    "generos": [
+      "science fiction",
+      "adventure",
+      "comedy"
+    ],
+    "director": "Phil Lord",
+    "reparto": [
+      "Ryan Gosling",
+      "Sandra Hüller",
+      "James Ortiz",
+      "Lionel Boyce",
+      "Milana Vayntrub",
+      "Ken Leung",
+      "Priya Kansara",
+      "Mia Soteriou",
+      "Annelle Olaleye"
+    ],
+    "duracion": "2h 36m",
+    "trailer": "jz6JB0LCNRs",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "940009",
+    "tipo": "movie",
+    "titulo": "Ray Gunn",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+    "posterError": "",
+    "sinopsis": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.",
+    "generos": [
+      "animation",
+      "science fiction",
+      "crime",
+      "mystery"
+    ],
+    "director": "Brad Bird",
+    "reparto": [
+      "Sam Rockwell",
+      "Scarlett Johansson",
+      "Tom Waits",
+      "Bobby Cannavale",
+      "Alan Tudyk",
+      "Matt Berry",
+      "Michelle Rodríguez",
+      "Michael Chernus",
+      "Buck Chavez"
+    ],
+    "duracion": "",
+    "trailer": "ZZzWGZgrsFY",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1567605",
+    "tipo": "movie",
+    "titulo": "Scrooge y los fantasmas de la Navidad",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+    "posterError": "",
+    "sinopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+    "generos": [
+      "fantasy",
+      "comedy"
+    ],
+    "director": "Ti West",
+    "reparto": [
+      "Johnny Depp",
+      "Rupert Grint",
+      "Daisy Ridley",
+      "Ian McKellen",
+      "Andrea Riseborough",
+      "Sam Claflin",
+      "Tramell Tillman",
+      "Arthur Conti",
+      "Ellie Bamber"
+    ],
+    "duracion": "1h 55m",
+    "trailer": "A7lyvgnDuDE",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1562642",
+    "tipo": "movie",
+    "titulo": "Soldado fantasma",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tqiST8qoz4XIYfCDrNskNzlDNq5.jpg",
+    "posterError": "",
+    "sinopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
+    "generos": [
+      "action",
+      "thriller"
+    ],
+    "director": "William Eubank",
+    "reparto": [
+      "Jim Caviezel",
+      "Cameron Gayden",
+      "Olivia Thirlby",
+      "Shea Whigham",
+      "Beau Knapp",
+      "Michael Ironside",
+      "Garret Dillahunt",
+      "Carlos Gómez",
+      "Ricky Whittle"
+    ],
+    "duracion": "1h 30m",
+    "trailer": "l0pTZqZWs-c",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "969681",
+    "tipo": "movie",
+    "titulo": "Spider-Man: Brand New Day",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+    "posterError": "",
+    "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Destin Daniel Cretton",
+    "reparto": [
+      "Tom Holland",
+      "Sadie Sink",
+      "Tramell Tillman",
+      "Zendaya",
+      "Jacob Batalon",
+      "Jon Bernthal",
+      "Mark Ruffalo",
+      "Florence Pugh"
+    ],
+    "duracion": "2h 25m",
+    "trailer": "owfWVJoxXR4",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1322273",
+    "tipo": "movie",
+    "titulo": "Una estrella en el cielo",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/kAFSF181wewEIK3GwSiJp30RuyV.jpg",
+    "posterError": "",
+    "sinopsis": "Una joven de un pueblo remoto desafía a su entorno con su sueño de convertirse en astronauta y encuentra en un aliado inesperado el impulso que su viaje necesita.",
+    "generos": [
+      "drama",
+      "romance"
+    ],
+    "director": "Pavan Sadineni",
+    "reparto": [
+      "Dulquer Salmaan",
+      "Satvika Veeravalli",
+      "Shruti Haasan",
+      "Ruhani Sharma",
+      "Swasika",
+      "Murali Sharma",
+      "Gautham Menon",
+      "Nassar",
+      "Praveen"
+    ],
+    "duracion": "2h 39m",
+    "trailer": "qeKB7vEpcM8",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  },
+  {
+    "id": "1003596",
+    "tipo": "movie",
+    "titulo": "Vengadores: Doomsday",
+    "anio": "2026",
+    "voto": "",
+    "poster": "https://media.themoviedb.org/t/p/w500/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
+    "posterError": "",
+    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+    "generos": [
+      "science fiction",
+      "action",
+      "adventure"
+    ],
+    "director": "Joe Russo",
+    "reparto": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Pedro Pascal",
+      "Paul Rudd",
+      "Anthony Mackie",
+      "Florence Pugh",
+      "Vanessa Kirby"
+    ],
+    "duracion": "2h 45m",
+    "trailer": "kZ2Nhqkx3-I",
+    "temporadas": [],
+    "url": "",
+    "players": []
+  }
+]
